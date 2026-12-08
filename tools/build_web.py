@@ -3,14 +3,17 @@
 """Vygeneruje projekty.html – jednostránkový katalog témat s vloženými daty."""
 import json, re
 
-VERSION = "2026.11.25-01"  # při každém buildu zvyš (RRRR.MM.DD-NN)
+VERSION = "2026.12.08-01"  # při každém buildu zvyš (RRRR.MM.DD-NN)
 # Záložka Hlasování na živém webu. False = web je jen katalog k inspiraci
 # (Supabase projekt je od podzimu 2026 pozastavený; hlasování na 2. pololetí
 # se přestavuje na Google Tabulku). True = původní hlasování přes Supabase.
 HLASOVANI = False
 
 topics = []
-for f in ["data/temata_sc4.json", "data/temata_sc1.json", "data/temata_sc5.json", "data/temata_sc8.json"]:
+# 1. pololetí (SC4, 1, 5, 8) a 2. pololetí (SC3, 2, 6, 7). Témata 2. pololetí mají
+# id 100 + číslo z pracovního dokumentu, zobrazuje se „cislo“; pole navrh = ještě nezkontrolováno.
+for f in ["data/temata_sc4.json", "data/temata_sc1.json", "data/temata_sc5.json", "data/temata_sc8.json",
+          "data/temata_sc3.json", "data/temata_sc2.json", "data/temata_sc6.json", "data/temata_sc7.json"]:
     topics += json.load(open(f, encoding="utf-8"))
 topics.sort(key=lambda t: t["id"])
 v3 = json.load(open("data/znalosti_v3.json", encoding="utf-8"))
@@ -66,6 +69,8 @@ HTML = """<!DOCTYPE html>
     --bg:#f6f5f2; --card:#ffffff; --ink:#1f2933; --muted:#6b7280; --line:#e5e2dc;
     --sc4:#b9770e; --sc1:#1f618d; --sc5:#922b21; --sc8:#1e8449;
     --sc4bg:#fdf3e3; --sc1bg:#e8f1f8; --sc5bg:#faeceb; --sc8bg:#e9f7ee;
+    --sc3:#7d3c98; --sc2:#0e6e7e; --sc6:#7b4a12; --sc7:#2c4a9e;
+    --sc3bg:#f4ecf8; --sc2bg:#e6f4f6; --sc6bg:#f6efe6; --sc7bg:#eaeef9;
   }
   *{box-sizing:border-box; margin:0; padding:0;}
   body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5;}
@@ -95,6 +100,14 @@ HTML = """<!DOCTYPE html>
   .chip[data-sc="SC1"].active{background:var(--sc1);}
   .chip[data-sc="SC5"].active{background:var(--sc5);}
   .chip[data-sc="SC8"].active{background:var(--sc8);}
+  .chip[data-sc="SC3"].active{background:var(--sc3);}
+  .chip[data-sc="SC2"].active{background:var(--sc2);}
+  .chip[data-sc="SC6"].active{background:var(--sc6);}
+  .chip[data-sc="SC7"].active{background:var(--sc7);}
+  .tag.navrh{background:#fff3cd; color:#6b4e00; font-weight:600;}
+  .navrhnote{background:#fff8e1; border:1px solid #f1dc9c; border-radius:10px; padding:8px 12px; font-size:.82rem; margin:0 0 12px;}
+  .insp a{color:#1f4e5f;}
+  .puvod{font-size:.85rem; color:var(--muted);}
   .chip[data-tr].active{background:#374151;}
   
   .searchwrap{display:flex; justify-content:center;}
@@ -246,10 +259,14 @@ HTML = """<!DOCTYPE html>
 <body>
 <header>
   <h1>Projekty 2026/27 — katalog témat</h1>
-  <p>1. pololetí · ScioCíle 4, 1, 5 a 8 · 1.–3. trojročí · klepněte na kartu pro detail</p>
+  <p id="hdrSub">1. pololetí · ScioCíle 4, 1, 5 a 8 · 1.–3. trojročí · klepněte na kartu pro detail</p>
 </header>
 
 <div class="toolbar">
+  <div class="seg"><div class="inner" id="polChips">
+    <span class="chip active" data-pol="1">1. pololetí</span>
+    <span class="chip" data-pol="2">2. pololetí (návrh)</span>
+  </div></div>
   <div class="seg"><div class="inner" id="viewChips">
     <span class="chip active" data-view="temata">Témata</span>
     <span class="chip" data-view="kameny">Rejstřík kamenů</span>
@@ -258,11 +275,6 @@ HTML = """<!DOCTYPE html>
   </div></div>
   <hr class="tooldiv">
   <div class="chips filtry" id="scChips">
-    <span class="chip active" data-sc="vse">Vše</span>
-    <span class="chip" data-sc="SC4">SC4 Odolnost</span>
-    <span class="chip" data-sc="SC1">SC1 Umím se učit</span>
-    <span class="chip" data-sc="SC5">SC5 Vztahy</span>
-    <span class="chip" data-sc="SC8">SC8 Život v rukou</span>
   </div>
   <div class="chips filtry" id="trChips">
     <span class="chip active" data-tr="vse">Všechna trojročí</span>
@@ -274,10 +286,12 @@ HTML = """<!DOCTYPE html>
   <div id="count"></div>
 </div>
 
-<main><div class="grid" id="grid"></div><div id="kamlist" style="display:none"></div>
+<main><div id="polNote" class="navrhnote" style="display:none"><b>Pracovní návrh 2. pololetí.</b> Anotace, aktivity a diferenciaci připravil Claude 8. 12. 2026, zatím je nikdo nezkontroloval. Kódy balíčků SC2, SC3 a SC7 jsou z verzí ScioCílů „k připomínkám“ a ještě se můžou změnit.</div><div class="grid" id="grid"></div><div id="kamlist" style="display:none"></div>
 <div id="navod" style="display:none">
   <h2>Jak se v katalogu vyznat</h2>
-  <p class="lead">Katalog obsahuje __POCET__ projektových témat na 1. pololetí 2026/27.
+  <p class="lead">Katalog obsahuje __POCET__ projektových témat na 1. pololetí 2026/27
+  a __POCET2__ témat na 2. pololetí (ScioCíle 3, 2, 6 a 7). Mezi pololetími přepínáte
+  úplně nahoře. Témata 2. pololetí jsou zatím <b>pracovní návrh</b>, který se kontroluje.
   Ke každému tématu najdete anotaci, náměty aktivit, napojení na ScioCíle a to,
   jak ho pojmout v různých trojročích. Nemusíte nic instalovat ani se registrovat —
   odkaz si můžete uložit na plochu telefonu.</p>
@@ -400,8 +414,19 @@ const KAM = __KAM__;
 const KLICE = __KLICE__;
 const PRIPRAVY = __PRIPRAVY__, PRIPRAVY_ODKAZ = __PRIPRAVY_ODKAZ__;
 let znamiUcitele = [];   // příjmení těch, kdo už hlasovali nebo mají rezervaci
-const SCN = {SC4:"SC4 Rozvíjím svou odolnost", SC1:"SC1 Umím se učit", SC5:"SC5 Buduji dobré vztahy", SC8:"SC8 Mám život ve svých rukou"};
-const COL = {SC4:["var(--sc4)","var(--sc4bg)"], SC1:["var(--sc1)","var(--sc1bg)"], SC5:["var(--sc5)","var(--sc5bg)"], SC8:["var(--sc8)","var(--sc8bg)"]};
+const SCN = {SC4:"SC4 Rozvíjím svou odolnost", SC1:"SC1 Umím se učit", SC5:"SC5 Buduji dobré vztahy", SC8:"SC8 Mám život ve svých rukou",
+             SC3:"SC3 Vyznám se v sobě", SC2:"SC2 Vybírám si, co si pustím do hlavy", SC6:"SC6 Konám dobro a stavím se zlu", SC7:"SC7 Tvořím budoucnost"};
+const COL = {}; for(const k of Object.keys(SCN)) COL[k]=[`var(--${k.toLowerCase()})`,`var(--${k.toLowerCase()}bg)`];
+/* Pololetí: pořadí ScioCílů = pořadí bloků, krátké názvy pro filtry. */
+const POL = {
+  1:{sc:["SC4","SC1","SC5","SC8"], kratce:{SC4:"SC4 Odolnost",SC1:"SC1 Umím se učit",SC5:"SC5 Vztahy",SC8:"SC8 Život v rukou"},
+     pod:"1. pololetí · ScioCíle 4, 1, 5 a 8 · 1.–3. trojročí · klepněte na kartu pro detail"},
+  2:{sc:["SC3","SC2","SC6","SC7"], kratce:{SC3:"SC3 Vyznám se v sobě",SC2:"SC2 Co si pustím do hlavy",SC6:"SC6 Dobro a zlo",SC7:"SC7 Tvořím budoucnost"},
+     pod:"2. pololetí · ScioCíle 3, 2, 6 a 7 · pracovní návrh ke kontrole · klepněte na kartu pro detail"}};
+const ZDROJ_TXT = {K:"návrh kolegy", P:"starší projekt na Disku", Pz:"odložený nápad z poznámek", N:"nový návrh"};
+const cis = t => t.cislo || t.id;
+let fPOL = 1;
+try { if(localStorage.getItem("pololeti")==="2") fPOL = 2; } catch(e) {}
 /* urovne = seznam trojročí, ve kterých je téma použitelné, např. "1,2,3" nebo "3".
    Popisek se z něj skládá, takže unese i budoucí kombinace („2,3“ apod.). */
 function trt(u){
@@ -427,15 +452,26 @@ const grid=document.getElementById("grid"), count=document.getElementById("count
 const overlay=document.getElementById("overlay"), detail=document.getElementById("detail");
 
 function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"");}
-function hay(t){return norm([t.nazev,t.anotace,t.vedouci.join(" "),t.vedlejsi.join(" "),t.aktivity.join(" "),(t.znalosti||[]).join(" ")].join(" "));}
+function hay(t){return norm([t.nazev,t.anotace,t.vedouci.join(" "),t.vedlejsi.join(" "),t.aktivity.join(" "),(t.znalosti||[]).join(" "),t.puvod||"",(t.inspirace||[]).map(i=>i.t).join(" ")].join(" "));}
+function nastavPololeti(p){
+  fPOL = p; fSC = "vse";
+  try { localStorage.setItem("pololeti", String(p)); } catch(e) {}
+  [...document.getElementById("polChips").children].forEach(ch=>ch.classList.toggle("active", ch.dataset.pol===String(p)));
+  document.getElementById("hdrSub").textContent = POL[p].pod;
+  document.getElementById("scChips").innerHTML = `<span class="chip active" data-sc="vse">Vše</span>` +
+    POL[p].sc.map(k=>`<span class="chip" data-sc="${k}">${POL[p].kratce[k]}</span>`).join("");
+}
 
 function renderKam(){
   const nq=norm(q);
-  const grpName = {"1":"ScioCíl 1: Umím se učit","4":"ScioCíl 4: Rozvíjím svou odolnost","5":"ScioCíl 5: Buduji dobré vztahy","8":"ScioCíl 8: Mám život ve svých rukou"};
+  const grpName = {"1":"ScioCíl 1: Umím se učit","4":"ScioCíl 4: Rozvíjím svou odolnost","5":"ScioCíl 5: Buduji dobré vztahy","8":"ScioCíl 8: Mám život ve svých rukou",
+    "2":"ScioCíl 2: Vybírám si, co si pustím do hlavy (verze k připomínkám)","3":"ScioCíl 3: Vyznám se v sobě (verze k připomínkám)",
+    "6":"ScioCíl 6: Konám dobro a stavím se zlu","7":"ScioCíl 7: Tvořím budoucnost (verze k připomínkám)"};
   const codes = Object.keys(KAM).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));
   let html="", cnt=0, lastG="";
   for(const c of codes){
     const sc = "SC"+c.split(".")[0];
+    if(!POL[fPOL].sc.includes(sc)) continue;
     if(fSC!=="vse" && sc!==fSC) continue;
     const info = KAM[c];
     const kt = (KLICE[c]||[]).map(k=>k.o+" "+k.p.join(" ")).join(" ");
@@ -450,7 +486,7 @@ function renderKam(){
     if(info.u3) body+=`<div class="urov"><b>Úroveň 3 (3. trojročí):</b> ${info.u3}</div>`;
     const chips=["p","z","s","d"].filter(x=>info[x]).map(x=>`<button onclick="bub(event,'${c}','${x}')">${MTIT[x]}</button>`).join("");
     if(chips) body+=`<div class="chipsmini">${chips}</div>`;
-    const lk = ts=>ts.map(t=>`<span class="temlink" onclick="openD(${t.id})">${t.id}. ${t.nazev}</span>`).join(", ");
+    const lk = ts=>ts.map(t=>`<span class="temlink" onclick="openD(${t.id})">${cis(t)}. ${t.nazev}</span>`).join(", ");
     if(idx.lead.length) body+=`<div class="temrow"><b>Stěžejní v:</b> ${lk(idx.lead)}</div>`;
     if(idx.side.length) body+=`<div class="temrow"><b>Vedlejší v:</b> ${lk(idx.side)}</div>`;
     if(!idx.lead.length && !idx.side.length) body+=`<div class="temrow" style="color:var(--muted)">Zatím bez tématu.</div>`;
@@ -458,10 +494,12 @@ function renderKam(){
     html+=`<details class="kd" style="--accent:var(--${sc.toLowerCase()});--accentbg:var(--${sc.toLowerCase()}bg)"><summary>${c} ${info.n}</summary><div class="kdb">${body}</div></details>`;
   }
   document.getElementById("kamlist").innerHTML=html;
-  count.textContent=`Zobrazeno ${cnt} ze ${Object.keys(KAM).length} kamenů`;
+  const vsech = Object.keys(KAM).filter(c=>POL[fPOL].sc.includes("SC"+c.split(".")[0])).length;
+  count.textContent=`Zobrazeno ${cnt} ze ${vsech} ${fPOL===2?"balíčků":"kamenů"}`;
 }
 function render(){
   document.getElementById("grid").style.display = view==="temata" ? "" : "none";
+  document.getElementById("polNote").style.display = (fPOL===2 && (view==="temata"||view==="kameny")) ? "" : "none";
   document.getElementById("kamlist").style.display = view==="kameny" ? "" : "none";
   document.getElementById("hlas").style.display = view==="hlas" ? "" : "none";
   document.getElementById("navod").style.display = view==="navod" ? "" : "none";
@@ -477,20 +515,21 @@ function render(){
     return;
   }
   const nq=norm(q);
-  const items=DATA.filter(t=>
+  const vPol = DATA.filter(t=>(t.pol||1)===fPOL);
+  const items=vPol.filter(t=>
     (fSC==="vse"||t.skupina===fSC) &&
     (fTR==="vse"||proTrojrocí(t.urovne, fTR)) &&
     (!nq||hay(t).includes(nq)));
   grid.innerHTML=items.map(t=>{
     const [c,cb]=COL[t.skupina];
     return `<div class="card" style="--accent:${c};--accentbg:${cb}" onclick="openD(${t.id})">
-      <div class="num">Téma ${t.id}</div>
+      <div class="num">Téma ${cis(t)}</div>
       <h3>${t.nazev}</h3>
-      <div class="tagrow"><span class="tag">${SCN[t.skupina]}</span><span class="tag tr">${trt(t.urovne)}</span></div>
+      <div class="tagrow"><span class="tag">${SCN[t.skupina]}</span><span class="tag tr">${trt(t.urovne)}</span>${t.navrh?`<span class="tag navrh">návrh</span>`:""}</div>
       <p>${t.anotace}</p>
-      <div class="kam">Kameny: ${t.vedouci.map(k=>k.split(" ")[0]).join(", ")}${t.vedlejsi.length?" + "+t.vedlejsi.map(k=>k.split(" ")[0]).join(", "):""}</div>
+      <div class="kam">${(t.pol||1)===2?"Balíčky":"Kameny"}: ${t.vedouci.map(k=>k.split(" ")[0]).join(", ")}${t.vedlejsi.length?" + "+t.vedlejsi.map(k=>k.split(" ")[0]).join(", "):""}</div>
     </div>`;}).join("");
-  count.textContent=`Zobrazeno ${items.length} z ${DATA.length} témat`;
+  count.textContent=`Zobrazeno ${items.length} z ${vPol.length} témat`;
 }
 
 const MTIT = {p:"Postoje", z:"Znalosti", s:"Sebeznalosti", d:"Dovednosti"};
@@ -543,20 +582,29 @@ function openD(id){
   const sec=(title,body,open=false)=>`<details${open?" open":""}><summary>${title}</summary>${body}</details>`;
   let h=`<button class="closebtn" onclick="closeD()">✕</button>
     <button class="printbtn" onclick="printD()">🖨 Tisk</button>
-    <div class="num">Téma ${t.id} · ${SCN[t.skupina]} · ${trt(t.urovne)}</div>
+    <div class="num">${(t.pol||1)===2?"2. pololetí · ":""}Téma ${cis(t)} · ${SCN[t.skupina]} · ${trt(t.urovne)}</div>
     <h2>${t.nazev}</h2>
+    ${t.navrh?`<div class="navrhnote">Pracovní návrh ke kontrole — anotaci, aktivity a diferenciaci připravil Claude, zatím je nikdo nezkontroloval.</div>`:""}
     <div class="anot">${t.anotace}</div>`;
-  h+=sec("Stěžejní kameny",t.vedouci.map(k=>kamHtml(k,true)).join(""),true);
-  h+=sec("Vedlejší kameny",t.vedlejsi.map(k=>kamHtml(k,false)).join(""));
+  const kn = (t.pol||1)===2 ? "balíčky" : "kameny";
+  h+=sec("Stěžejní "+kn,t.vedouci.map(k=>kamHtml(k,true)).join(""),true);
+  h+=sec("Vedlejší "+kn,t.vedlejsi.map(k=>kamHtml(k,false)).join(""));
   h+=sec("Náměty aktivit",`<ul>${t.aktivity.map(a=>`<li>${a}</li>`).join("")}</ul>`);
   if(t.znalosti&&t.znalosti.length) h+=sec("Tvrdé znalosti — příklady učiva",`<ul>${t.znalosti.map(z=>`<li>${z}</li>`).join("")}</ul>`);
   if(t.didaktika&&t.didaktika.length) h+=sec("Z didaktiky ScioCíle",`<ul>${t.didaktika.map(d=>`<li>${d}</li>`).join("")}</ul>`);
   let dif=`<div class="difbox">`;
   if(t.dif1 && t.dif1!=="—") dif+=`<b>1. trojročí:</b> ${t.dif1}<br>`;
-  if(t.dif2!=="—") dif+=`<b>2. trojročí:</b> ${t.dif2}<br>`;
-  dif+=`<b>3. trojročí:</b> ${t.dif3}</div>`;
+  if(t.dif2 && t.dif2!=="—") dif+=`<b>2. trojročí:</b> ${t.dif2}<br>`;
+  if(t.dif3 && t.dif3!=="—") dif+=`<b>3. trojročí:</b> ${t.dif3}`;
+  dif+=`</div>`;
   h+=sec("Diferenciace podle trojročí",dif);
   if(t.loni) h+=sec("Návaznost na projekty 2025/26",`<div class="loni">${t.loni}</div>`);
+  if(t.inspirace && t.inspirace.length) h+=sec("Inspirace a zdroje",
+    `<ul class="insp">${t.inspirace.map(i=>`<li><a href="${esc(i.u)}" target="_blank" rel="noopener">${esc(i.t)}</a></li>`).join("")}</ul>`);
+  if(t.puvod || (t.sezona && t.sezona!=="—")){
+    const pv = (t.puvod||"").replace(/\\b(Pz|K|P|N)\\b(?=\\s|\\(|,|$)/g, m=>ZDROJ_TXT[m]||m);
+    h+=sec("Původ návrhu a sezóna",`<div class="puvod">${pv?`<div><b>Odkud:</b> ${esc(pv)}</div>`:""}${t.sezona&&t.sezona!=="—"?`<div><b>Sezóna:</b> ${esc(t.sezona.replace(/^Z\\b/,"zima").replace(/^J\\b/,"jaro").replace(/^L\\b/,"konec roku, venku"))}</div>`:""}</div>`);
+  }
   const pr = PRIPRAVY[String(t.id)];
   if(pr && pr.length){
     const odkaz = PRIPRAVY_ODKAZ
@@ -582,7 +630,8 @@ function printD(){
 window.addEventListener("afterprint",()=>document.body.classList.remove("print-card"));
 function openFromHash(){
   const m=location.hash.match(/^#(\\d+)$/);
-  if(m){ const id=parseInt(m[1]); if(DATA.some(t=>t.id===id)) openD(id); }
+  if(m){ const id=parseInt(m[1]); const t=DATA.find(x=>x.id===id);
+    if(t){ if((t.pol||1)!==fPOL){ nastavPololeti(t.pol||1); render(); } openD(id); } }
 }
 window.addEventListener("hashchange",openFromHash);
 overlay.addEventListener("click",e=>{if(e.target===overlay) closeD();});
@@ -1027,6 +1076,11 @@ async function toggleNavrh(){
   box.innerHTML=html;
 }
 
+document.getElementById("polChips").addEventListener("click",e=>{
+  if(!e.target.dataset.pol) return;
+  nastavPololeti(parseInt(e.target.dataset.pol));
+  if(view==="hlas" && fPOL===2){ view="temata"; [...document.getElementById("viewChips").children].forEach(ch=>ch.classList.toggle("active",ch.dataset.view==="temata")); }
+  render();});
 document.getElementById("scChips").addEventListener("click",e=>{
   if(!e.target.dataset.sc) return;
   fSC=e.target.dataset.sc;
@@ -1055,6 +1109,7 @@ document.getElementById("viewChips").addEventListener("click",e=>{
     ch.classList.toggle("active", ch.dataset.view === "navod"));
 })();
 
+nastavPololeti(fPOL);
 render();
 openFromHash();
 </script>
@@ -1062,7 +1117,8 @@ openFromHash();
 </html>
 """
 
-html = (HTML.replace("__POCET__", str(len(topics)))
+html = (HTML.replace("__POCET__", str(sum(1 for t in topics if t.get("pol",1)==1)))
+            .replace("__POCET2__", str(sum(1 for t in topics if t.get("pol",1)==2)))
             .replace("__DATA__", DATA).replace("__KAM__", KAM)
             .replace("__KLICE__", KLICE)
             .replace("__PRIPRAVY__", PRIPRAVY).replace("__PRIPRAVY_ODKAZ__", PRIPRAVY_ODKAZ)

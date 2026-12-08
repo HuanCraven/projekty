@@ -292,3 +292,17 @@ jen nové nevzniknou.
   umět zapsat i tandem, ne jen garanta. Zatím se návrh přepisuje ručně jinam.
 - **`data/ucitele.json`** už nic neřídí (kapacity nahradila struktura bloků).
   Soubor zůstal v repozitáři s poznámkou uvnitř; generátor ho nečte.
+
+### 2. pololetí v katalogu (8. 12. 2026)
+
+- Matěj rozhodl: 2. pololetí jde **rovnou do živého katalogu** s přepínačem pololetí
+  (ne na samostatnou stránku) a karty dostanou **návrh celého obsahu** (anotace,
+  5 aktivit, diferenciace podle trojročí), který Matěj zkontroluje na webu.
+- Pořadí bloků SC3 → SC2 → SC6 → SC7 (sezónní přání kolegů). Oponentura, revize balíčků,
+  obohacení a tabulka galerií jsou v pracovním dokumentu (verze v5–v6).
+- Rozhodnuto 8. 12.: nové téma 62 Detektivové informací (oblast 2.1); 56 Propaganda vede
+  2.1.2.3; 7 přepracováno na rozbor designu appek (+ 2.3.1.2); 7.2.3.2 jen jako vedlejší
+  u 21 a 61; stěžejní balíčky 14 → 3.3.2.2, 41 → 6.3.1.1, 44 → 7.1.1.2, 54 → 7.3.2.4;
+  33 jen 2. a 3. trojročí.
+- Otevřené: vedlejší balíčky navržené u 1, 5, 20, 27; anotace 7, 19, 29, 37 musí jasně
+  odlišovat od 1. pololetí; Word a Excel pro 2. pololetí; hlasování na 2. pololetí.

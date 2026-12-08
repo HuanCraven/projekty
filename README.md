@@ -1,7 +1,10 @@
 # Projekty 2026/27 — katalog témat podle ScioCílů
 
-Katalog 55 projektových témat pro předmět Projekty (ScioŠkola Dejvice),
-1. pololetí 2026/27, ScioCíle 4, 1, 5 a 8, úrovně 1–3 (1.–3. trojročí).
+Katalog projektových témat pro předmět Projekty (ScioŠkola Dejvice), školní rok 2026/27:
+
+- **1. pololetí**: 55 témat, ScioCíle 4, 1, 5 a 8, úrovně 1–3 (1.–3. trojročí);
+- **2. pololetí**: 52 témat, ScioCíle 3, 2, 6 a 7 — **pracovní návrh** (od 8. 12. 2026),
+  na webu označený „návrh“; přepínač pololetí je úplně nahoře.
 
 Web běží na GitHub Pages: `https://huancraven.github.io/projekty/`
 
@@ -10,7 +13,8 @@ Web běží na GitHub Pages: `https://huancraven.github.io/projekty/`
 | cesta | co je | edituje se ručně? |
 |---|---|---|
 | `index.html` | webový katalog (vše v jednom souboru) | **NE — generuje se** |
-| `data/temata_sc{4,1,5,8}.json` | témata: název, kameny, anotace, aktivity, diferenciace | ano — zdroj pravdy |
+| `data/temata_sc{4,1,5,8}.json` | témata 1. pololetí: název, kameny, anotace, aktivity, diferenciace | ano — zdroj pravdy |
+| `data/temata_sc{3,2,6,7}.json` | témata 2. pololetí; `id` = 100 + číslo z pracovního dokumentu (`cislo`), navíc `pol`, `navrh`, `sezona`, `puvod`, `inspirace` | ano — zdroj pravdy |
 | `data/znalosti_v3.json` | tvrdé znalosti + didaktické tipy k tématům (klíč = id tématu) | ano — zdroj pravdy |
 | `data/kameny.json` | rejstřík stavebních kamenů ScioCílů (zdroj pro záložku Rejstřík) | zřídka — referenční |
 | `data/ucitele.json` | nastavení hlasování (kdo vede víc témat) | zřídka — jména se nezadávají |
@@ -237,3 +241,16 @@ Chceš-li návrh zafixovat, udělej z něj rezervace ručně.
 Algoritmus se dá testovat mimo prohlížeč: funkce `navrhRozdeleni()` je
 soběstačná (potřebuje jen `DATA`), takže se dá vytáhnout z `index.html`
 a pustit v Node nad vygenerovanými hlasy.
+
+## 2. pololetí (od 8. 12. 2026)
+
+- Témata vznikla v pracovním dokumentu (Claude Docs „Projekty 2. pololetí 2026/27 – návrh témat“,
+  verze v6); čísla témat na webu odpovídají číslům v dokumentu.
+- Anotace, aktivity a diferenciaci napsal Claude jako návrh; dokud je Matěj nezkontroluje,
+  mají `"navrh": true` a web je označuje. Po kontrole stačí `navrh` smazat (nebo dát `false`).
+- Balíčky SC2, SC3, SC6 a SC7 jsou v `data/kameny.json` jen s názvem a úrovněmi 1–3
+  (bez postojů, znalostí…); SC2, SC3 a SC7 jsou z verzí „k připomínkám“ (5.–23. 11. 2026),
+  SC6 z verze AKTUAL (25. 11. 2026). U 7.1.1.1 úrovně ve zdroji nejsou rozepsané.
+- **Word a Excel (`vystupy/`) zatím obsahují jen 1. pololetí** — 2. pololetí se do nich
+  doplní, až bude obsah zkontrolovaný.
+- Hlasování (vypnuté) počítá jen s bloky 1. pololetí; pro 2. pololetí se teprve rozhodne.

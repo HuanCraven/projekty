@@ -1198,5 +1198,935 @@
     "z": "Znám metody plánování; typické překážky na cestě k cílům a strategie jejich překonávání; způsoby, jak sledovat pokrok na cestě k cíli.",
     "s": "Vím, jaký styl plánování mi vyhovuje; znám své typické překážky při dosahování cílů.",
     "d": "Umím naplánovat cestu k cíli včetně kroků, termínů a zdrojů; realizovat plán, sledovat pokrok a překonávat překážky; pružně jej přizpůsobit změnám nebo improvizovat, když selže."
+  },
+  "2.1.1.1": {
+    "n": "Rozlišuji druhy tvrzení",
+    "u1": "Rozliším, jestli někdo říká, jak věci jsou, nebo co si o nich myslí. Vím, že o tom, jak věci jsou, se dá zjistit, kdo má pravdu, kdežto názory se mohou lišit.",
+    "u2": "Rozliším fakt, názor, domněnku a předpověď. Vím, že fakt lze ověřit a názor zdůvodnit. Vím, že nepravdu lze šířit omylem i záměrně.",
+    "u3": "V delším sdělení určím druhy jednotlivých tvrzení a vím, co s kterým lze dělat. Rozliším tvrzení snadno ověřitelná, ověřitelná jen s náklady a prakticky neověřitelná. Vím, co je dezinformace a misinformace.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.1.1.2": {
+    "n": "Posuzuji logiku a podloženost tvrzení",
+    "u1": "Když někdo něco tvrdí, zajímá mě, čím to dokládá. Všimnu si, když pro tvrzení chybí jakýkoli důvod nebo když jeden případ nestačí na to, aby něco platilo pro všechny.",
+    "u2": "Najdu, o co se jednoduché tvrzení opírá, a posoudím, zda z toho závěr opravdu plyne. Rozpoznám unáhlené zobecnění a důvody, které se netýkají toho, co se tvrdí.",
+    "u3": "Rozumím vztahu podmínky a důsledku a vím, jak se tvrzení vyvrací. Rozpoznám typické chyby v podložení a logice tvrzení, třeba nereprezentativní data nebo záměnu podmínky za důsledek. Posoudím, zda opora stačí na daný závěr.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.1.1.3": {
+    "n": "Ověřuji pravdivost, pravost a úplnost informací",
+    "u1": "Vím, že ne všechno, co slyším nebo vidím, je pravda, a že obrázek či video může být upravené. Jednoduchou informaci si ověřím v knize nebo u někoho, kdo to ví.",
+    "u2": "Poznám, kdy informace stojí za ověření, protože je důležitá nebo překvapivá. Ověřím ji porovnáním s jiným zdrojem a dohledám, odkud pochází. Všimnu si, když je citát nebo záběr vytržený ze souvislostí.",
+    "u3": "Rozlišuji pravdivost, pravost a úplnost sdělení a vím, jak se každá ověřuje. Ověřuji vlastními silami i s pomocí AI a hlídám, zda jsou použité zdroje opravdu nezávislé. Vím, že pravost obsahu často nejde s jistotou rozhodnout.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.1.2.1": {
+    "n": "Mám přehled o zdrojích informací",
+    "u1": "Vím, odkud se mohu informace dozvědět, a rozliším zprávu, reklamu a zábavu. Když mi někdo něco sděluje, zajímá mě, kdo to je a proč mi to říká.",
+    "u2": "Rozliším zdroj, původce a kanál informace. Rozpoznám běžné formáty, jako je zpravodajství, komentář, reklama nebo příspěvek na sociální síti, a vím, co od nich čekat. Informace čerpám z více kanálů a zdrojů.",
+    "u3": "U sdělení určím, kdo mi ho sděluje a s jakým záměrem, i když záměr není na první pohled patrný. Vím, že i za obsahem vytvořeným AI stojí člověk nebo organizace se svými záměry. Vyhledávám zdroje i mimo svou bublinu.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.1.2.2": {
+    "n": "Posuzuji důvěryhodnost zdrojů informací[l]",
+    "u1": "Rozliším, kdo se ve věci vyzná a kdo ne, třeba lékař u nemoci. Vím, že ne každá stránka nebo video na internetu je spolehlivé, a zeptám se dospělého, čemu věřit.",
+    "u2": "Podle jednoduchých kritérií, jako je odbornost autora a doložení tvrzení, posoudím, nakolik je zdroj důvěryhodný. Vím, že AI se může mýlit, i když zní přesvědčivě. Vím, odkud čerpám informace o tom, co mě zajímá.",
+    "u3": "Důvěryhodnost zdroje posuzuji podle odbornosti, transparentnosti, odpovědnosti a historie a všímám si motivací a střetů zájmů. Rozliším lidsky ověřovaný, neověřovaný a syntetický obsah. Zvažuji, zda je zdroj vhodný pro danou otázku.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.1.2.3": {
+    "n": "Rozumím tomu, jak se informace vybírají a šíří",
+    "u1": "Vím, že to, co vidím v knihách, v televizi nebo na internetu, pro mě někdo vybral. Chápu, že to, že něco viděla spousta lidí, ještě neznamená, že je to pravda.",
+    "u2": "Vím, že aplikace a weby mi nabízejí obsah podle toho, na co klikám a co sleduji. Vím, že se nejvíc šíří to, co vyvolává silné emoce. Ptám se, proč se ke mně konkrétní sdělení dostalo.",
+    "u3": "Rozumím tomu, jak o obsahu rozhoduje redakční výběr, personalizace a algoritmické doporučování. Vím, co určuje dosah sdělení a že dosah není důkazem pravdivosti ani důležitosti. U konkrétního sdělení odhadnu, proč se ke mně dostalo.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.2.1.1": {
+    "n": "Bráním se zkreslenému vnímání",
+    "u1": "Vím, že lidé, já také, někdy vidí věci tak, jak je chtějí vidět. Všimnu si, když nechci slyšet něco nepříjemného, a zkusím si to přesto vyslechnout.",
+    "u2": "Vím, že mysl si zjednodušuje práci zkratkami, které mohou vést k chybám. Znám některá kognitivní zkreslení, třeba konfirmační zkreslení nebo stádový efekt, a rozpoznám je na příkladech. Všimnu si, když nepříjemnou informaci odmítám jen proto, že se mi nehodí.",
+    "u3": "Rozumím tomu, že zkreslení vznikají ze zkratek mysli, z motivovaného myšlení i z obranných reakcí. Rozpoznám situaci, v níž hrozí, že informaci přijmu zkresleně. Používám jednoduché postupy, třeba se zeptám, co v obrazu chybí, nebo posoudím sdělení bez ohledu na to, kdo ho říká.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.2.2.1": {
+    "n": "Počítám s neúplností a nejistotou poznání",
+    "u1": "Připouštím, že se můžu mýlit. Vím, že některé věci nevím já, ale ví je někdo jiný, a že na některé otázky zatím nezná odpověď nikdo. Když něco nevím, zjistím to.",
+    "u2": "Vím, že poznání vzniká pozorováním a zkoumáním a že se může měnit, když se zjistí něco nového. Rozliším, co vím jistě a co jen zhruba. Umím říct, co o tématu vím a co ne, a svou neznalost cíleně doplňuji.",
+    "u3": "Rozumím tomu, jak poznání vzniká a že jeho spolehlivost stojí na doložení a prověření druhými, ne na osobě, která ho říká. Vím, odkud se bere nejistota poznání. Rozliším, zda něco nevím já, neví to zatím nikdo, nebo to vědět nelze.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.2.2.2": {
+    "n": "Tvořím si názory uvážlivě",
+    "u1": "Vím, že nemusím mít hned na všechno názor. Když se dozvím něco nového, umím říct, že jsem si to předtím myslel/a jinak. Vyslechnu i názor kamaráda, který to vidí jinak.",
+    "u2": "Vím, že názory často přebíráme od rodiny, kamarádů a lidí, kterým věříme. Než si udělám názor, zjistím si, o co se může opřít. Rozliším, kdy něco vím, kdy si to jen myslím a kdy tomu věřím.",
+    "u3": "Rozumím tomu, jak názory srůstají s identitou a příslušností ke skupině. Znám Dunningův–Krugerův efekt a prověřím, zda má jistota odpovídá tomu, co skutečně vím. Když opora nestačí, nechám otázku otevřenou. Svůj názor upravím, když se objeví nová fakta či argumenty.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.2.3.1": {
+    "n": "Odolám manipulaci",
+    "u1": "Všimnu si, když mě někdo straší, tlačí nebo mi lichotí, aby něco ode mě dostal. Vím, že reklama chce, abych si něco koupil/a. Když na mě někdo spěchá, zastavím se a zeptám se dospělého.",
+    "u2": "Znám běžné manipulativní techniky, třeba vyvolávání strachu, viny nebo nátlak skupiny, a rozpoznám je v reklamě, v médiích i mezi lidmi. Rozpoznám jednoduché argumentační fauly, třeba útok na osobu. Vím, že únava, silné emoce a spěch mě dělají zranitelnějším/zranitelnější.",
+    "u3": "Rozpoznám manipulaci a pojmenuji, jak a na co působí, i v digitálním prostředí. Rozumím principu reklamy a cíleného ovlivňování na základě dat o mně. Vím, jakým manipulacím mám tendenci podléhat. Při podezření si udělám odstup a sdělení si ověřím. Umím rozeznat a vysvětlit volbu výrazových prostředků, kterými se mediální sdělení snaží ovlivnit vnímání konkrétního tématu.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.1.1": {
+    "n": "Vybírám si, čemu se věnovat",
+    "u1": "Umím říct, proč mě něco baví nebo k čemu mi to bude. Když si něco vyberu, vydržím u toho, i když se objeví něco lákavého. Rád/a zkusím i něco nového, o čem jsem dosud nevěděl/a.",
+    "u2": "Vybírám si, čemu se věnovat, podle toho, co mě zajímá, co mě rozvíjí nebo co potřebuji. Vím, že co sleduji a na co klikám, ovlivňuje, co se ke mně dostává. Vědomě vyhledávám zdroje k tématům, která mě zajímají.",
+    "u3": "Při výběru zvažuji, co mi to přinese, jak dlouho to bude platit, zda s tím mohu něco udělat a co mě to bude stát. Všimnu si, když za mě vybral algoritmus nebo titulek. Nastavím si zdroje a nástroje tak, aby se ke mně dostávalo, co jsem si vybral/a.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.1.2": {
+    "n": "Udržuji informační hygienu",
+    "u1": "Všimnu si, že když se dlouho dívám na videa nebo hraju na tabletu, jsem unavený/á nebo rozladěný/á. S podporou dodržím dohodnutý čas u obrazovky a umím se zabavit i bez ní.",
+    "u2": "Vím, že pozornost je cenná a že příliš mnoho informací škodí soustředění, učení i pohodě. Znám některé rizikové vzorce, třeba nekonečné scrollování nebo dělání více věcí naráz. Všimnu si, kdy do nich sklouzávám, a s podporou z nich vystoupím.",
+    "u3": "Znám rizikové vzorce konzumace obsahu a vím, kdy mám sklon sklouznout do bezděčné konzumace. Nastavím si notifikace a prostředí tak, aby mě zbytečně nerozptylovaly. Dopřávám si pravidelný čas bez vnějších podnětů.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.2.1": {
+    "n": "Rozhlížím se po tom, co lidské poznání a konání nabízí",
+    "u1": "Vím, že lidé zkoumají různé věci, třeba přírodu, vesmír nebo minulost, a že existuje mnoho různých povolání. Rád/a se dozvídám o něčem, o čem jsem dosud nevěděl/a.",
+    "u2": "Znám hlavní oblasti lidského poznání a konání a umím k nim přiřadit konkrétní obory a povolání. Sám/sama objevuji nová témata, třeba v knihovně, v rozhovoru nebo na internetu.",
+    "u3": "Mám přehled o klasických vědních disciplínách i dalších oborech lidského poznání a o hlavních oblastech lidského konání. Vím, že vznikají nové obory. O oblasti, která mě zaujme, si udělám základní přehled.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.2.2": {
+    "n": "Pronikám hlouběji do vybrané oblasti",
+    "u1": "Vím, co mě baví a zajímá. Vydržím se něčemu věnovat delší dobu, i když to hned nejde, a vidím, že se zlepšuji.",
+    "u2": "Vím, která témata a činnosti mě zajímají dlouhodobě. Vybrané oblasti se věnuji soustavně a vím, že hlubší porozumění nebo dobré zvládnutí dovednosti vyžaduje čas a cvičení.",
+    "u3": "Vím, co obnáší hlubší ponor: čas, soustavnost a kvalitní zdroje. Vybrané oblasti nebo činnosti se věnuji do hloubky a umím posoudit, jak daleko jsem se dostal/a.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.3.2": {
+    "n": "Zákony zachování a nevratnost",
+    "u1": "Vím, že se látka při změnách neztrácí, jen mění podobu nebo místo(24). Vím, že některé děje probíhají samovolně jen jedním směrem(25).",
+    "u2": "Rozumím, proč se hmotnost při změnách skupenství nemění. Vím, že se pohyb třením mění v teplo. Vím také, že se mnohé látky samy od sebe promíchávají. Vím, že se teplo samo rozptyluje do okolí.",
+    "u3": "Znám zákon zachování hmotnosti a zákon zachování energie(26). Vím, že se energie při dějích přeměňuje z jedné formy na jinou a nakonec se rozptýlí jako teplo(27). Chápu, proč samovolné děje vedou k promíchání a rozptýlení, nikoli naopak(28).",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.3.3": {
+    "n": "Evoluce v přírodě i mimo ni",
+    "u1": "Vím, že se jedinci téhož druhu navzájem liší. Vím, že se vlastnosti dědí z rodičů na potomky.",
+    "u2": "Chápu, že víc potomků zanechají jedinci, kteří jsou lépe přizpůsobeni svému prostředí(40). Rozumím tomu, že všechny organismy jsou navzájem příbuzné(41).",
+    "u3": "Znám tři podmínky evoluce přírodním výběrem: rozdíly mezi jedinci (proměnlivost), dědičnost a rozdílnou úspěšnost v rozmnožování. Rozumím rozdílu mezi přírodním a umělým výběrem(42). Rozumím tomu, jak se vlastnosti dědí. Vím, jak vznikají nové vlastnosti(43). Chápu, proč se evolucí mění populace(44). Znám některé doklady proběhlé evoluce(45). Rozumím tomu, že evoluční vysvětlení některých rysů lidské mysli jsou hypotézy(46).",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.3.4": {
+    "n": "Kumulativní paměť lidstva",
+    "u1": "Rozumím tomu, že se znalosti a dovednosti předávají z generace na generaci, a když se nepředají, zapomenou se.",
+    "u2": "Vím, že znalosti potřebné k výrobě i běžných věcí jsou rozdělené mezi mnoho lidí a generací(52). Vím, že se znalosti mohou hromadit, ale také ztrácet(53). Uvědomuji si, že věcem často rozumím méně, než si myslím(54). Vím, že umělá inteligence čerpá z textů, které napsali lidé(55).",
+    "u3": "Rozumím tomu, že znalosti potřebné k přežití nese kultura předávaná po generace(56). Vím, že lidé obecně přeceňují, jak dobře rozumějí věcem, které denně používají(57). Znám nosiče paměti lidstva od řeči po umělou inteligenci(58).",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.3.5": {
+    "n": "Neviditelná ruka trhu a její meze",
+    "u1": "Vím, že když si lidé rozdělí práci, zvládnou společně víc. Chápu, proč se lidé o společné věci starají hůř než o vlastní(64).",
+    "u2": "Vím, že cena zboží závisí na tom, kolik ho je a kolik lidí o ně stojí(65). Rozumím problému černého pasažéra(66).",
+    "u3": "Rozumím tomu, že cena na trhu vzniká střetem nabídky a poptávky. Vím, jakou informaci může nést cena(67), a co mohou způsobit zásahy do cen(68). Vím, co přináší konkurence. Chápu, co jsou externality(69). Znám podmínky, za kterých lze úspěšně spravovat společné zdroje(70).",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.3.6": {
+    "n": "Jak funguje věda",
+    "u1": "Vím, že pozorování může vyvrátit i představu, které lidé dlouho věřili(79). Znám různé cesty, jak lidé poznávají svět(80).",
+    "u2": "Vím, proč se při pokusu má měnit jen jedna podmínka a ostatní mají zůstat stejné(81). Rozumím tomu, proč se pokusy opakují. Vím, že vědci výsledky zveřejňují a navzájem kontrolují, a díky tomu věda své omyly opravuje(82).",
+    "u3": "Vím, že vědecká hypotéza musí být vyvratitelná(83). Rozumím rozdílu mezi pouhou souvislostí (korelací) a příčinným vztahem. Chápu, k čemu slouží kontrolní skupina(84). Vím, čím se věda liší od pseudovědy(85).",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.3.7": {
+    "n": "Sociální konstrukce reality",
+    "u1": "Vím, že mnoho zvyků a pravidel je věcí dohody(96), a proto se mohou v různých zemích lišit a v průběhu času měnit.",
+    "u2": "Vím, že lidé mají mnohé společné, ale jejich zvyky se mezi kulturami liší(97). Vím, že zvyky přebíráme od lidí kolem sebe.",
+    "u3": "Rozumím pojmu socializace(98). Vím, jak kultura ovlivňuje společenské role. Vím, že kultura ovlivňuje i to, kdy a jak dáváme najevo emoce(99). Vím, co je stereotyp(100). Rozumím rozdílu mezi fakty danými přírodou a fakty, která platí díky dohodě(101).",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.3.8": {
+    "n": "Geopolitika (jen SŠ, popř. 3. trojročí ZŠ)",
+    "u1": "Nezařazeno.",
+    "u2": "Nezařazeno.",
+    "u3": "Vím, že nad státy nestojí žádná autorita, která by vynucovala pravidla. Vím, že jednání států ovlivňují jejich poloha, zdroje a poměr sil.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.4.1": {
+    "n": "Sleduji, kam svět směřuje",
+    "u1": "Vím, že se svět mění a že dřív lidé žili jinak než dnes. Ptám se, jak to bude vypadat, až vyrostu, a všimnu si některých novinek kolem sebe.",
+    "u2": "Vím, že některé změny, třeba v technologiích nebo v přírodě, mohou mít velký vliv na budoucnost. Sleduji novinky v oblasti, která mě zajímá, a umím o nich vyprávět.",
+    "u3": "Znám hlavní výzvy, příležitosti a rizika budoucnosti. Vím, kde čerpat informace o trendech a scénářích budoucnosti. Rozpoznám události, které mohou mít dlouhodobý dopad.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.4.2": {
+    "n": "Pracuji se scénáři a předpověďmi",
+    "u1": "Vím, že budoucnost nikdo nezná jistě a že se odhady mohou splnit i nesplnit. Řeknu, co si myslím, že se stane, a potom si ověřím, jestli jsem měl/a pravdu.",
+    "u2": "Rozliším předpověď, scénář a spekulaci. Vymyslím několik možností, jak se něco může vyvinout. Vím, že předpovědi jsou jen více či méně pravděpodobné, a k těm, které znějí příliš jistě, přistupuji se skepsí.",
+    "u3": "Vytvořím jednoduché scénáře možného vývoje a formuluji předpověď, jejíž přesnost později vyhodnotím. Znám typická zkreslení, která kazí odhady budoucnosti, třeba klam plánování nebo přílišnou sebejistotu. U cizí předpovědi rozpoznám strašení, falešné sliby nebo přání vydávaná za fakta.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.1.3.1": {
+    "n": "× SC 1",
+    "u1": "",
+    "u2": "",
+    "u3": "",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.2.1.3": {
+    "n": "× 2.1.3.3",
+    "u1": "",
+    "u2": "",
+    "u3": "",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.1.3.2": {
+    "n": "× 2.1.1",
+    "u1": "",
+    "u2": "",
+    "u3": "",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.2.3.2": {
+    "n": "Pracuji s nejistotou poznání",
+    "u1": "",
+    "u2": "",
+    "u3": "",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.2.3.3": {
+    "n": "Zacházím se svým míněním (návrh: Tvořím si názor a měním ho podle důkazů)",
+    "u1": "",
+    "u2": "",
+    "u3": "",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.2.1.4": {
+    "n": "– první informace určí výklad dalších",
+    "u1": "",
+    "u2": "",
+    "u3": "",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.1.1": {
+    "n": "Pozoruji sebe sama",
+    "u1": "Vím, že je dobré všímat si toho, co se ve mně děje. Znám jeden jednoduchý způsob, jak se zastavit a všimnout si svého dechu nebo pocitů v těle. S pomocí popíšu, jak se právě cítím.",
+    "u2": "Považuji za užitečné všímat si sám/sama sebe. Znám základní techniky sebepozorování, například vnímání dechu a tělesných pocitů. Samostatně si všimnu a popíšu své aktuální pocity i jednoduché myšlenky.",
+    "u3": "Znám více technik sebepozorování, například vnitřního pozorovatele nebo mindfulness. Umím sledovat své myšlenky, emoce i tělesné pocity a rozlišovat mezi nimi. Pravidelně si všímám toho, co se ve mně děje, a umím to výstižně popsat.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.1.2": {
+    "n": "Reflektuji své myšlení a jednání",
+    "u1": "Vím, že je dobré si po čase povídat o tom, co jsem prožil/a a udělal/a. S podporou dospělého umím přiznat, že jsem udělal/a chybu. Znám jednoduchý způsob, jak si připomenout, co se povedlo a co ne (např. rozhovor s dospělým). Všímám si, že někdo jiný může vidět stejnou situaci jinak než já. S pomocí popíšu, co se stalo a jak jsem se rozhodoval/a, a zkusím říct, co příště udělám jinak.",
+    "u2": "Považuji za užitečné se sám/sama ohlížet za svým myšlením a jednáním. I když je mi to nepříjemné, dokážu si přiznat chybu. Znám a občas samostatně používám jednoduché techniky sebereflexe, například deník nebo sebereflektivní otázky. Všímám si, že u druhých lidí snadno vidím jejich chyby v uvažování, zatímco u sebe ne. Začínám vnímat, v čem se můj pohled na sebe liší od pohledu druhých. Dokážu zrekonstruovat, co jsem udělal/a a proč, a navrhnu, co příště udělám jinak.",
+    "u3": "Sebereflexe je pro mě přirozenou součástí učení se ze zkušeností. Umím si přiznat chybu i v situacích, kdy je to obtížné. Znám a používám více technik sebereflexe. Rozumím základním kognitivním zkreslením, která sebereflexi brání, například kognitivní slepé skvrně a egocentrickému zkreslení. Vím, v čem se můj pohled na sebe obvykle liší od pohledu druhých, a beru to v úvahu. Umím se samostatně podívat na své myšlení a jednání s odstupem, zrekonstruovat, jak jsem k něčemu došel/došla, vyhodnotit to a vyvodit poučení pro příště.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.1.3": {
+    "n": "Skládám si obraz o sobě",
+    "u1": "Chci se dobře znát. Vím, že lidé mají různou povahu. Znám své záliby a to, v čem jsem dobrý/á. S pomocí si to skládám do jednoduchého obrazu o sobě.",
+    "u2": "Vím, co tvoří osobnost (temperament, vlastnosti, rysy). Začínám si všímat vlastních vzorců myšlení, prožívání a chování i svých silných a slabých stránek. Znám své preference. Sám/sama si z toho skládám obraz o sobě a s pomocí ho ověřuji.",
+    "u3": "Rozumím tomu, co tvoří osobnost. Znám své typické vzorce myšlení, prožívání a chování, své vlastnosti a rysy i své silné a slabé stránky, vlohy a limity – včetně toho, kdy mi silná stránka škodí. Vím, co chci a nechci. Umím tyto poznatky samostatně skládat do celkového obrazu sebe a ověřovat ho.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.2.1": {
+    "n": "Rozumím fungování mozku",
+    "u1": "Znám základní části mozku. Vím, že potřebuje spánek, pohyb a jídlo.",
+    "u2": "Vím, které části mozku odpovídají za myšlení, emoce a paměť. Vím, že se mozek učením mění. Poznám, kdy jsem unavený/á, a řeknu si o přestávku.",
+    "u3": "Rozumím, jak mozek funguje při učení, emocích a rozhodování, a co mu prospívá a co škodí. Na evolučním nesouladu vysvětlím, proč nás lákají sladkosti nebo displeje. Úkoly si začínám plánovat podle toho, jak jsem odpočatý/á a soustředěný/á.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.2.2": {
+    "n": "Rozumím fungování mysli",
+    "u1": "Počítám s tím, že se moje mysl může mýlit. Vím, že některé věci dělám automaticky, aniž bych o nich přemýšlel/a.",
+    "u2": "Rozumím rozdílu mezi vědomými a nevědomými procesy mysli. Vím, že mohu přemýšlet konkrétně i abstraktně. Všímám si, že u druhých snáz poznám, když se v úsudku pletou, než u sebe.",
+    "u3": "Orientuji se v druzích myšlení. Vím, co jsou kognitivní zkreslení a jak fungují, vím, že se týkají i mě. Poznám, když uvažuji motivovaně. Znám a u sebe rozpoznám základní obranné mechanismy, například popření nebo racionalizaci.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.2.3": {
+    "n": "Pracuji s pozorností a mentální kapacitou (5)",
+    "u1": "Vím, že je důležité rozhodovat se, čemu věnuji pozornost. Poznám, co mě při práci rozptyluje, a s pomocí to odstraním.",
+    "u2": "Vím, za jakých podmínek se mi dobře soustředí, a snažím se je vytvořit. Všímám si, co mou pozornost typicky odvádí jinam.",
+    "u3": "Rozumím, jak pozornost a pracovní paměť fungují a co ovlivňuje mou mentální kapacitu. Vím, co soustředění podporuje a co narušuje. Znám své typické zdroje rozptýlení a přetížení i velikost své pracovní paměti. Umím zaměřit a udržet pozornost a potlačit rušivý podnět, který mi brání v cíli.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.2.4": {
+    "n": "Pracuji s pamětí",
+    "u1": "Vím, že si někdy nepamatuji přesně. S podporou používám seznam nebo připomínku, abych na něco nezapomněl/a.",
+    "u2": "Rozumím, jak si paměť informace ukládá a vybavuje, a že vzpomínka se může časem změnit. Samostatně používám poznámky a připomínky. Všímám si, na co se v paměti spolehnout a na co ne.",
+    "u3": "Znám typické chyby a zkreslení dlouhodobé paměti. Vím, na co se ve své paměti spolehnout a kde chybuji nejčastěji. Důležité údaje si ověřuji a nespoléhám se jen na paměť.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.2.5": {
+    "n": "Myslím divergentně",
+    "u1": "Vymýšlím vlastní nápady a nebojím se je říct nahlas.",
+    "u2": "K jednomu problému vymyslím více řešení. Znám jednoduché techniky tvořivého myšlení (např. brainstorming) a vím, že se nápady nejdřív sbírají a až potom hodnotí. Všímám si, kdy mě nápady napadají snáz.",
+    "u3": "Používám techniky tvořivého myšlení, například myšlenkové mapy nebo změnu perspektivy. Vím, co tvořivost podporuje a co blokuje, včetně mých vlastních bloků. Spolehlivě rozliším fázi vymýšlení od fáze výběru. Vím, za jakých podmínek mě napadají nové nápady.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.2.6": {
+    "n": "Myslím konvergentně",
+    "u1": "Umím věci porovnat a rozdělit na části. Když si nejsem jistý/á, raději si to rozmyslím, než se hned rozhodnu.",
+    "u2": "Znám základní myšlenkové operace (analýza, syntéza, srovnávání, zobecňování). U jednoduchého rozhodnutí vyjmenuji možnosti a vyberu nejlepší. Vím, že se můžu splést, a jsem ochoten/ochotna to přehodnotit.",
+    "u3": "Rozumím principu konvergentního myšlení a znám širší škálu myšlenkových operací. Znám kroky systematického rozhodování a použiji je u důležitějšího problému. Vím, že rychlé úsudky mohou být zkreslené, a znám některá kognitivní zkreslení při usuzování.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.3.1": {
+    "n": "Rozpoznávám emoce",
+    "u1": "Považuji za užitečné své emoce pojmenovat. Znám více emocí a jejich tělesné projevy, například že mi při strachu buší srdce. Vím, co ve mně obvykle vyvolává radost nebo vztek.",
+    "u2": "Znám širší škálu emocí i jejich typické tělesné a psychické projevy. Rozumím, že emoce má čtyři složky – tělesnou, myšlenky, chování a prožitek. Vysleduji, co konkrétní emoci spustilo, a umím to popsat.",
+    "u3": "Začínám rozumět, k čemu jednotlivé emoce slouží a co nám signalizují. U většiny běžných emocí rozpoznám i jejich složky, u složitějších nebo smíšených pocitů mi to ještě dělá potíže. Všímám si, jaké podněty u mě typicky vyvolávají které emoce.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.3.2": {
+    "n": "Prožívám a reguluji své emoce",
+    "u1": "Emoce si dovolím prožít, i ty nepříjemné. Znám jeden jednoduchý způsob, jak se zklidnit (např. dýchání), a s pomocí ho použiji. Umím emoci vyjádřit pohybem, kresbou nebo hrou.",
+    "u2": "Znám víc technik regulace a vyjadřování emocí. Všímám si, jak se chovám, když mě emoce silně zaplaví. Zkouším, který způsob zklidnění mi funguje nejlépe.",
+    "u3": "Znám širší repertoár technik regulace emocí i způsobů jejich vyjadřování. Vím, které způsoby zklidnění mi nejlépe fungují. Emoce vyjadřuji tak, aby to bylo přijatelné pro mě i okolí.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.4.1": {
+    "n": "Přebírám za sebe odpovědnost",
+    "u1": "Umím si poručit a poslechnout sám/sama sebe i u méně příjemných úkolů. Když se mi něco nepovede, s pomocí zkusím zjistit, co jsem mohl/a udělat jinak, místo abych svalil/a vinu na ostatní.",
+    "u2": "Věřím, že svůj život ovlivňuji především já. Rozliším, co ve své situaci mohu ovlivnit a co ne. Všímám si, kdy mám sklon svalovat vinu na okolnosti.",
+    "u3": "Rozumím pojmu ohnisko kontroly a vím, že vnitřní ohnisko souvisí s vyšší spokojeností a odolností. Rozumím rozdílu mezi proaktivním a reaktivním přístupem. Své úsilí zaměřuji na to, co mohu ovlivnit.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.4.2": {
+    "n": "Buduji žádoucí návyky",
+    "u1": "Vím, že se opakováním můžu něco naučit. S podporou si buduji jednoduchý žádoucí návyk.",
+    "u2": "Znám rozdíl mezi návykem a rutinou. Všímám si svých návyků i zlozvyků. Zkouším budovat žádoucí návyk v malých krocích.",
+    "u3": "Uvědomuji si, že spíš než silná vůle je potřeba dobrá strategie. Znám postupy, jak návyk budovat, měnit i odbourávat – malé kroky, důslednost, sledování pokroku. Samostatně buduji žádoucí návyky a odbourávám nežádoucí.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.4.3": {
+    "n": "Odolávám dopaminovým pokušením",
+    "u1": "Chci umět odolat lákadlům, i když je to těžké. Znám jednoduché příklady závislostí (např. na sladkostech, obrazovkách) a jejich rizik. V základních situacích dokážu říct „ne“. Začínám si všímat, co mě láká.",
+    "u2": "Usiluji o odolávání pokušením. Rozumím hlavním typům závislostí a jejich rizikům. Vím, proč mě lákavé podněty táhnou – že za tím stojí mozek a jeho odměnový systém. Všímám si, které nezdravé návyky mě lákají, a používám jednoduché strategie pro odolání (přesměrování pozornosti, pravidla používání).",
+    "u3": "Rozumím mechanismům vzniku závislosti i tomu, jak mozek reaguje na lákavé podněty. Rozpoznám u sebe sklony k závislostem a preventivně s nimi pracuji. Volím účinnou strategii pro odolání nezdravým lákadlům a záměrně posiluji návyky, které mi v tom pomáhají.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.1.4.4": {
+    "n": "Posuzuji riziko ztráty schopností",
+    "u1": "Vím, že některé věci se musím naučit sám/sama, i když je za mě někdo nebo něco zvládne. S podporou vydržím u toho, co mi hned nejde.",
+    "u2": "Poznám, kdy jsem výsledek dostal/a hotový a kdy jsem k němu došel/došla sám/sama. Vím, že cvikem se schopnosti zlepšují a bez cviku slábnou. Všímám si, čemu se vyhýbám, protože je to pohodlnější.",
+    "u3": "Vím, které schopnosti jsou dnes nejvíc ohrožené tím, že je za mě zastanou nástroje a AI (např. myšlení, paměť, orientace v prostoru). Rozpoznám, o kterou svou schopnost bych se usnadněním mohl/a připravit, a někdy se kvůli tomu vydám těžší cestou. U zvolené cesty vydržím.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.2.1.1": {
+    "n": "Vědomě pracuji s tím, jak nahlížím na situace",
+    "u1": "Považuji za užitečné všímat si dobrých věcí. S pomocí najdu na nepříjemné situaci aspoň něco dobrého. Umím se zasmát i sám/sama sobě.",
+    "u2": "Uvědomuji si, že si mohu vybrat, jak se na situaci dívám. Vím, co mi pomáhá zlepšit náladu. Samostatně si všímám dobrých věcí a jsem za ně vděčný/á. Dokážu se zasmát i nepříjemné situaci.",
+    "u3": "Rozumím, jak výklad situace ovlivňuje mé prožívání – jestli si věci vykládám jako trvalé nebo dočasné, celkové nebo dílčí, způsobené mnou nebo okolnostmi. Vím, jak se obvykle dívám na to, co mě potká. Znám postupy přerámování a vděčnosti a používám je.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.2.1.2": {
+    "n": "Přináším si do života radost",
+    "u1": "Vím, co mě těší, a chci si to dopřávat. Znám víc věcí, které mi dělají radost. S podporou si najdu čas na to, co mě baví.",
+    "u2": "Znám širší repertoár činností, které lidem přinášejí radost. Vím, co mi radost přináší samo o sobě. Samostatně si tyto činnosti vnáším do života.",
+    "u3": "Záleží mi na tom, jak věci prožívám. Vím, co příjemný zážitek prohlubuje a co ho ochuzuje. U příjemného zážitku se učím vědomě prodlévat.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.2.1.3": {
+    "n": "Vyjadřuji, co se ve mně děje",
+    "u1": "Rád/a se projevuji různými způsoby a zkouším nové. Všímám si, že mi vyjádření přináší radost nebo úlevu.",
+    "u2": "Vím, že vnitřní prožitky lze vyjádřit mnoha prostředky, a vím, co mi to může přinášet – radost, úlevu, sebepoznání. Objevuji, které prostředky jsou mi blízké. S podporou se projevím i před ostatními.",
+    "u3": "Vědomě sahám po vyjádření, když potřebuji prožitek uchopit nebo si udělat radost. Vím, které prostředky mi sedí. Vím, že hodnota sebevyjádření nestojí na kvalitě výsledku. Začínám rozlišovat, co chci vyjádřit veřejně a co si ponechat pro sebe.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.2.1.4": {
+    "n": "Chráním si lidský prožitek v technologické éře",
+    "u1": "Vím, že je dobré trávit čas i bez obrazovky. Všímám si, že některé věci si víc užiji naživo.",
+    "u2": "Vážím si vlastního prožitku. Všímám si, kdy mi technologie zážitek prohlubuje (např. hudba, hry) a kdy mě o něj připravuje (např. fotím místo prožívání). Zkouším si vytvořit chvíli bez displeje.",
+    "u3": "Rozumím rizikům i příležitostem, které pro lidské prožívání přinášejí technologie včetně AI. Vím, kdy mi technologie prožitek prohlubují a kdy oplošťují. Umím se rozhodnout, zda u konkrétní činnosti technologii použít, nebo se bez ní obejít.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.3.1.1": {
+    "n": "Vztahuji se ke kulturním kořenům",
+    "u1": "Vím, že žiju v určité zemi a kultuře s vlastní historií. Znám některé důležité události a osobnosti z dějin své země.",
+    "u2": "Uvědomuji si, že mě kultura, ve které žiju, nějak utváří. Znám základní obrysy dějin své země a širšího kulturního okruhu. Vím, co tuto kulturu typicky charakterizuje.",
+    "u3": "Rozumím, jak člověka kulturní prostředí formuje. Znám odlišnosti své kultury od jiných kultur. Začínám rozlišovat, co je obecně lidské a co dané mou kulturou.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.3.1.2": {
+    "n": "Vztahuji se k rodinným kořenům",
+    "u1": "Znám některé zvyklosti a příběhy své rodiny a předků. Vím, že se rodiny mezi sebou v tom, jak žijí, liší.",
+    "u2": "Uvědomuji si, že mě moje rodina nějak utváří. Vím, co je pro mou rodinu typické, a všímám si odlišností od jiných rodin.",
+    "u3": "Rozumím, jak člověka formuje rodina a předci. Vím, co jsem si z rodiny odnesl/a, včetně některých hodnot. Začínám rozlišovat, co z rodinného dědictví mi slouží a co mě svazuje.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.3.2.1": {
+    "n": "Vnímám své potřeby",
+    "u1": "Beru své potřeby vážně. Znám víc svých potřeb – i to, že potřebuji odpočinek, bezpečí nebo pozornost druhých.",
+    "u2": "Vím, co jsou potřeby, pudy a instinkty. Znám základní kategorie lidských potřeb (fyziologické, bezpečí, vztahy, uznání, seberealizace). Začínám rozlišovat, kdy je některá z mých širších potřeb naplněná nebo ne.",
+    "u3": "Znám své potřeby napříč jejich kategoriemi. Rozpoznám, kdy je konkrétní potřeba nenaplněná, i když si to zprvu neuvědomuji (např. že jsem podrážděný/á z nedostatku odpočinku).",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.3.2.2": {
+    "n": "Přijímám sebe sama",
+    "u1": "Vím, co mi jde a co ne, a s pomocí to přijímám. Když se mi něco nepovede, dovolím si to nebrat příliš vážně.",
+    "u2": "Vím, jaké role v životě mám (jsem sourozenec, kamarád, žák). Rozlišuji, co na sobě mohu ovlivnit (chování, dovednosti) a co ne (výška, vzhled). Poznám, co na sobě přijímám snadno a co obtížněji.",
+    "u3": "Vím, co tvoří identitu člověka a začínám rozumět, kým se cítím být a co pro mě tyto příslušnosti znamenají. I s proměnami těla v dospívání se snažím přijímat. Znám některé podoby narušeného vztahu k sobě a všímám si jich u sebe.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.3.2.3": {
+    "n": "Buduji sebedůvěru",
+    "u1": "Věřím, že když si věc trénuji, půjde mi líp. Vím, v čem už si věřím a v čem ještě ne. Když se mi něco nepovede, zkusím to znovu místo toho, abych to vzdal/a.",
+    "u2": "Sebedůvěru chápu jako něco, co mohu budovat, ne jako danou vlastnost. Všímám si, co mou sebedůvěru posiluje (úspěch, pochvala) a co ji sráží (neúspěch, posměch). Opírám se o to, co už umím, abych se pustil/a i do těžšího úkolu.",
+    "u3": "Rozumím, jak sebedůvěra vzniká – že roste se zkušeností zvládnutí. Vím, v čem si věřím a v čem ne, i proč. Umím se vypořádat s tím, co mou sebedůvěru podrývá (např. neúspěch nebo kritika), a nenechám se tím odradit.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.3.3.1": {
+    "n": "Vyznám se ve svých přáních a snech",
+    "u1": "Znám svá přání a umím je pojmenovat.",
+    "u2": "Rozumím rozdílu mezi tím, co potřebuji, a tím, co si jen přeji. Znám i některé své větší sny (čím chci být, co chci zažít).",
+    "u3": "Rozlišuji potřebu, přání a sen. Znám svá přání a sny a umím je roztřídit (např. podle oblastí života nebo podle toho, jak jsou reálné).",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.3.3.2": {
+    "n": "Vyznám se ve svých hodnotách",
+    "u1": "Považuji za užitečné vědět, na čem mi záleží. Umím pojmenovat některé věci, které jsou pro mě důležité (kamarádství, pravda).",
+    "u2": "Vím, co jsou hodnoty a jak se projevují v tom, jak se chovám. Postupně rozpoznávám svůj hodnotový žebříček – vím, co je pro mě důležitější a co méně.",
+    "u3": "Orientuji se v tom, že různí lidé a kultury mohou mít různé hodnotové rámce. Všímám si, když se mé hodnoty dostávají do vzájemného napětí (např. upřímnost a ohleduplnost). Své hodnoty umím pojmenovat a seřadit.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.3.3.3": {
+    "n": "Hledám, co dává mému životu smysl",
+    "u1": "Vím, co mě baví a s kým rád/a trávím čas. Cítím, že některé věci mají pro mě větší význam než jiné.",
+    "u2": "Uvědomuji si, že některé činnosti a vztahy mi dávají pocit, že na nich záleží víc než na jiných. Začínám si klást otázku, co by mě v životě mohlo naplňovat.",
+    "u3": "Otázku smyslu považuji za důležitou. Vím, že lidé nacházejí smysl různě – v tvorbě a práci, ve vztazích, nebo v tom, jak se stavějí k těžkým situacím. Hledám, co je smysluplné pro mě.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "3.3.3.4": {
+    "n": "Utvářím si vztah k duchovním otázkám",
+    "u1": "Vím, že lidé věří v různé věci a mají různá náboženství. Prožitek úžasu nad něčím velkým mě baví vyhledávat.",
+    "u2": "Duchovní otázky považuji za hodné zkoumání. Znám některé základní podoby víry a náboženství. Všímám si, kdy sám/sama zažívám pocit něčeho přesahujícího mě.",
+    "u3": "Orientuji se v základních podobách víry, náboženství a spirituality, včetně toho, že duchovní prožitek nemusí být náboženský. Přemýšlím o tom, jak to mám s vírou a spiritualitou já.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.1.1.1": {
+    "n": "Držím se základů morálky",
+    "u1": "Vím, proč je důležité jednat poctivě, a nekradu ani nepodvádím při hře. Dokážu se přiznat k chybě a říct pravdu, i když vím, že z toho budu mít nepříjemnosti. Každodenní spory zvládám řešit bez fyzického nebo slovního ubližování druhým.",
+    "u2": "Rozpoznám nepoctivost, jako je klam, podvod nebo porušení slibu, a záleží mi na tom, abych se jim vyhýbal/a. Neskrývám pravdu před učiteli ani kamarády, i když mi hrozí dočasná nevýhoda. Konflikty v kolektivu řeším vědomě bez ubližování lidem či přírodě.",
+    "u3": "Rozumím smyslu univerzálních morálních zásad (např. Desatero). Odmítám manipulaci a plagiátorství při školní práci a ujasňuji si svá vlastní pravidla, kterými se chci v životě řídit. Dokážu říct pravdu a jednat poctivě i pod silným tlakem vrstevníků.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.1.1.2": {
+    "n": "Rozhoduji se o tom, co je správné",
+    "u1": "Při rozhodování myslím na to, jak mé činy ovlivní lidi kolem mě, a chci, aby to bylo pro všechny férové. Dokážu si představit, jak se v dané situaci cítí někdo jiný (kamarád, sourozenec). Když si nejsem jistý/á, co je správné, pomáhá mi opřít se o pravidla třídy nebo o radu dospělého.",
+    "u2": "Začínám si uvědomovat, co je pro mě v životě důležité a jaké hodnoty (např. přátelství, férovost) chci sám/sama zastávat. V náročných situacích zvažuji více pohledů a pomáhám si otázkami: „Co kdyby se tak chovali všichni?“ nebo „Jak by bylo mně na jeho místě?“. Přijímám, že správná volba může být někdy nejednoznačná.",
+    "u3": "Při etickém rozhodování se už vědomě řídím svým vlastním žebříčkem hodnot a morálními zásadami. Využívám test publicity (zda bych to obhájil/a veřejně) a test časového odstupu, abych dohlédl/a na dlouhodobé dopady svých činů. Chápu, že etické situace jsou složité a plné nejistoty, přesto se snažím jednat spravedlivě i pod tlakem.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.1.1.3": {
+    "n": "Jednám v souladu se svým svědomím",
+    "u1": "Chci jednat správně, i když mě nikdo nekontroluje. Uvědomuji si, pokud občas poruším pravidla jen ze strachu z trestu nebo z čisté pohodlnosti, protože mlčet je snazší. Učím se tyto pocity překonávat a poslechnout své svědomí.",
+    "u2": "Vím, že lidé často jednají proti svému svědomí kvůli strachu ze ztráty kamarádů nebo pro okamžitý vlastní prospěch. Záleží mi na tom, abych zůstal/a věrný/á tomu, co je správné. Snažím se aktivně podle toho zachovat, i když mě to stojí výhodu nebo pohodlí.",
+    "u3": "Uvědomuji si, jak mohou mé morální rozhodování vteřinově přebít silné emoce (vztek, pýcha, panika). Chci jednat v souladu se svým svědomím i pod tlakem vrstevníků. Umím podle něj jednat i v situacích, kdy mě to stojí velké úsilí a hrozí mi ztráta postavení v kolektivu.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.1.1.4": {
+    "n": "Zvažuji, co je legální a legitimní",
+    "u1": "Rozumím tomu, že pravidla nás chrání, a vím, co se ve škole smí a nesmí. Někdy se mi ale zdá, že je nějaký příkaz nespravedlivý a bije se s mým pocitem férovosti. V takové chvíli se snažím najít způsob, jak udělat dobrou a správnou věc, aniž bych školní pravidla schválně porušil/a.",
+    "u2": "Chápu, že společnost se řídí zákony, a umím se zorientovat v tom, co už je protiprávní. Uvědomuji si, že to, co je podle zákona, nemusí být vždy lidsky spravedlivé. Když se pravidla dostanou do střetu s mým cítěním, záměrně hledám cesty, jak se zachovat správně a zároveň nedostat sebe ani nikoho jiného do potíží s pravidly nebo zákonem.",
+    "u3": "Rozumím rozdílu mezi právem, morálkou a spravedlností a vím, jak funguje náš právní systém. Poznám situace, kdy se moje vnitřní představa o morálce dostává do střetu se zákony. V těchto momentech aktivně vyhledávám legální cesty, které mi však zároveň dovolí zachovat se v souladu s mým svědomím.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.1.1.5": {
+    "n": "Přijímám odpovědnost za své jednání",
+    "u1": "Přijímám odpovědnost za to, co udělám, a nesnažím se vymlouvat na okolí. Chci své přešlapy napravovat, protože vím, jak velký význam má opravdová omluva pro usmíření. Když někomu způsobím škodu, dokážu situaci vysvětlit a nabídnout pomoc s nápravou věci.",
+    "u2": "Vím, že lidé své chyby často bagatelizují slovy „vždyť se nic vážného nestalo“ nebo je racionalizují, aby vypadali lépe. Já se chci chovat poctivě, proto tyto výmluvy odmítám a k vlastnímu selhání se otevřeně přiznám. Umím se opravdově omluvit, vysvětlit své jednání bez vytáček a aktivně pracovat na odčinění škody.",
+    "u3": "Rozpoznám, když se lidé snaží rozptýlit svou odpovědnost v partě nebo vinu přesunout na někoho jiného. Jsem připraven/a nést následky svého jednání sám za sebe a své morální přešlapy chci napravovat. K nápravě etických selhání účinně využívám kombinaci upřímné omluvy, otevřeného vysvětlení a adekvátní náhrady.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.2.1.1": {
+    "n": "Pečuji o své blízké okolí",
+    "u1": "Uvědomuji si, která prostředí a věci využívám společně s druhými, a chci, aby se v nich všichni cítili dobře. Bez pobízení si po sobě uklízím své pracovní místo a šetrně zacházím se společnými školními pomůckami. Dokážu pro naše sdílené prostředí udělat něco navíc, například zaliji květiny.",
+    "u2": "Vnímám, že když se někde nechá nepořádek nebo poničená věc, místo rychle přitahuje další spoušť. Záleží mi na tom, abychom měli pěkné okolí, proto pečuji o společné prostory a zdroje v našem městě či škole. Když je potřeba, udělám pro zvelebení naší komunity, školy nebo parku něco nad rámec svých povinností.",
+    "u3": "Rozumím teorii rozbitých oken i problému černého pasažéra a vím, jak oba tyto jevy negativně ovlivňují naše okolí. Jasně si uvědomuji, jaká fyzická i digitální sdílená prostředí a zdroje každý den využívám. Chci, aby tato místa vzkvétala, proto nespoléhám na to, že práci odvedou druzí, a jsem aktivní.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.2.2.1": {
+    "n": "Pomáhám jiným",
+    "u1": "Vím, že pomoct se dá vyslechnutím, radou nebo prací, a znám základní pomoc v nouzi (průvodce, lékař, hasiči, policie). Než pomůžu, zeptám se, jestli o to druhý stojí.",
+    "u2": "Rozlišuji, zda druhý potřebuje povzbudit, poradit, nebo prakticky pomoct. Nečekám, že pomůže někdo jiný, a vím, kdy už na pomoc nestačím.",
+    "u3": "Znám druhy sociální opory, hlavní služby pro lidi v nouzi a efekt přihlížejícího. Pomáhám důstojně podle skutečné potřeby a umím posoudit, kdy je lepší zprostředkovat odbornou pomoc.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.2.2.2": {
+    "n": "Dělám jiným radost",
+    "u1": "Vím, že radost dělá laskavost, ocenění, dárek nebo společný čas. Začínám chápat, že druhé nemusí těšit totéž co mě.",
+    "u2": "Umím odhadnout, co potěší konkrétního člověka. K dělání radosti využívám to, co sám/sama umím a mám.",
+    "u3": "Dělám radost i lidem, které tolik neznám, a nic za to nečekám. Umím přinést něco „navíc“ pro celou skupinu.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.2.3.1": {
+    "n": "Zastanu se druhého",
+    "u1": "Rozpoznám zlé chování a přímé ubližování mezi dětmi a záleží mi na tom, abych nespravedlnost nenechal/a jen tak. Vím, kdo v mé třídě často čelí posměchu, a chci se ho zastat, i když se u toho trochu bojím. Umím slovně zasáhnout, vzít spolužáka pryč z nepříjemné situace nebo přivolat pomoc učitele.",
+    "u2": "Rozlišuji fyzické, verbální i skryté ubližování, jako je kyberšikana nebo záměrné přehlížení v partě. Uvědomuji si, že se lidé často nezastanou oběti ze strachu, že je kolektiv vyčlení, ale já jsem ochoten/ochotna toto riziko podstoupit. Umím nevhodné chování bezpečně pojmenovat, podpořit zasaženého spolužáka a situaci správně nahlásit dospělým.",
+    "u3": "Rozumím psychologickým mechanismům, jako je efekt přihlížejícího nebo konformita, a nenechám se jimi ochromit, když se v mém okolí děje křivda. Všímám si, zda šikaně či posměchu nečelí lidé, kteří jsou zranitelnější. Znám své limity, a proto volím způsob zastání, který je účinný, pro mě přiměřeně bezpečný a v případě potřeby zapojí dospělé či odbornou pomoc.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.3.1.1": {
+    "n": "Hledám, kde je třeba přispět",
+    "u1": "Záleží mi na tom, aby moje škola a město byly dobrým místem k životu. Dokážu rozpoznat problémy ve svém širším okolí, jako je ničení přírody v parku nebo osamělost některých lidí. Přemýšlím o tom, co by se dalo v mém okolí zlepšit, a hledám způsoby, jak tam aktivně pomoci.",
+    "u2": "Chci, aby byl svět celkově lepším místem, a zajímám se o základní společenské a ekologické problémy v České republice i ve světě. Dokážu vyhledat a posoudit informace o tom, co naši společnost aktuálně trápí. Vnímám, kde je pomoc potřebná, a vyhodnocuji, jak se do řešení těchto problémů mohu sám/sama zapojit.",
+    "u3": "Vyznám se v hlavních současných výzvách, které hýbou naší společností i planetou, a mám ponětí o cílech udržitelného rozvoje OSN (SDGs). Chci aktivně přispívat k tomu, aby byl svět dobré místo k životu, a přemýšlím v globálních souvislostech. Zkouším posoudit různé společenské problémy a vyhodnotit, které oblasti pomoci jsou zrovna nejvíce naléhavé.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.3.1.2": {
+    "n": "Pomáhám zlepšovat svět",
+    "u1": "Vím, že mohu pomáhat svým časem nebo darováním věcí. Snažím se odhadnout, kolik sil a času mohu pomoci věnovat, a společně s rodinou nebo třídou vyberu a zrealizuji vhodný dobrý skutek.",
+    "u2": "Znám různé způsoby, jak pomáhat, a vím o některých dobročinných organizacích v ČR. Přemýšlím o tom, aby moje pomoc byla zvládnutelná a skutečně prospěšná. Umím odhadnout dopady svého jednání a vybrat si aktivitu, pomoc, která pro mne bude zvládnutelná.",
+    "u3": "Záleží mi na tom, aby moje pomoc společnosti byla efektivní a nepřinesla více škody než užitku. Vyznám se v různých formách přispění, včetně finančního dárcovství a šíření povědomí, a znám přední dobročinné iniciativy u nás i ve světě. Vím, kolik svého času a peněz mohu darovat, a samostatně volím a uskutečňuji smysluplnou pomoc.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.3.1.3": {
+    "n": "Stavím se společenskému zlu(4a)",
+    "u1": "Rozpoznám zlé jednání, na kterém se podílí více lidí, a chápu, že správnost jednání nezávisí na tom, kolik lidí ho dělá. Vím, že když nikdo nic neudělá, zlo může pokračovat. Odmítnu se na zlu podílet, vyjádřím nesouhlas a vyhledám pomoc dospělého, i když mě to může stát přízeň ostatních.",
+    "u2": "Rozpoznám a pojmenuji zlo i v širším společenství. Rozumím tomu, proč se lidé ke zlu přidávají nebo mlčí, a vím, že pasivita umožňuje zlu se šířit. Znám základní způsoby, jak se zlu postavit, a s podporou dospělého volím přiměřený způsob reakce. Začínám si ujasňovat své hranice vůči zlu",
+    "u3": "Rozumím mechanismům, které vedou k pasivitě vůči zlu nebo k účasti na něm, a chápu, k čemu může pasivita společnosti vůči zlu vést. Samostatně posoudím závažnost zla, svou odpovědnost v dané situaci i rizika jednotlivých způsobů, jak se zlu postavit. Mám jasné hranice toho, jaké zlo netoleruji, a dokážu podle těchto hranic jednat i přes případný strach a nepohodlí.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.3.2.1": {
+    "n": "Chráním přírodu a planetu",
+    "u1": "Je pro mě důležité chránit přírodu, proto v ní nenechávám odpadky a neničím ji. Uvědomuji si, že věci, které si kupuji nebo vyhazuji, mají vliv na životní prostředí. Snažím se snižovat množství svého odpadu a šetřit vodou.",
+    "u2": "Vyznám se v základních ekologických problémech a vím, jak lidská činnost naši planetu poškozuje. Přemýšlím, jak můj každodenní životní styl (např. doprava nebo výběr svačiny) ovlivňuje přírodu a vidím konkrétní příležitosti, kde se mohu zlepšit; některé i uvedu v život. Využívám jednoduchá kritéria, abych omezil/a svůj negativní dopad na životní prostředí.",
+    "u3": "Znám hlavní současné ekologické problémy a rozumím kritériím pro posuzování dopadu člověka na planetu. Chci se chovat šetrně, proto při svých spotřebních rozhodnutích vědomě vyhledávám cesty, jak svou ekologickou stopu minimalizovat. Zapojuji se do péče o přírodu ve svém okolí nebo do aktivit pro její obnovu.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.3.2.2": {
+    "n": "Chráním liberální demokracii",
+    "u1": "Rozumím tomu, že spravedlivá pravidla a volba zástupců (např. třídního mluvčího) nám pomáhají žít v klidu a bezpečí. Vím, že každý člověk má právo na svobodu a vlastní názor. Záleží mi na férovém jednání a ozvu se, pokud někdo někomu zakazuje mluvit nebo mu bezdůvodně ubírá jeho práva.",
+    "u2": "Vnímám, jak funguje domluva a zastupitelská pravidla ve školním parlamentu i v našem městě. Uvědomuji si, že základní lidská práva jsou nezbytná pro svobodný život všech lidí bez rozdílu. Dokážu rozpoznat, když se v mém okolí pravidla ohýbají na úkor svobody druhých, a chci se za férové prostředí postavit.",
+    "u3": "Rozumím hlavním znakům demokratického právního státu, orientuji se v základech našeho politického systému a vím, kde jsou lidská práva zakotvena. Považuji demokracii za hodnotu, kterou je třeba chránit před nespravedlností. Umím vyhodnotit zjevné situace, kdy jsou svoboda či vláda práva ohroženy, a vím, jak se proti tomu jako občan aktivně vyjádřit.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.3.2.3": {
+    "n": "Kultivuji fyzický i digitální prostor a posiluji společenskou důvěru [g][h]",
+    "u1": "Uvědomuji si, že to, jak se chovám ve škole nebo ve společných chatech, přímo ovlivňuje náladu ostatních. Chovám se tak, abych nepoškozoval/a věci kolem sebe ani neubližoval/a lidem v digitálním světě. Když má někdo jiný názor nebo žije jinak než já, hned ho neodsuzuji a učím se mu naslouchat.",
+    "u2": "Chápu, že zanedbané okolí nebo toxické prostředí na internetu kazí kvalitu života nám všem, a chci tomu aktivně předcházet. Uvědomuji si, že se přirozeně bavím spíše s lidmi, kteří jsou mi podobní, a hlídám si své vlastní předsudky vůči těm ostatním. Dokážu naslouchat spolužákům s odlišnými názory bez okamžitého odsuzování a vedu rozhovor tak, abychom hledali shodu, nebo si alespoň lépe porozuměli. Aktivně přispívám k bezpečné atmosféře v komunitě a odmítám se jen lhostejně dívat, když někdo prostor kolem nás ničí.",
+    "u3": "Rozumím tomu, jak sociální bubliny a polarizace rozdělují naši společnost a jak toxické online prostředí ničí vzájemnou důvěru. Znám své vlastní předsudky vůči jiným názorovým či sociálním skupinám a cíleně s nimi pracuji, abych nikoho apriorně neodsuzoval/a. Dokážu vést dialog způsobem, který lidi spojuje. Vím, jak svým chováním ovlivňuji veřejný prostor, a vědomě zvažuji, kdy se zapojit do jeho kultivace.  Informace a další obsah sdílím etickými postupy, způsoby a prostředky odpovídajícími konkrétní situaci.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "6.3.2.4": {
+    "n": "Hájím rovná práva všech",
+    "u1": "Uvědomuji si, že spousta věcí v mém životě – jako je zdraví, zázemí rodiny nebo možnost chodit do školy – není pro každého na světě samozřejmostí. Záleží mi na pomoci lidem, kteří čelí těžkým podmínkám nebo handicapům, i když je osobně neznám. Společně se třídou nebo rodinou se zapojuji do organizovaných sbírek a projektů, které těmto znevýhodněným lidem pomáhají.",
+    "u2": "Vnímám svá vlastní privilegia a výhody, které mám oproti ostatním. Vyznám se v základních problémech, které trápí znevýhodněné skupiny v naší zemi, jako je sociální slabost nebo tělesné postižení. Považuji za důležité se těchto lidí zastávat a umím si vybrat spolehlivé charitativní organizace, skrze které jim mohu cíleně pomoci.",
+    "u3": "Vím, jaká sociální a ekonomická privilegia v životě mám a jak mě oproti znevýhodněným lidem staví do výhodnější startovní pozice. Orientuji se v hlavních sociálních problémech současnosti a znám základní možnosti jejich řešení. Chci aktivně podávat ruku slabším, proto příležitostně finančně či materiálně podpořím systémové projekty, které tyto potíže neřeší jen jednorázově, ale odstraňují jejich příčiny.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.1.1.2": {
+    "n": "Vyhledávám příležitosti pro svou aktivitu",
+    "u1": "Věřím, že i já můžu něco kolem sebe zlepšit. Najdu a popíšu jednoduchý problém ve svém okolí. S pomocí rozliším, co můžu ovlivnit a co ne.",
+    "u2": "Zjišťuji, co ostatní potřebují, pomocí jednoduchých otázek a rozhovorů. Znám svou sféru vlivu a vybírám si příležitosti, které zvládnu. Umím pojmenovat, čeho chci svou aktivitou dosáhnout.",
+    "u3": "Zjišťuji potřeby lidí spolehlivě, s ohledem na možná zkreslení odpovědí. Uvědomuji si, že mé nastavení i okolí ovlivňují, jakých problémů si všímám. Vyhodnocuji své možnosti, silné stránky i limity a podle toho volím příležitost.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.1.1.3": {
+    "n": "Předvídám a vyhodnocuji dopady v provázaném světě",
+    "u1": "Předvídám jednoduché důsledky svého jednání a chápu, že za ně nesu odpovědnost. Ptám se, proč věci fungují tak, jak fungují.",
+    "u2": "Chápu, že věci kolem nás jsou propojené a jedna změna může vyvolat další, i nečekané. Hledám příčiny problémů, nejen jejich projevy. Rozliším jednoduchý problém od složitého.",
+    "u3": "Rozumím základům systémového myšlení a umím zakreslit vztahy v jednoduchém systému. Znám koncept pákových bodů. Předvídám i vedlejší a dlouhodobé dopady své aktivity.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.1.1.4": {
+    "n": "Zvažuji, co mi aktivita přinese a vezme",
+    "u1": "Chápu, že když se do něčeho zapojím, něco mi to dá a něco to bude stát. S pomocí dospělého se rozhodnu, jestli se zapojím, a vím, že „ne“ je také v pořádku.",
+    "u2": "Zapojuji se proto, že chci, ne kvůli pochvale nebo tlaku okolí. Předem si rozmyslím, co od zapojení čekám a co mě bude stát. Všimnu si, co se mnou dělá úspěch i nezdar.",
+    "u3": "Mám povědomí o tom, co může veřejná angažovanost dát i vzít, včetně kritiky a nenávistných reakcí. Vím, jak na lidi působí lajky a pozornost. Rozhoduji se vědomě, zda a v jaké míře se zapojím, a uvědomuji si hranice toho, čeho jsem připraven/a se vzdát.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.2.1.1": {
+    "n": "Pracuji s pozorností, veřejnou debatou a vlivem médií",
+    "u1": "Přizpůsobím, jak něco sděluji, tomu, komu to říkám (spolužákům, rodičům). Chápu, že to, co zveřejním, uvidí i další lidé, a promyslím si to.",
+    "u2": "Vím, že média a sociální sítě vybírají, co lidé uvidí, a že existují bubliny. Své sdělení opírám o věcné argumenty. S pomocí připravím příspěvek nebo plakát pro konkrétní cílovou skupinu.",
+    "u3": "Chápu, jak se ve společnosti posouvá, co lidé považují za normální, a znám princip Overtonova okna. Vím, jak fungují algoritmy a co dělá téma zajímavým pro novináře. Volím formu a kanál komunikace podle cílové skupiny a situace.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.2.1.2": {
+    "n": "Ovlivňuji ostatní vzděláváním a osvětou",
+    "u1": "S pomocí dospělého vysvětlím spolužákovi něco, co umím, a ověřím si, že tomu porozuměl. Při vysvětlování používám příklady a obrázky.",
+    "u2": "Vysvětlím téma tak, aby mu porozuměli i ti, kdo o něm nic nevědí, a nezkreslím přitom jeho podstatu. Připravím jednoduchý materiál, třeba návod nebo prezentaci. Vím, že lidé lépe chápou nové věci, když navazují na to, co už znají.",
+    "u3": "Naplánuji krátkou lekci nebo osvětovou aktivitu se srozumitelným cílem a logickým postupem. Vedu skupinu a pracuji s pozorností účastníků. Nechávám lidem prostor pro vlastní úsudek, místo abych jim předával/a hotový názor.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.2.1.3": {
+    "n": "Promlouvám k ostatním skrze umění",
+    "u1": "Vyjádřím uměleckou formou, co si myslím o něčem kolem sebe. Řeknu, o čem podle mě je umělecké dílo, a všimnu si, že ho ostatní mohou vnímat jinak.",
+    "u2": "Vím, že umění může lidi bavit, ale i upozorňovat na problémy a měnit jejich pohled. Zpracuji společenské téma jednoduchou uměleckou formou a představím ho ostatním. Řeknu, které dílo mě přimělo dívat se na věci jinak a proč.",
+    "u3": "Znám různé formy uměleckého vyjádření a volím tu, která se k tématu a publiku hodí. Analyzuji, jakými prostředky dílo působí na diváky. Prezentuji tvorbu tak, aby zaujala a vyvolala diskuzi.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.2.2.1": {
+    "n": "Prosazuji svůj záměr tam, kde se rozhoduje",
+    "u1": "Vím, kdo ve škole o čem rozhoduje, a se svým návrhem se obrátím na správného člověka. S pomocí dospělého předložím návrh třeba ve školním parlamentu nebo na komunitním kruhu.",
+    "u2": "Chápu, že vliv nemají jen ti, kdo oficiálně rozhodují, ale i ti, na které ostatní dají. Zjistím, jak se ve škole rozhoduje, a podle toho volím postup. Vnímám politiku jako cestu, jak něco změnit, ne jako něco paušálně špatného.",
+    "u3": "Rozumím úrovním rozhodování od školy přes obec a kraj po stát a EU. Zjistím, kdo o mé věci rozhoduje a kudy k němu vede cesta. Dokážu věc dostat k těm, kdo rozhodují, třeba peticí.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.2.2.2": {
+    "n": "Využívám stávající pravidla k prosazování společenských změn",
+    "u1": "Když chci něco zlepšit nebo ochránit, odvolám se na pravidla třídy nebo školy. Vím, na koho se ve škole obrátit, když se pravidla nedodržují.",
+    "u2": "Vím, že i ve společnosti platí zákony, které chrání věci důležité pro všechny (přírodu, bezpečnost, práva lidí), a že na jejich dodržování dohlížejí instituce. S pomocí napíšu formální žádost nebo stížnost ve škole.",
+    "u3": "Znám základní právní nástroje, jako je stížnost nebo žádost o informace. Jsem připraven/a je použít, když chci něco změnit. S pomocí dospělého podám žádost na úřad.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.2.2.3": {
+    "n": "Měním a tvořím pravidla",
+    "u1": "Řeknu, když mi nějaké pravidlo připadá nespravedlivé nebo nefunguje. S pomocí dospělého navrhnu jednoduché pravidlo pro řešení problému ve třídě. Všimnu si, jestli sám/sama dodržuji pravidla, která chci po druhých.",
+    "u2": "Chápu, k čemu pravidla slouží a co dělá pravidlo dobrým (je jasné, spravedlivé a dá se dodržet). Zjistím, které pravidlo je potřeba změnit nebo doplnit. Vím, jak se ve škole pravidla mění, a navrhnu změnu, třeba ve školním parlamentu.",
+    "u3": "Navrhnu srozumitelné a praktické pravidlo a promyslím, jaké může mít vedlejší účinky. Vím, jak vznikají pravidla v obci, ve škole nebo ve spolku, a s pomocí se zapojím, třeba do participativního rozpočtu.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.2.3.1": {
+    "n": "Měním chování pomocí úprav podmínek",
+    "u1": "S pomocí dospělého navrhnu, jak upravit prostředí ve třídě, aby se nám něco dařilo snáz. Sleduji, jestli úprava opravdu funguje.",
+    "u2": "Chápu, že lidi ovlivňují odměny, překážky i uspořádání prostoru. Pozoruji, jak se lidé v určité situaci skutečně chovají, a podle toho navrhnu úpravu. Zvažuji, jestli místo přemlouvání nepomůže spíš změnit podmínky.",
+    "u3": "Znám koncept nudgingu a umím ho využít k usnadnění žádoucího chování. Rozliším úpravu podmínek v zájmu lidí od manipulace a poznám některé dark patterns. Z chování lidí vyčtu, jak nastavené podmínky ve skutečnosti fungují.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.2.3.2": {
+    "n": "Měním svět technologiemi a objevy",
+    "u1": "Vím, že lidé vymysleli spoustu věcí, které dřív nešly (světlo, letadla, telefony). Použiji jednoduchou technologii nebo nástroj, abych dosáhl/a toho, co chci.",
+    "u2": "Znám příklady objevů, které změnily svět, a vím, že nové technologie mohou přinést i problémy. Chápu, že co dnes nejde, může být jednou možné. S pomocí zkoumám problém, na který neznám hotové řešení.",
+    "u3": "Chápu, jak nové poznání putuje od výzkumu až do běžného života. Ptám se, jak byl objev ověřen a kde má své hranice. Využívám dostupné technologie a poznatky k dosažení svého záměru.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.3.1.1": {
+    "n": "Inspiruji a získávám podporu",
+    "u1": "Vysvětlím ostatním, proč je pro mě můj nápad důležitý, a pozvu je ke spolupráci. Mluvím přitom po svém, nehraju si na někoho jiného.",
+    "u2": "Vím, že lidi přesvědčí nejen fakta, ale i příběh a emoce. Připravím sdělení, které pro můj nápad získá další lidi. Uvědomuji si, jaký způsob vyjadřování je mi blízký a v čem jsem přesvědčivý/á.",
+    "u3": "Chápu, proč lidé mohou s něčím souhlasit, a přesto se nezapojit, a vím, co je k jednání přivede. Vím, jak se podpora pro myšlenku šíří a jakou roli mají první následovníci. Kombinuji příběh, argumenty a data a umím téma přeložit do hesla nebo obrázku.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.3.1.2": {
+    "n": "Spolupracuji v týmu",
+    "u1": "Vím, že společně zvládneme víc než každý sám. Převezmu ve skupině úkol a dotáhnu ho. Všímám si, že každý umí něco jiného.",
+    "u2": "Domluvím se s ostatními, kdo co udělá, a svou práci s nimi průběžně ladím. Zkouším v týmu různé role a všímám si, jak se ve skupině chovám. Za výsledek se cítím odpovědný/á spolu s ostatními.",
+    "u3": "Znám různé týmové role a vím, které mi vyhovují. Chápu, že různorodost lidí je pro tým přínosem. Hlídám návaznosti mezi svou prací a prací ostatních.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.3.1.3": {
+    "n": "Vedu a motivuji ostatní",
+    "u1": "S pomocí dospělého vedu malou skupinu při jednoduchém úkolu. Všímám si, jestli všichni vědí, co mají dělat, a jestli je to baví.",
+    "u2": "Vedu skupinu při společném úkolu a rozdělím práci tak, aby se zapojili všichni. Vím, že lidi víc motivuje ocenění a viditelný pokrok než příkazy. Všímám si, co se mnou dělá, když vedu, a jsem ochoten/ochotna vedení předat.",
+    "u3": "Znám různé styly vedení a vím, který mi vyhovuje. Vedu poradu týmu k rozhodnutí a znám různé způsoby společného rozhodování. Svěřuji ostatním odpovědnost a beru vedení jako službu týmu, ne jako moc.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.3.2.1": {
+    "n": "Tvořím, testuji a upravuji nápady",
+    "u1": "Svůj nápad nakreslím nebo postavím z jednoduchých materiálů a ukážu ho ostatním. Nepovedený pokus beru jako součást hledání.",
+    "u2": "K jednomu nápadu vymyslím několik variant řešení. Vyzkouším nápad nanečisto, třeba modelem nebo scénkou, a podle reakcí ho upravím. Vím, jak si nápady nejraději zaznamenávám.",
+    "u3": "Znám fáze kreativního procesu a techniky, které ho podporují. O zpětnou vazbu k nápadu si říkám co nejdřív, dokud se dá snadno upravit. Volím vhodný způsob prototypování podle toho, co potřebuji ověřit.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.3.2.2": {
+    "n": "Vybírám řešení a plánuji projekt",
+    "u1": "S pomocí dospělého rozdělím svůj nápad na kroky a seřadím je. Řeknu si o věci nebo pomoc, které potřebuji.",
+    "u2": "Vyberu z více řešení to, které přinese nejvíc za co nejmenší úsilí. Sestavím jednoduchý plán s kroky a termíny. Všímám si, jestli mi věci obvykle trvají déle, než čekám.",
+    "u3": "Posoudím, zda se řešení vyplatí, a zvážím jeho rizika. Plán doplním o priority, milníky a odpovědnosti. Odhadnu potřebné zdroje a sestavím jednoduchý rozpočet.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.3.2.3": {
+    "n": "Řídím projekt a reaguji na překážky",
+    "u1": "S pomocí dospělého kontroluji, jestli postupuji podle plánu. Když narazím na překážku, hledám, jak ji překonat.",
+    "u2": "Sám/sama si hlídám, jak daleko jsem se svou prací, a všimnu si, když nestíhám. Podle toho upravím plán. Předem si promyslím, co se může pokazit.",
+    "u3": "Sleduji stav projektu pomocí milníků a kontrolních bodů. Odhadnu, jak pravděpodobná a vážná jsou rizika, a připravím si záložní řešení. Nezdar beru jako příležitost k poučení a úpravě plánu.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.3.2.4": {
+    "n": "Uzavírám a vyhodnocuji projekt",
+    "u1": "S pomocí dospělého řeknu, co se mi povedlo a co bych příště udělal/a jinak. Ukážu, co jsem vytvořil/a, i když se to celé nepovedlo.",
+    "u2": "Hotovou věc předám těm, pro které je, a vysvětlím jim, jak s ní zacházet. Otevřeně mluvím o tom, co se nepovedlo, i o tom, na co jsem pyšný/á. S pomocí dospělého rozhodnu, kdy je lepší rozdělanou věc vědomě ukončit.",
+    "u3": "Vím, co patří k řádnému uzavření projektu, včetně dokumentace a ocenění zapojených. Porovnám výsledek s tím, čeho jsem chtěl/a dosáhnout, a vyvodím poučení pro příště. Projekt, který přestal dávat smysl, ukončím a informuji o tom ostatní.",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "2.3.3.1": {
+    "n": "Svět v různých měřítkách",
+    "u1": "Vím, že ve světě existují nepředstavitelně malé částečky i obrovské vzdálenosti a nesmírně dlouhé doby. Vím, že co funguje v malém, nemusí fungovat ve velkém(13).",
+    "u2": "Vím, že velikosti, vzdálenosti i doby lze porovnávat podle řádů(14). Rozumím tomu, že když se těleso zvětšuje a zachovává si tvar, jeho objem a hmotnost rostou rychleji než povrch(15).",
+    "u3": "Orientuji se v řádech velikostí, vzdáleností i dob. Rozumím škálování(16). Vím, že v mikrosvětě platí jiné zákonitosti než v makrosvětě(17). Chápu, že některé vlastnosti má teprve celek(18).",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
+  },
+  "7.1.1.1": {
+    "n": "Promýšlím, jakou budoucnost chci tvořit",
+    "u1": "",
+    "u2": "",
+    "u3": "",
+    "p": "",
+    "z": "",
+    "s": "",
+    "d": ""
   }
 }

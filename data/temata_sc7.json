@@ -1,0 +1,449 @@
+[
+  {
+    "id": 142,
+    "cislo": 42,
+    "pol": 2,
+    "navrh": true,
+    "skupina": "SC7",
+    "nazev": "Poutnictví: cesta, kterou si naplánujeme sami",
+    "vedouci": [
+      "7.3.2.2 Vybírám řešení a plánuji projekt"
+    ],
+    "vedlejsi": [
+      "7.3.1.3 Vedu a motivuji ostatní",
+      "3.3.3.3 Hledám, co dává mému životu smysl"
+    ],
+    "urovne": "3",
+    "sezona": "L (výjezd 24.–28. 5.?)",
+    "puvod": "K (Štěpán), P Pout (harmonogram, mindset šťastného poutníka)",
+    "anotace": "Nejstarší děti si samy naplánují pouť: trasu, rozpočet, ubytování, role. Pak ji ujdou a na konci vyhodnotí, co se povedlo. Poutnictví spojuje plánování projektu s hledáním smyslu a s tím, co člověku dá cesta.",
+    "aktivity": [
+      "Plán pouti: trasa, rozpočet, ubytování, jídlo, role v týmu",
+      "Příprava těla a výbavy: tréninkové výšlapy, co si zabalit",
+      "Pouť (výjezd na konci května, termín ověřit)",
+      "Deník poutníka: co mě na cestě překvapilo, co mi dalo smysl",
+      "Závěrečné vyhodnocení: plán × skutečnost, co bychom příště změnili"
+    ],
+    "dif1": "—",
+    "dif2": "—",
+    "dif3": "Děti řídí plánování samy, průvodce jen hlídá bezpečnost; vedení týmu a motivace ostatních.",
+    "inspirace": [],
+    "loni": ""
+  },
+  {
+    "id": 143,
+    "cislo": 43,
+    "pol": 2,
+    "navrh": true,
+    "skupina": "SC7",
+    "nazev": "Expedice: výprava, kterou řídí děti",
+    "vedouci": [
+      "7.3.2.3 Řídím projekt a reaguji na překážky"
+    ],
+    "vedlejsi": [
+      "7.3.1.2 Spolupracuji v týmu",
+      "7.3.2.4 Uzavírám a vyhodnocuji projekt"
+    ],
+    "urovne": "2",
+    "sezona": "J (Mariánskohorské boudy)",
+    "puvod": "K (Pavel), P Expedice jaro 2026",
+    "anotace": "Výprava, kterou řídí děti: samy ji naplánují, cestou řeší překážky a na konci ji vyhodnotí. Liší se od Expedice z 1. pololetí tím, že řízení je v rukou dětí. Jarní cíl je zatím Mariánskohorské boudy.",
+    "aktivity": [
+      "Hlavní otázka výpravy a dílčí zkoumání (příroda, historie, lidé)",
+      "Plán: trasa, rozpočet, rozdělení rolí, krizový plán",
+      "Výprava s prací v terénu a rozhovorem s odborníkem",
+      "Řešení překážek na cestě a denní porada týmu",
+      "Výsledný produkt pro veřejnost (průvodce místem, výstava) a vyhodnocení"
+    ],
+    "dif1": "—",
+    "dif2": "Řízení rolí s podporou průvodce, denní porady, jednoduchý produkt.",
+    "dif3": "—",
+    "inspirace": [
+      {
+        "t": "prvky expedice",
+        "u": "https://leadacademysc.sites.thrillshare.com/page/expeditions"
+      },
+      {
+        "t": "terénní práce a odborníci",
+        "u": "https://static1.squarespace.com/static/560f2752e4b0521c79338465/t/5f831066473a9f011db4ffc1/1602424940340/ELED-StructureElementsOfExpedition-0815.pdf"
+      }
+    ],
+    "loni": ""
+  },
+  {
+    "id": 144,
+    "cislo": 44,
+    "pol": 2,
+    "navrh": true,
+    "skupina": "SC7",
+    "nazev": "Změňme školu: od nápadu k realizaci",
+    "vedouci": [
+      "7.1.1.2 Vyhledávám příležitosti pro svou aktivitu"
+    ],
+    "vedlejsi": [
+      "7.3.2.1 Tvořím, testuji a upravuji nápady",
+      "7.3.2.4 Uzavírám a vyhodnocuji projekt"
+    ],
+    "urovne": "1,2,3",
+    "sezona": "—",
+    "puvod": "N",
+    "anotace": "Děti hledají, co by se ve škole dalo zlepšit, a dotáhnou nápad od začátku až do realizace. Projekt může mít podobu malého školního participativního rozpočtu: návrhy, kontrola proveditelnosti, kampaň, hlasování a realizace vítěze. Vyžaduje souhlas vedení a peníze.",
+    "aktivity": [
+      "Hledání příležitostí: co ve škole chybí nebo nefunguje (dotazník, procházka)",
+      "Návrhy s rozpočtem a kontrola proveditelnosti s vedením",
+      "Kampaň a hlasování (propojení s 45 Kampaň)",
+      "Realizace vítězného návrhu",
+      "Vyhodnocení: co se povedlo, co ne, co bychom dělali jinak"
+    ],
+    "dif1": "Malé zlepšení třídy nebo chodby, hlasování nad obrázky.",
+    "dif2": "Návrhy s jednoduchým rozpočtem, hlasování, realizace.",
+    "dif3": "Participativní rozpočet celé školy, jednání s vedením, vedení realizace.",
+    "inspirace": [
+      {
+        "t": "Praha 3",
+        "u": "https://www.praha3.cz/aktualne-z-trojky/zpravy/case:detailPdf/itemId:1178312/cgId:15623"
+      },
+      {
+        "t": "praha1.cz",
+        "u": "https://www.praha1.cz/?p=200064"
+      }
+    ],
+    "loni": ""
+  },
+  {
+    "id": 145,
+    "cislo": 45,
+    "pol": 2,
+    "navrh": true,
+    "skupina": "SC7",
+    "nazev": "Kampaň, která zabere",
+    "vedouci": [
+      "7.2.1.1 Pracuji s pozorností, veřejnou debatou a vlivem médií"
+    ],
+    "vedlejsi": [
+      "7.3.1.1 Inspiruji a získávám podporu"
+    ],
+    "urovne": "2,3",
+    "sezona": "—",
+    "puvod": "N",
+    "anotace": "Jak přesvědčit ostatní? Děti připraví kampaň pro skutečnou věc (návrh ze školy, osvěta, sbírka) a zjistí, co přitahuje pozornost a co přesvědčí. Na konci změří, jestli kampaň zabrala.",
+    "aktivity": [
+      "Rozbor kampaní: co zabralo a proč",
+      "Cíl a cílová skupina: koho a k čemu chceme přesvědčit",
+      "Tvorba plakátů, videí, sloganů, akce",
+      "Spuštění kampaně ve škole nebo okolí",
+      "Měření: změnilo se něco? Co bychom udělali jinak"
+    ],
+    "dif1": "—",
+    "dif2": "Plakát a akce, jednoduché měření.",
+    "dif3": "Média a pozornost, etika přesvědčování, měření dopadu.",
+    "inspirace": [],
+    "loni": ""
+  },
+  {
+    "id": 146,
+    "cislo": 46,
+    "pol": 2,
+    "navrh": true,
+    "skupina": "SC7",
+    "nazev": "Umění, které mění svět",
+    "vedouci": [
+      "7.2.1.3 Promlouvám k ostatním skrze umění"
+    ],
+    "vedlejsi": [
+      "7.3.2.1 Tvořím, testuji a upravuji nápady"
+    ],
+    "urovne": "1,2,3",
+    "sezona": "L (street art venku)",
+    "puvod": "K (něco kreativního pro 3. troj.), P Komiks, Design, Fotografie",
+    "anotace": "Umění může měnit svět: upozornit na problém, dodat odvahu, spojit lidi. Děti poznávají díla, která něco změnila, a vytvoří vlastní dílo s jedním sdělením, třeba výstavu nebo street art. Může převzít galerijní část z tématu 2.",
+    "aktivity": [
+      "Díla, která něco změnila: příklady a rozhovor",
+      "Návštěva galerie nebo pomníků (GHMP veřejná plastika, Kunsthalle Praha)",
+      "Vlastní dílo s jedním sdělením: plakát, komiks, street art, performance",
+      "Výstava nebo akce ve veřejném prostoru (se souhlasem)",
+      "Rozhovor s diváky: co v nich dílo vyvolalo"
+    ],
+    "dif1": "Společné velké dílo, kresba a malba, jedno jednoduché sdělení.",
+    "dif2": "Vlastní dílo ve skupině, výstava, rozhovor s diváky.",
+    "dif3": "Umění a společnost, debata „je umění nezbytné pro změnu?“, street art nebo performance.",
+    "inspirace": [
+      {
+        "t": "Kunsthalle Praha, programy pro školy",
+        "u": "https://kunsthallepraha.org/en/for-schools"
+      },
+      {
+        "t": "GHMP, program k veřejné plastice",
+        "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
+      }
+    ],
+    "loni": ""
+  },
+  {
+    "id": 147,
+    "cislo": 47,
+    "pol": 2,
+    "navrh": true,
+    "skupina": "SC7",
+    "nazev": "Učíme druhé: osvětová akce",
+    "vedouci": [
+      "7.2.1.2 Ovlivňuji ostatní vzděláváním a osvětou"
+    ],
+    "vedlejsi": [
+      "7.3.1.1 Inspiruji a získávám podporu"
+    ],
+    "urovne": "1,2,3",
+    "sezona": "—",
+    "puvod": "N",
+    "anotace": "Kdo něco ví, může to naučit druhé. Děti připraví osvětovou akci nebo výuku pro mladší či rodiče o něčem, co samy zjistily, třeba v jiném projektu (klima, dospívání, propaganda). Učí se, jak vysvětlit a jak zaujmout.",
+    "aktivity": [
+      "Výběr tématu a publika: komu a co chceme předat",
+      "Jak učit: aktivity, pomůcky, otázky",
+      "Příprava a vyzkoušení na spolužácích",
+      "Osvětová akce nebo hodina pro mladší či rodiče",
+      "Zpětná vazba od publika a reflexe"
+    ],
+    "dif1": "Ukázat mladším nebo rodičům, co umíme (hra, písnička, výrobek).",
+    "dif2": "Hodina pro mladší, příprava pomůcek.",
+    "dif3": "Osvětová akce pro veřejnost, měření, co si lidé odnesli.",
+    "inspirace": [],
+    "loni": ""
+  },
+  {
+    "id": 148,
+    "cislo": 48,
+    "pol": 2,
+    "navrh": true,
+    "skupina": "SC7",
+    "nazev": "Kde se rozhoduje: radnice, petice, participativní rozpočet",
+    "vedouci": [
+      "7.2.2.1 Prosazuji svůj záměr tam, kde se rozhoduje"
+    ],
+    "vedlejsi": [
+      "7.2.2.2 Využívám stávající pravidla k prosazování společenských změn"
+    ],
+    "urovne": "2,3",
+    "sezona": "—",
+    "puvod": "P Mezinárodní organizace",
+    "anotace": "Kde se rozhoduje o tom, co se děje v našem okolí? Děti poznávají radnici, petice a participativní rozpočet Prahy 6 a zkusí prosadit vlastní záměr. Hlasovat v participativním rozpočtu mohou lidé od 15 let, děti proto návrh připraví a představí.",
+    "aktivity": [
+      "Návštěva radnice nebo zasedání zastupitelstva",
+      "Návrhy z participativního rozpočtu Prahy 6 kolem školy: rozbor a výběr",
+      "Vlastní návrh nebo petice: jak se píše a komu se dává",
+      "Prezentace návrhu zastupiteli nebo úředníkovi",
+      "Vyhodnocení: co jsme se naučili o rozhodování ve městě"
+    ],
+    "dif1": "—",
+    "dif2": "Návštěva radnice, výběr návrhu, jednoduchá petice ve škole.",
+    "dif3": "Vlastní návrh do participativního rozpočtu (s dospělým), jednání s úřadem.",
+    "inspirace": [
+      {
+        "t": "Nápad pro Šestku",
+        "u": "https://www.komarekfoundation.org/en/news/support-the-transformation-of-the-space-in-front-of-na-okraji-kindegarden-in-the-napad-pro-sestku-vote"
+      }
+    ],
+    "loni": ""
+  },
+  {
+    "id": 149,
+    "cislo": 49,
+    "pol": 2,
+    "navrh": true,
+    "skupina": "SC7",
+    "nazev": "Pravidla, která si napíšeme",
+    "vedouci": [
+      "7.2.2.3 Měním a tvořím pravidla"
+    ],
+    "vedlejsi": [
+      "7.3.1.2 Spolupracuji v týmu"
+    ],
+    "urovne": "1,2",
+    "sezona": "—",
+    "puvod": "N",
+    "anotace": "Pravidla nejsou dána shůry, dají se měnit a tvořit. Děti přepíšou jedno skutečné školní pravidlo, otestují ho dva týdny a vyhodnotí. Zjistí, co dělá pravidlo dobrým a jak se na něm shodnout.",
+    "aktivity": [
+      "Proč máme pravidla: hra bez pravidel a s pravidly",
+      "Výběr jednoho školního pravidla, které nefunguje",
+      "Návrh nového pravidla a dohoda ve skupině",
+      "Dvoutýdenní test pravidla",
+      "Vyhodnocení a návrh vedení školy"
+    ],
+    "dif1": "Pravidla hry a třídy, jednoduchá dohoda, kresba pravidel.",
+    "dif2": "Přepsání školního pravidla, test, vyhodnocení.",
+    "dif3": "—",
+    "inspirace": [],
+    "loni": ""
+  },
+  {
+    "id": 150,
+    "cislo": 50,
+    "pol": 2,
+    "navrh": true,
+    "skupina": "SC7",
+    "nazev": "Postrkování: jak změnit chování bez zákazů",
+    "vedouci": [
+      "7.2.3.1 Měním chování pomocí úpravy podmínek"
+    ],
+    "vedlejsi": [
+      "7.3.2.1 Tvořím, testuji a upravuji nápady"
+    ],
+    "urovne": "2,3",
+    "sezona": "—",
+    "puvod": "N",
+    "anotace": "Jak změnit chování lidí bez zákazů a příkazů? Děti poznávají „postrkování“ (nudge): malé úpravy prostředí, které lidem usnadní dobrou volbu. Navrhnou jedno šťouchnutí ve škole a změří, jestli funguje.",
+    "aktivity": [
+      "Příklady postrkování: moucha v pisoáru na Schipholu, víka košů s otvory podle tvaru odpadu",
+      "Kde nás postrkují v obchodě a na webu (i proti našemu zájmu)",
+      "Návrh šťouchnutí ve škole (třídění odpadu, úklid, zhasínání)",
+      "Měření před a po",
+      "Etika: kdy je postrkování v pořádku a kdy je to manipulace"
+    ],
+    "dif1": "—",
+    "dif2": "Příklady, návrh a měření jednoduchého šťouchnutí.",
+    "dif3": "Pojmy (výchozí volba, architektura volby), etika, vyhodnocení dat.",
+    "inspirace": [
+      {
+        "t": "Press Herald",
+        "u": "https://www.pressherald.com/?p=1268349"
+      },
+      {
+        "t": "APA",
+        "u": "https://www.apa.org/monitor/2014/12/cover-coaxing"
+      },
+      {
+        "t": "úvod knihy",
+        "u": "https://pages.ucsd.edu/~mckenzie/Nudge%20Intro%20Ch1.pdf"
+      }
+    ],
+    "loni": ""
+  },
+  {
+    "id": 152,
+    "cislo": 52,
+    "pol": 2,
+    "navrh": true,
+    "skupina": "SC7",
+    "nazev": "Město budoucnosti",
+    "vedouci": [
+      "7.1.1.1 Promýšlím, jakou budoucnost chci tvořit"
+    ],
+    "vedlejsi": [
+      "7.1.1.3 Předvídám a vyhodnocuji dopady v provázaném světě",
+      "7.1.1.4 Zvažuji, co mi aktivita přinese a vezme"
+    ],
+    "urovne": "1,2,3",
+    "sezona": "—",
+    "puvod": "P Architektura",
+    "anotace": "Jak by měla vypadat naše čtvrť za 30 let? Děti promýšlejí, jakou budoucnost chtějí, a staví model města budoucnosti. Zvažují dopady svých nápadů na lidi a přírodu. Navazuje na téma 24 Svět za 30 let.",
+    "aktivity": [
+      "Procházka čtvrtí: co se nám líbí a co ne",
+      "Rozhovor s architektem nebo urbanistou",
+      "Model čtvrti za 30 let (karton, lego, digitálně)",
+      "Dopady: kdo by v takovém městě žil dobře a komu by vadilo",
+      "Výstava modelů a hlasování rodičů"
+    ],
+    "dif1": "Stavění modelu, kreslení snů o městě.",
+    "dif2": "Procházka, model, dopady na lidi.",
+    "dif3": "Urbanismus a dopady, model s argumentací, prezentace.",
+    "inspirace": [],
+    "loni": ""
+  },
+  {
+    "id": 153,
+    "cislo": 53,
+    "pol": 2,
+    "navrh": true,
+    "skupina": "SC7",
+    "nazev": "Tým snů: spolupráce a vedení",
+    "vedouci": [
+      "7.3.1.2 Spolupracuji v týmu"
+    ],
+    "vedlejsi": [
+      "7.3.1.3 Vedu a motivuji ostatní"
+    ],
+    "urovne": "1,2,3",
+    "sezona": "L (venku)",
+    "puvod": "N",
+    "anotace": "Jak funguje dobrý tým a co dělá dobrého vedoucího? Děti zkoušejí týmové výzvy venku, střídají role a pozorují, co týmu pomáhá a co škodí. Projekt je pohybový a hodí se na konec roku.",
+    "aktivity": [
+      "Týmové výzvy venku (lanové aktivity, hry na spolupráci)",
+      "Role v týmu: kdo vede, kdo hlídá čas, kdo povzbuzuje; výměna rolí uprostřed",
+      "Pozorovatel: jeden člen týmu sleduje a dává zpětnou vazbu",
+      "Co dělá dobrého vedoucího: rozhovor s trenérem nebo vedoucím oddílu",
+      "Závěrečná velká výzva a ohlédnutí"
+    ],
+    "dif1": "Hry na spolupráci, jednoduché role, radost z pohybu.",
+    "dif2": "Role a jejich střídání, zpětná vazba.",
+    "dif3": "Vedení a motivace, pozorování týmu, reflexe vlastní role.",
+    "inspirace": [],
+    "loni": ""
+  },
+  {
+    "id": 154,
+    "cislo": 54,
+    "pol": 2,
+    "navrh": true,
+    "skupina": "SC7",
+    "nazev": "Naše slavnost: děti organizují konec roku",
+    "vedouci": [
+      "7.3.2.4 Uzavírám a vyhodnocuji projekt"
+    ],
+    "vedlejsi": [
+      "7.3.2.3 Řídím projekt a reaguji na překážky",
+      "7.3.2.2 Vybírám řešení a plánuji projekt"
+    ],
+    "urovne": "2,3",
+    "sezona": "L (červen)",
+    "puvod": "N",
+    "anotace": "Děti organizují slavnost na konci školního roku: od nápadu přes plán a rozpočet po realizaci. Na závěr společně vyhodnotí nejen slavnost, ale celé pololetí.",
+    "aktivity": [
+      "Nápad a program slavnosti",
+      "Plán, rozpočet, rozdělení úkolů",
+      "Pozvánky a propagace",
+      "Realizace slavnosti a řešení nečekaných situací",
+      "Vyhodnocení slavnosti a celého pololetí"
+    ],
+    "dif1": "—",
+    "dif2": "Organizace s podporou průvodce, jednoduchý plán a úkoly.",
+    "dif3": "Děti řídí celou akci, rozpočet a tým, vyhodnocení s ostatními.",
+    "inspirace": [],
+    "loni": ""
+  },
+  {
+    "id": 161,
+    "cislo": 61,
+    "pol": 2,
+    "navrh": true,
+    "skupina": "SC7",
+    "nazev": "Startupy a podnikání",
+    "vedouci": [
+      "7.3.2.1 Tvořím, testuji a upravuji nápady"
+    ],
+    "vedlejsi": [
+      "7.3.1.1 Inspiruji a získávám podporu",
+      "7.1.1.4 Zvažuji, co mi aktivita přinese a vezme",
+      "7.2.3.2 Měním svět technologiemi a objevy"
+    ],
+    "urovne": "3",
+    "sezona": "—",
+    "puvod": "K (Pavel; navazuje na nedokončený 32 z 1. pol.)",
+    "anotace": "Jak vzniká firma? Nejstarší děti projdou cestu od problému přes nápad a prototyp k testu na prvních zákaznících a úpravě. Setkají se s podnikateli a zvažují, co jim podnikání přinese a vezme. Bez jarmarku, ten byl v tématu Startup v 1. pololetí.",
+    "aktivity": [
+      "Problém, který stojí za vyřešení: rozhovory s lidmi",
+      "Nápad a prototyp (MVP)",
+      "Test na prvních zákaznících a úprava",
+      "Setkání s podnikateli: jak začínali, co je to stálo",
+      "Pitch: prezentace nápadu porotě"
+    ],
+    "dif1": "—",
+    "dif2": "—",
+    "dif3": "Celý cyklus problém–prototyp–test, rozpočet, prezentace, reflexe rizik.",
+    "inspirace": [
+      {
+        "t": "Novinky.cz",
+        "u": "https://www.novinky.cz/clanek/veda-skoly-skoly-se-mohou-hlasit-do-programu-ktere-pomahaji-studentum-se-vstupem-na-trh-prace-40007284"
+      }
+    ],
+    "loni": ""
+  }
+]
