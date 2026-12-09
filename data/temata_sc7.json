@@ -26,7 +26,7 @@
     ],
     "dif1": "—",
     "dif2": "—",
-    "dif3": "Děti řídí plánování samy, průvodce jen hlídá bezpečnost; vedení týmu a motivace ostatních.",
+    "dif3": "Děti řídí plánování samy, průvodce jen hlídá bezpečnost. Vedení týmu a motivace ostatních.",
     "inspirace": [],
     "loni": ""
   },
@@ -47,7 +47,7 @@
     "urovne": "2",
     "sezona": "J (Mariánskohorské boudy)",
     "puvod": "K (Pavel), P Expedice jaro 2026",
-    "anotace": "Výprava, kterou řídíme my: naplánujeme ji, cestou řešíme překážky a na konci ji vyhodnotíme. Budeme zkoumat přírodu, historii i lidi a z výpravy vznikne průvodce pro ostatní.",
+    "anotace": "Vydáme se na výpravu, kterou řídíme sami. Naplánujeme ji, cestou budeme řešit překážky a na konci ji vyhodnotíme. Budeme zkoumat přírodu, historii i lidi a z výpravy vznikne průvodce pro ostatní.",
     "aktivity": [
       "Hlavní otázka výpravy a dílčí zkoumání (příroda, historie, lidé)",
       "Plán: trasa, rozpočet, rozdělení rolí, krizový plán",
@@ -69,7 +69,7 @@
       }
     ],
     "loni": "",
-    "pozn": "Liší se od Expedice z 1. pololetí tím, že řízení je v rukou dětí. Jarní cíl je zatím Mariánskohorské boudy."
+    "pozn": "Od Expedice z 1. pololetí se liší tím, že výpravu řídí děti. Jarním cílem jsou zatím Mariánskohorské boudy."
   },
   {
     "id": 144,
@@ -91,14 +91,14 @@
     "anotace": "Co by se ve škole dalo zlepšit? Najdeme nápady, spočítáme, kolik by stály, uspořádáme kampaň a hlasování a vítězný nápad opravdu uskutečníme.",
     "aktivity": [
       "Hledání příležitostí: co ve škole chybí nebo nefunguje (dotazník, procházka)",
-      "Návrhy s rozpočtem a kontrola proveditelnosti s vedením",
+      "Návrhy s rozpočtem a ověření s vedením, jestli se dají uskutečnit",
       "Kampaň a hlasování (propojení s 45 Kampaň)",
       "Realizace vítězného návrhu",
       "Vyhodnocení: co se povedlo, co ne, co bychom dělali jinak"
     ],
     "dif1": "Malé zlepšení třídy nebo chodby, hlasování nad obrázky.",
     "dif2": "Návrhy s jednoduchým rozpočtem, hlasování, realizace.",
-    "dif3": "Participativní rozpočet celé školy, jednání s vedením, vedení realizace.",
+    "dif3": "Participativní rozpočet celé školy, jednání s vedením, řízení realizace.",
     "inspirace": [
       {
         "t": "Praha 3",
@@ -128,13 +128,13 @@
     "urovne": "2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Jak přesvědčit ostatní? Připravíme kampaň pro skutečnou věc, zjistíme, co přitahuje pozornost a co lidi opravdu přesvědčí, a na konci změříme, jestli kampaň zabrala.",
+    "anotace": "Jak přesvědčit ostatní? Připravíme kampaň za skutečnou věc a zjistíme, co přitahuje pozornost a co lidi opravdu přesvědčí. Na konci změříme, jestli kampaň zabrala.",
     "aktivity": [
       "Rozbor kampaní: co zabralo a proč",
       "Cíl a cílová skupina: koho a k čemu chceme přesvědčit",
-      "Tvorba plakátů, videí, sloganů, akce",
+      "Tvorba plakátů, videí a sloganů, příprava akce",
       "Spuštění kampaně ve škole nebo okolí",
-      "Měření: změnilo se něco? Co bychom udělali jinak"
+      "Měření: změnilo se něco? Co bychom udělali jinak?"
     ],
     "dif1": "—",
     "dif2": "Plakát a akce, jednoduché měření.",
@@ -158,7 +158,7 @@
     "urovne": "1,2,3",
     "sezona": "L (street art venku)",
     "puvod": "K (něco kreativního pro 3. troj.), P Komiks, Design, Fotografie",
-    "anotace": "Umění může měnit svět: upozornit na problém, dodat odvahu, spojit lidi. Poznáme díla, která něco změnila, a vytvoříme vlastní dílo s jedním sdělením, třeba výstavu nebo street art.",
+    "anotace": "Umění může měnit svět: upozornit na problém, dodat odvahu, spojit lidi. Poznáme díla, která něco změnila. Pak vytvoříme vlastní dílo s jedním sdělením, třeba výstavu nebo street art.",
     "aktivity": [
       "Díla, která něco změnila: příklady a rozhovor",
       "Návštěva galerie nebo pomníků (GHMP veřejná plastika, Kunsthalle Praha)",
@@ -198,7 +198,7 @@
     "urovne": "1,2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Kdo něco ví, může to naučit druhé. Připravíme akci nebo hodinu pro mladší či rodiče o něčem, co jsme zjistili, a naučíme se, jak vysvětlovat a jak zaujmout.",
+    "anotace": "Kdo něco ví, může to naučit druhé. Pro mladší nebo pro rodiče připravíme akci či hodinu o něčem, co jsme zjistili. Naučíme se přitom vysvětlovat a zaujmout.",
     "aktivity": [
       "Výběr tématu a publika: komu a co chceme předat",
       "Jak učit: aktivity, pomůcky, otázky",
@@ -208,7 +208,7 @@
     ],
     "dif1": "Ukázat mladším nebo rodičům, co umíme (hra, písnička, výrobek).",
     "dif2": "Hodina pro mladší, příprava pomůcek.",
-    "dif3": "Osvětová akce pro veřejnost, měření, co si lidé odnesli.",
+    "dif3": "Osvětová akce pro veřejnost, měření toho, co si lidé odnesli.",
     "inspirace": [],
     "loni": ""
   },
@@ -231,7 +231,7 @@
     "anotace": "Kde se rozhoduje o tom, co se děje kolem nás? Navštívíme radnici, poznáme petice a participativní rozpočet Prahy 6 a zkusíme prosadit vlastní nápad pro naše okolí.",
     "aktivity": [
       "Návštěva radnice nebo zasedání zastupitelstva",
-      "Návrhy z participativního rozpočtu Prahy 6 kolem školy: rozbor a výběr",
+      "Návrhy z participativního rozpočtu Prahy 6 v okolí školy: rozbor a výběr",
       "Vlastní návrh nebo petice: jak se píše a komu se dává",
       "Prezentace návrhu zastupiteli nebo úředníkovi",
       "Vyhodnocení: co jsme se naučili o rozhodování ve městě"
@@ -264,13 +264,13 @@
     "urovne": "1,2",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Pravidla nespadla z nebe, dají se měnit i tvořit. Přepíšeme jedno skutečné školní pravidlo, dva týdny ho vyzkoušíme a zhodnotíme. Zjistíme, co dělá pravidlo dobrým a jak se na něm shodnout.",
+    "anotace": "Pravidla nespadla z nebe. Dají se měnit i vytvářet. Přepíšeme jedno skutečné školní pravidlo, dva týdny ho vyzkoušíme a zhodnotíme. Zjistíme, podle čeho poznat dobré pravidlo a jak se na něm shodnout.",
     "aktivity": [
       "Proč máme pravidla: hra bez pravidel a s pravidly",
       "Výběr jednoho školního pravidla, které nefunguje",
       "Návrh nového pravidla a dohoda ve skupině",
       "Dvoutýdenní test pravidla",
-      "Vyhodnocení a návrh vedení školy"
+      "Vyhodnocení a návrh pro vedení školy"
     ],
     "dif1": "Pravidla hry a třídy, jednoduchá dohoda, kresba pravidel.",
     "dif2": "Přepsání školního pravidla, test, vyhodnocení.",
@@ -294,7 +294,7 @@
     "urovne": "2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Jak změnit chování lidí bez zákazů a příkazů? Poznáme „šťouchnutí“: malé změny prostředí, díky kterým lidé snadněji udělají dobrou volbu. Jedno šťouchnutí navrhneme ve škole a změříme, jestli funguje.",
+    "anotace": "Jak změnit chování lidí bez zákazů a příkazů? Poznáme „šťouchnutí“: malé změny prostředí, díky kterým se lidé snadněji rozhodnou dobře. Jedno šťouchnutí navrhneme ve škole a změříme, jestli funguje.",
     "aktivity": [
       "Příklady postrkování: moucha v pisoáru na Schipholu, víka košů s otvory podle tvaru odpadu",
       "Kde nás postrkují v obchodě a na webu (i proti našemu zájmu)",
@@ -369,12 +369,12 @@
     "urovne": "1,2,3",
     "sezona": "L (venku)",
     "puvod": "N",
-    "anotace": "Jak funguje dobrý tým a co dělá dobrého vedoucího? Venku budeme plnit týmové výzvy, střídat role a sledovat, co týmu pomáhá a co škodí.",
+    "anotace": "Jak funguje dobrý tým a jaký je dobrý vedoucí? Venku budeme plnit týmové výzvy, střídat role a sledovat, co týmu pomáhá a co škodí.",
     "aktivity": [
       "Týmové výzvy venku (lanové aktivity, hry na spolupráci)",
-      "Role v týmu: kdo vede, kdo hlídá čas, kdo povzbuzuje; výměna rolí uprostřed",
+      "Role v týmu: kdo vede, kdo hlídá čas, kdo povzbuzuje. V polovině se role vymění",
       "Pozorovatel: jeden člen týmu sleduje a dává zpětnou vazbu",
-      "Co dělá dobrého vedoucího: rozhovor s trenérem nebo vedoucím oddílu",
+      "Jaký je dobrý vedoucí: rozhovor s trenérem nebo vedoucím oddílu",
       "Závěrečná velká výzva a ohlédnutí"
     ],
     "dif1": "Hry na spolupráci, jednoduché role, radost z pohybu.",
@@ -438,7 +438,7 @@
       "Nápad a prototyp (MVP)",
       "Test na prvních zákaznících a úprava",
       "Setkání s podnikateli: jak začínali, co je to stálo",
-      "Pitch: prezentace nápadu porotě"
+      "Prezentace nápadu porotě (pitch)"
     ],
     "dif1": "—",
     "dif2": "—",

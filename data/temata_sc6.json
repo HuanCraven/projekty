@@ -15,10 +15,10 @@
     "urovne": "2,3",
     "sezona": "J (nátěry, venku)",
     "puvod": "K (Patrik)",
-    "anotace": "Škola je náš společný prostor. Najdeme, co je v ní rozbité nebo zanedbané, naplánujeme opravu a uděláme ji. Možná uspořádáme i opravnu, kam můžou přinést rozbité věci spolužáci a sousedé. Na jaře pracujeme i venku.",
+    "anotace": "Škola je náš společný prostor. Najdeme, co je v ní rozbité nebo zanedbané, naplánujeme opravu a uděláme ji. Možná uspořádáme i opravnu, kam můžou spolužáci a sousedé přinést rozbité věci. Na jaře budeme pracovat i venku.",
     "aktivity": [
       "Mapa „rozbitých oken“ ve škole: co je zničené, špinavé nebo zanedbané a proč na tom záleží",
-      "Plán opravy: co, kdo, s čím, kolik to stojí; domluva se školníkem a vedením",
+      "Plán opravy: co, kdo, s čím a kolik to stojí. Domluva se školníkem a vedením",
       "Opravy a nátěry (lavičky, police, záhony) pod vedením dospělého",
       "Repair Café ve škole: děti s dospělými opravují věci spolužáků a sousedů",
       "Jak udržet, co jsme opravili: pravidla a péče"
@@ -37,7 +37,7 @@
       }
     ],
     "loni": "",
-    "pozn": "Odlišit od Vyrobeno vlastníma rukama z 1. pololetí: nejde o kurz řemesla, ale o službu společnému."
+    "pozn": "Odlišit od tématu Vyrobeno vlastníma rukama z 1. pololetí: nejde o kurz řemesla, ale o péči o společný prostor školy."
   },
   {
     "id": 130,
@@ -58,7 +58,7 @@
     "anotace": "Jak naše škola zachází s energií, odpadem a jídlem? Zjistíme to, vybereme, co chceme zlepšit, a změnu opravdu uděláme. Naučíme se také poznat nepravdivé zprávy o klimatu. Projekt končí kolem Dne Země.",
     "aktivity": [
       "Ekotým a analýza školy: odpad, energie, voda, jídlo",
-      "Jedno téma do hloubky podle analýzy a plán činností",
+      "Podle analýzy vybrat jedno téma do hloubky a naplánovat činnosti",
       "Akce ke Dni Země pro školu nebo okolí",
       "Klimatické dezinformace: jak poznat nepravdivé tvrzení o klimatu",
       "Eko-ateliér na zámku Troja (GHMP): tvorba z přírodních materiálů a recyklace (sezónu 2027 ověřit)"
@@ -113,7 +113,7 @@
     ],
     "dif1": "Pomoc v blízkém okolí (škola, mladší děti, zvířata), sbírka.",
     "dif2": "Návštěva organizace, akce podle potřeby, reflexe.",
-    "dif3": "Neziskovky a sociální služby do hloubky, návštěva a dobrovolničení (Eliščin obsah).",
+    "dif3": "Neziskovky a sociální služby do hloubky, návštěva a dobrovolnická práce (Eliščin obsah).",
     "inspirace": [
       {
         "t": "European Volunteer Centre, manuál service learningu (česky)",
@@ -141,9 +141,9 @@
     "urovne": "1",
     "sezona": "J (15. 4.–13. 5.)",
     "puvod": "K (Jana, Eva), přepracováno 8. 12.",
-    "anotace": "Přečteme si knihu Mrkev ho vcucla pod zem, pohádku, která má tři různé konce, a budeme si povídat o tom, co je dobro a co zlo. Pak napíšeme vlastní příběh, ve kterém si čtenář vybírá, jestli se hrdina zlu postaví.",
+    "anotace": "Přečteme si pohádku Mrkev ho vcucla pod zem, která má tři různé konce, a budeme si povídat o tom, co je dobro a co zlo. Pak napíšeme vlastní příběh, ve kterém si čtenář vybírá, jestli se hrdina zlu postaví.",
     "aktivity": [
-      "Čtení knihy Mrkev ho vcucla pod zem a hádanky za kapitolami",
+      "Čtení knihy Mrkev ho vcucla pod zem a hádanky na konci kapitol",
       "Kruh „co je dobro a co zlo“: příklady ze školy a z pohádek",
       "Skutečný příběh člověka, který se zastal druhého",
       "Vlastní příběh s větvením: v klíčových místech čtenář volí a každá volba vede k jinému konci",
@@ -182,7 +182,7 @@
       "Efekt přihlížejícího: proč nikdo nepomůže, když přihlíží hodně lidí (navazuje na klíč 8.2.6.4)",
       "Divadlo fórum o šikaně: scéna skončí špatně, diváci vstupují a hledají řešení",
       "Program „Hurá, chyba“ podle Heroic Imagination Project (metodika DOX)",
-      "Příběhy lidí, kteří se zastali (spolužák, svědek, hrdina dějin)",
+      "Příběhy lidí, kteří se zastali druhých (spolužák, svědek, hrdina dějin)",
       "Pravidla třídy: co udělám, když vidím, že někomu ubližují"
     ],
     "dif1": "—",
@@ -216,9 +216,9 @@
     "urovne": "1,2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Co je správné? Budeme se rozhodovat v těžkých situacích, kde nejde vybrat jednoduše, a učit se svá rozhodnutí vysvětlit. Nejde o správnou odpověď, ale o to, přemýšlet a slyšet důvody druhých.",
+    "anotace": "Co je správné? Budeme se rozhodovat v těžkých situacích, kde není snadné vybrat, a učit se svá rozhodnutí vysvětlit. Nejde o správnou odpověď, ale o to přemýšlet a slyšet důvody druhých.",
     "aktivity": [
-      "Dilemata z dětského světa ve skupinách, ke každému dvě odpovědi a jejich důvody",
+      "Dilemata z dětského světa: skupiny hledají ke každému dvě odpovědi a jejich důvody",
       "Filozofie pro děti: otázka a společné hledání v kruhu",
       "Příběh s morálním problémem (pohádka, bajka, film) a co bych udělal já",
       "Pravidla, na kterých se shodneme: zlaté pravidlo a jeho varianty",
@@ -246,7 +246,7 @@
     "urovne": "1,2",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Každý dělá chyby. Naučíme se chybu přiznat, omluvit se a napravit, co se dá. Zjistíme, proč je omluva těžká, co dělá dobrou omluvu a jak se dá pokažený vztah opravit.",
+    "anotace": "Každý dělá chyby. Naučíme se chybu přiznat, omluvit se a napravit, co se dá. Zjistíme, proč je omluva těžká, jak vypadá dobrá omluva a jak se dá pokažený vztah opravit.",
     "aktivity": [
       "Kruh o jedné skutečné třídní situaci: co se stalo, kdo to odnesl, co to napraví",
       "Co je dobrá omluva: rozbor omluv (od dětí, od firem, od politiků)",
@@ -281,9 +281,9 @@
     "urovne": "3",
     "sezona": "—",
     "puvod": "K (Eliška)",
-    "anotace": "Je všechno, co je podle zákona, také spravedlivé? Budeme zkoumat rozdíl mezi zákonem a spravedlností, příběhy lidí, kteří porušili zákon kvůli spravedlnosti, a co nám zaručuje Listina základních práv a svobod. Přijde za námi advokát.",
+    "anotace": "Je všechno, co je podle zákona, také spravedlivé? Budeme zkoumat rozdíl mezi zákonem a spravedlností a poznáme příběhy lidí, kteří kvůli spravedlnosti porušili zákon. Zjistíme, co nám zaručuje Listina základních práv a svobod, a přijde za námi advokát.",
     "aktivity": [
-      "Dilemata legální × legitimní (zákon, který je nespravedlivý)",
+      "Dilemata legální × legitimní (nespravedlivý zákon)",
       "Občanská neposlušnost: příběhy lidí, kteří porušili zákon kvůli spravedlnosti, a debata",
       "Listina základních práv a svobod: co chrání a jak",
       "Host: advokát (projekt Advokáti do škol České advokátní komory)",
@@ -299,7 +299,7 @@
       }
     ],
     "loni": "",
-    "pozn": "Bez simulace soudu, ta byla v 1. pololetí v tématu Právo pro život."
+    "pozn": "Bez simulace soudu – ta byla v 1. pololetí v tématu Právo pro život."
   },
   {
     "id": 137,
@@ -319,14 +319,14 @@
     "puvod": "P Diktatury a diktátoři, Dějiny 20. stol.",
     "anotace": "Jak se lidé stavěli diktaturám a proč většina mlčela? Poznáme příběhy lidí, kteří se ve 20. století postavili zlu, uděláme rozhovor s pamětníkem a budeme přemýšlet, co bychom dělali my.",
     "aktivity": [
-      "Rozhovor s pamětníkem a jeho zpracování (krátká reportáž; inspirace Příběhy našich sousedů)",
+      "Rozhovor s pamětníkem a jeho zpracování do krátké reportáže (inspirace: Příběhy našich sousedů)",
       "Paměť národa: příběhy lidí, kteří se postavili",
       "Pomník Jana Husa a Pomník Jana Palacha (GHMP, program k veřejné plastice)",
       "Museum Kampa: umění vzniklé v těžkých dobách (programy pro školy ověřit)",
       "Co bych dělal já: debata o odvaze a strachu"
     ],
     "dif1": "—",
-    "dif2": "Příběhy, návštěva pomníků, rozhovor s pamětníkem s přípravou.",
+    "dif2": "Příběhy, návštěva pomníků, připravený rozhovor s pamětníkem.",
     "dif3": "Prameny a svědectví, reportáž, srovnání různých diktatur.",
     "inspirace": [
       {
@@ -343,7 +343,7 @@
       }
     ],
     "loni": "",
-    "pozn": "Odlišit od Století extrémů z 1. pololetí: tam šlo o přizpůsobení, tady o ty, kdo se postavili."
+    "pozn": "Odlišit od tématu Století extrémů z 1. pololetí: tam šlo o přizpůsobení, tady o ty, kdo se postavili."
   },
   {
     "id": 138,
@@ -363,7 +363,7 @@
     "puvod": "N",
     "anotace": "Demokracie není samozřejmost a musí se hlídat. Zjistíme, co dělá volby svobodnými, jak se dá demokracie oslabit a co může udělat obyčejný člověk. Vyzkoušíme si volby ve třídě s pravidly i bez nich.",
     "aktivity": [
-      "Volby ve třídě: jednou s porušenými pravidly, jednou podle pravidel; co je rozdíl",
+      "Volby ve třídě: jednou s porušenými pravidly, jednou podle pravidel. V čem je rozdíl?",
       "Co dělá demokracii demokracií: svobodné volby, nezávislé soudy, svobodná média",
       "Debata s místním zastupitelem",
       "Jak se demokracie oslabuje: příklady z historie",
@@ -436,7 +436,7 @@
     ],
     "dif1": "Příběhy, kreslení, malý dobrý skutek.",
     "dif2": "Rozhovor, vlastní zlepšení, výstava.",
-    "dif3": "Analýza, co dělá změnu úspěšnou, vlastní projekt zlepšení.",
+    "dif3": "Rozbor toho, díky čemu je změna úspěšná. Vlastní projekt zlepšení.",
     "inspirace": [],
     "loni": ""
   },
