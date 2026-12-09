@@ -3,7 +3,7 @@
 """Vygeneruje projekty.html – jednostránkový katalog témat s vloženými daty."""
 import json, re
 
-VERSION = "2026.12.09-03"  # při každém buildu zvyš (RRRR.MM.DD-NN)
+VERSION = "2026.12.09-04"  # při každém buildu zvyš (RRRR.MM.DD-NN)
 # Záložka Hlasování na živém webu. False = web je jen katalog k inspiraci
 # (Supabase projekt je od podzimu 2026 pozastavený; hlasování na 2. pololetí
 # se přestavuje na Google Tabulku). True = původní hlasování přes Supabase.
@@ -155,6 +155,8 @@ HTML = """<!DOCTYPE html>
   .kdb{background:#f6f8f9; border-left:3px solid var(--accent); border-radius:0 8px 8px 0; padding:8px 12px 10px; margin:2px 0 8px 14px; font-size:.83rem;}
   .kdb b{color:var(--accent);}
   .kdb .urov{margin-bottom:6px;}
+  .kdb .weblink{display:inline-block; margin:2px 0 8px; font-size:.82rem; color:var(--accent,inherit);}
+  .kdb .weblink small{color:var(--muted);}
   .chipsmini{display:flex; gap:5px; flex-wrap:wrap; margin-top:6px;}
   .chipsmini button{border:1px solid var(--line); background:#fff; border-radius:999px; padding:2px 9px; font-size:.68rem; cursor:pointer; color:#4b5563;}
   .chipsmini button:hover{border-color:var(--accent); color:var(--accent);}
@@ -298,7 +300,7 @@ HTML = """<!DOCTYPE html>
   <div id="count"></div>
 </div>
 
-<main><div id="polNote" class="navrhnote" style="display:none"><b>Pracovní návrh 2. pololetí.</b> Anotace jsou psané pro děti, poznámky pro průvodce jsou v detailu zvlášť. Anotace, aktivity a diferenciaci připravil Claude 8.–9. 12. 2026, zatím je nikdo nezkontroloval. Kódy balíčků SC2, SC3 a SC7 jsou z verzí ScioCílů „k připomínkám“ a ještě se můžou změnit.</div><div class="grid" id="grid"></div><div id="kamlist" style="display:none"></div>
+<main><div id="polNote" class="navrhnote" style="display:none"><b>Pracovní návrh 2. pololetí.</b> Anotace jsou psané pro děti, poznámky pro průvodce jsou v detailu zvlášť. Anotace, aktivity a diferenciaci připravil Claude 8.–9. 12. 2026, zatím je nikdo nezkontroloval. Balíčky SC3, SC6 a SC7 odpovídají webu <a href="https://cile.scio.cz/" target="_blank" rel="noopener">cile.scio.cz</a> (vydání 2026-11-23-2). SC2 je na webu zatím jen ve stavebních kamenech, balíčky SC2 jsou z verze „k připomínkám“.</div><div class="grid" id="grid"></div><div id="kamlist" style="display:none"></div>
 <div id="navod" style="display:none">
   <h2>Jak se v katalogu vyznat</h2>
   <p class="lead">Katalog obsahuje __POCET__ projektových témat na 1. pololetí 2026/27
@@ -335,10 +337,10 @@ HTML = """<!DOCTYPE html>
     <dt>Stěžejní a vedlejší kameny</dt><dd>Rozklikněte kámen a uvidíte, co znamená
       v 1., 2. a 3. trojročí. Štítky <i>Postoje / Znalosti / Sebeznalosti / Dovednosti</i>
       otevřou přesné znění ze ScioCílů.</dd>
-    <dt>Náměty aktivit</dt><dd>Pět konkrétních návrhů, co se dá dělat. Není to program,
+    <dt>Náměty aktivit</dt><dd>Pět až sedm konkrétních návrhů, co se dá dělat. Není to program,
       ale zásobník — vyberte si a doplňte svoje.</dd>
     <dt>Tvrdé znalosti</dt><dd>Příklady učiva, které se dá v tématu přirozeně probrat.
-      Hodí se, když potřebujete ukázat, že projekt není „jen zážitek“.</dd>
+      Hodí se, když potřebujete ukázat, že projekt není „jen zážitek“. U 2. pololetí jsou podle revidovaného RVP ZV (závazný od 1. 9. 2028); kód v hranaté závorce je očekávaný výsledek učení, ZV5 = konec 5. ročníku, ZV9 = konec 9. ročníku.</dd>
     <dt>Diferenciace podle trojročí</dt><dd>Jak stejné téma pojmout s mladšími a jak
       se staršími. Většina témat je použitelná napříč.</dd>
     <dt>Klíč <span class="navklic">🔑</span></dt><dd>Metodika Scia k danému kameni:
@@ -418,7 +420,7 @@ HTML = """<!DOCTYPE html>
 <div id="overlay"><div id="detail"></div></div>
 <div id="bubble"></div>
 
-<footer>ScioŠkola · katalog projektových témat · verze __VERSION__</footer>
+<footer>ScioŠkola · katalog projektových témat · popisy balíčků a úrovní: <a href="https://cile.scio.cz/" target="_blank" rel="noopener">ScioCíle</a> © Scio, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.cs" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> · verze __VERSION__</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
@@ -478,8 +480,8 @@ function nastavPololeti(p){
 function renderKam(){
   const nq=norm(q);
   const grpName = {"1":"ScioCíl 1: Umím se učit","4":"ScioCíl 4: Rozvíjím svou odolnost","5":"ScioCíl 5: Buduji dobré vztahy","8":"ScioCíl 8: Mám život ve svých rukou",
-    "2":"ScioCíl 2: Vybírám si, co si pustím do hlavy (verze k připomínkám)","3":"ScioCíl 3: Vyznám se v sobě (verze k připomínkám)",
-    "6":"ScioCíl 6: Konám dobro a stavím se zlu","7":"ScioCíl 7: Tvořím budoucnost (verze k připomínkám)"};
+    "2":"ScioCíl 2: Vybírám si, co si pustím do hlavy (balíčky z verze k připomínkám)","3":"ScioCíl 3: Vyznám se v sobě",
+    "6":"ScioCíl 6: Konám dobro a stavím se zlu","7":"ScioCíl 7: Tvořím budoucnost"};
   const codes = Object.keys(KAM).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));
   let html="", cnt=0, lastG="";
   for(const c of codes){
@@ -493,7 +495,7 @@ function renderKam(){
     const g = c.split(".")[0];
     if(g!==lastG){ html+=`<h3 style="color:var(--${sc.toLowerCase()})">${grpName[g]}</h3>`; lastG=g; }
     const idx = KIDX[c]||{lead:[],side:[]};
-    let body="";
+    let body=webLink(c);
     if(info.u1) body+=`<div class="urov"><b>Úroveň 1 (1. trojročí):</b> ${info.u1}</div>`;
     if(info.u2) body+=`<div class="urov"><b>Úroveň 2 (2. trojročí):</b> ${info.u2}</div>`;
     if(info.u3) body+=`<div class="urov"><b>Úroveň 3 (3. trojročí):</b> ${info.u3}</div>`;
@@ -561,12 +563,17 @@ function klicHtml(code){
       <div class="klicai">Klíč ke ScioCílům (Scio). Text generovala AI, není kontrolovaný člověkem.</div>
     </div></details>`).join("");
 }
+function webLink(code){
+  const info = KAM[code]; if(!info || !info.web) return "";
+  if(info.webkamen) return `<a class="weblink" href="https://cile.scio.cz${info.web}" target="_blank" rel="noopener">Stavební kámen ${info.webkamen} na cile.scio.cz ↗</a> <small class="muted">(balíček je z verze k připomínkám, kámen přiřazený podle obsahu)</small>`;
+  return `<a class="weblink" href="https://cile.scio.cz${info.web}" target="_blank" rel="noopener">${code} na cile.scio.cz ↗</a>`;
+}
 function kamHtml(k, lead){
   const code = k.split(" ")[0].replace(/\\.$/,"");
   const info = KAM[code];
   if(!info || (!info.u1 && !info.u2 && !info.u3 && !info.p && !info.z && !info.s && !info.d && !KLICE[code]))
     return `<div style="padding:5px 0; font-size:.88rem; ${lead?"font-weight:600;":""}">${k}</div>`;
-  let body = "";
+  let body = webLink(code);
   if(info.u1) body += `<div class="urov"><b>Úroveň 1 (1. trojročí):</b> ${info.u1}</div>`;
   if(info.u2) body += `<div class="urov"><b>Úroveň 2 (2. trojročí):</b> ${info.u2}</div>`;
   if(info.u3) body += `<div class="urov"><b>Úroveň 3 (3. trojročí):</b> ${info.u3}</div>`;

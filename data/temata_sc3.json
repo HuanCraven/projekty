@@ -1,505 +1,544 @@
 [
-  {
-    "id": 101,
-    "cislo": 1,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC3",
-    "nazev": "Ledová výzva: otužování",
-    "vedouci": [
-      "3.1.4.2 Buduji žádoucí návyky"
-    ],
-    "vedlejsi": [
-      "3.1.3.2 Prožívám a reguluji emoce",
-      "3.3.2.3 Buduji sebedůvěru"
-    ],
-    "urovne": "1",
-    "sezona": "Z (nejpozději únor)",
-    "puvod": "K (Pavel; s otužilkyní, mimo květen), P Expedice",
-    "anotace": "Zvládneš něco nepříjemného? Pět zimních týdnů budeme zkoušet, že to jde, když na to jdeme postupně a každý den. Nejde o to, kdo vydrží víc. Chceme se naučit něco vydržet a udělat si z toho zvyk. Začneme vzduchem a sprchou. Ledová voda přijde až na konci, a jen s někým, kdo otužování rozumí.",
-    "aktivity": [
-      "Otužovací deník: každý den zapsat, co jsem dělal, jak dlouho a jak mi bylo předtím a potom (škála smajlíků nebo čísla)",
-      "Postupný plán: vzduchové koupele, studená voda na ruce a nohy, sprcha a nakonec dobrovolně venkovní voda s otužilkyní nebo otužilcem",
-      "Co se děje v těle, když je zima: třes, husí kůže a proč nás zahřeje pohyb. Děti samy sepíšou bezpečnostní pravidla a pověsí je",
-      "Návyk místo výkonu: každý si vybere malý denní úkol (chůze naboso po sněhu, studená voda na obličej) a sleduje, jak dlouho vydrží",
-      "Závěrečná výzva a ohlédnutí: co mi pomáhalo, když se mi nechtělo, a jak to použiju i jinde (učení, ranní vstávání)"
-    ],
-    "dif1": "Hravé zkoušky chladu v krátkých dávkách, deník obrázky nebo smajlíky, hodně pohybu a společné rituály. Bezpečnost hlídá dospělý, děti se učí poznat, kdy je toho dost.",
-    "dif2": "—",
-    "dif3": "—",
-    "inspirace": [
-      {
-        "t": "SZÚ, leták Otužování dětí",
-        "u": "https://archiv.szu.cz/uploads/documents/czzp/edice/plne_znani/letaky/Otuzovani_deti.pdf"
-      },
-      {
-        "t": "CNN Prima News",
-        "u": "https://cnn.iprima.cz/kazdodenni-otuzovani-posiluje-organismus-nemusite-pritom-hned-skakat-do-ledove-vody-18361"
-      }
-    ],
-    "loni": "",
-    "pozn": "Bezpečnostní pravidla otužování nechat zkontrolovat lékařem nebo zkušeným otužilcem."
-  },
-  {
-    "id": 102,
-    "cislo": 2,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC3",
-    "nazev": "Hurá do galerie",
-    "vedouci": [
-      "3.2.1.3 Vyjadřuji, co se ve mě děje"
-    ],
-    "vedlejsi": [
-      "3.2.1.2 Přináším si do života radost",
-      "3.1.1.1 Pozoruji sebe sama"
-    ],
-    "urovne": "1,2",
-    "sezona": "Z (4.–25. 2.)",
-    "puvod": "K (Jana); může být i součástí jiného projektu",
-    "anotace": "Budeme chodit do galerií a hledat, co v nás obrazy a sochy vyvolávají. Nebudeme se učit dějiny umění. Budeme se dívat pomalu, povídat si o jednom díle a sami tvořit. Na konci uspořádáme vlastní malou výstavu.",
-    "aktivity": [
-      "Jedno dílo, dlouhý pohled: každé dítě si v galerii vybere jedno dílo a nakreslí nebo napíše, co v něm vyvolalo",
-      "Návštěva s programem pro školy, např. v Bílkově vile v Praze 6 (kreslení mezi sochami, „živé sochy“)",
-      "Živé obrazy: skupina obraz zahraje jako zastavený okamžik, ostatní hádají, co se děje a co postavy cítí",
-      "Galerie emocí: děti přinesou obrázek nebo fotografii, která v nich vyvolává radost, smutek nebo klid, a vysvětlí proč",
-      "Malá výstava ve škole s popisky od dětí a s provázením pro rodiče nebo mladší"
-    ],
-    "dif1": "Krátké návštěvy (do hodiny), dívání formou hry (najdi na obraze, co je modré a kdo je smutný), tvorba rukama.",
-    "dif2": "Rozhovor nad dílem v kruhu, vlastní popisky a provázení, srovnání dvou děl na stejné téma.",
-    "dif3": "—",
-    "inspirace": [
-      {
-        "t": "GHMP, nabídka pro školy 2. pol. 2025/26",
-        "u": "https://www.ghmp.cz/wp-content/uploads/2026/02/nabidka-pro-skoly_2-pol_2025-26.pdf"
-      },
-      {
-        "t": "PedF UK, Metodika II",
-        "u": "https://dl1.cuni.cz/mod/resource/view.php?id=279769"
-      },
-      {
-        "t": "GHMP, nabídka pro školy 1. pol. 2026/27",
-        "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
-      },
-      {
-        "t": "Národní galerie, programy pro školy",
-        "u": "https://www.ngprague.cz/en/education/education-schools"
-      }
-    ],
-    "loni": "",
-    "pozn": "Galerii vyber podle tabulky „Galerie podle ScioCílů“ v pracovním dokumentu (místa, programy pro školy, termíny výstav)."
-  },
-  {
-    "id": 103,
-    "cislo": 3,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC3",
-    "nazev": "Divadelní dílna",
-    "vedouci": [
-      "3.2.1.3 Vyjadřuji, co se ve mě děje"
-    ],
-    "vedlejsi": [
-      "3.2.1.4 Chráním si lidský prožitek v technologické éře",
-      "3.1.2.5 Myslím divergentně"
-    ],
-    "urovne": "3",
-    "sezona": "—",
-    "puvod": "K (Eliška), Pz divadlo a cirkus",
-    "anotace": "Budeme hrát divadlo o sobě. Z toho, co jsme sami zažili, vytvoříme krátké scény a zkusíme své pocity ukázat tělem, hlasem a obrazem. Vyzkoušíme si divadlo, do kterého mohou diváci vstoupit a změnit, jak scéna skončí. Po každé zkoušce se zastavíme u toho, co jsme v roli prožívali, a na konci zahrajeme představení pro školu.",
-    "aktivity": [
-      "Herecké rozcvičky: práce s tělem, hlasem a prostorem, improvizace na jednoduché zadání",
-      "Od zážitku ke scéně: krátký text o tom, co jsem zažil, převedeme do dialogu nebo pohybu. Divadlo fórum, do kterého vstupují diváci",
-      "Vstup do role a vystoupení z ní: na začátku zkoušky si „obléknu“ postavu, na konci ji setřesu z těla, řeknu své jméno a jednu věc, která patří mně, ne postavě",
-      "Herecký deník a postava na zdi: po zkoušce si zapíšu, co jsem v roli prožíval a v čem je mi postava podobná a v čem ne. Do obrysu postavy píšeme, co cítí uvnitř a co o ní říkají ostatní",
-      "Dopis postavě a odpověď v roli. Kruh po představení: zvlášť o tom, co jsem prožíval, a zvlášť o tom, jak se nám hrálo. Potom rozhovor s diváky"
-    ],
-    "dif1": "—",
-    "dif2": "—",
-    "dif3": "Samostatné psaní scénáře, střídání rolí režiséra a herců. Pravidelná reflexe toho, co jsem prožíval (herecký deník, vystoupení z role), i toho, co jsem chtěl divákům říct.",
-    "inspirace": [
-      {
-        "t": "FHS UK, popis kurzu",
-        "u": "https://ksos.fhs.cuni.cz/KOS-59-version1.pdf"
-      },
-      {
-        "t": "Moree, Urbanová: Mezi jevištěm a hledištěm, Karolinum 2023",
-        "u": "https://karolinum.cz/data/book/28402/Moree%20-%20Mezi%20jevistem%20a%20hledistem.pdf"
-      },
-      {
-        "t": "De-roling: jak herci vystupují z náročných rolí (Kansas State University, phys.org)",
-        "u": "https://phys.org/news/2014-06-de-roling-actors-intense-roles.pdf"
-      },
-      {
-        "t": "Techniky dramatické výchovy: psaní v roli, postava na zdi, divadlo fórum (MU)",
-        "u": "https://is.muni.cz/el/phil/jaro2020/PG12B27/um/7._techniky.pdf?lang=cs"
-      },
-      {
-        "t": "Reflexe v dramatické výchově podle J. Valenty: zážitek × způsob hry (MU, výpisky)",
-        "u": "https://is.muni.cz/el/phil/podzim2016/UEV_13/um/Andrea_Polakova_428748_METODY_A_TECHNIKY_RIZENI_VYUCOVANI_V.pdf?lang=en"
-      },
-      {
-        "t": "Herecký deník v praxi (DAMU, diplomová práce)",
-        "u": "https://dspace.amu.cz/jspui/bitstream/10318/16680/1/1_Diplomova%20prace_Urban.pdf"
-      },
-      {
-        "t": "Reflexe divadelního zážitku se žáky 1. stupně (DAMU, divadlo Minor)",
-        "u": "https://dspace.amu.cz/jspui/bitstream/10318/10017/1/1_Bakalarska_prace_Vanova.pdf"
-      }
-    ],
-    "loni": ""
-  },
-  {
-    "id": 105,
-    "cislo": 5,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC3",
-    "nazev": "Jak funguje mysl: základy psychologie",
-    "vedouci": [
-      "3.1.2.2 Rozumím fungování mysli"
-    ],
-    "vedlejsi": [
-      "3.1.1.2 Reflektuji své myšlení a jednání"
-    ],
-    "urovne": "3",
-    "sezona": "—",
-    "puvod": "K (Eliška), P Programování mysli",
-    "anotace": "Jak naše mysl vnímá, rozhoduje a pamatuje si? A kdy se plete? Vyzkoušíme si na sobě jednoduché psychologické pokusy a navrhneme vlastní malý výzkum na spolužácích. Zjistíme, jak pracují psychologové a co se dá a nedá výzkumem dokázat.",
-    "aktivity": [
-      "Pokusy na sobě: pozornost (kolik toho přehlédneme), paměť (kolik slov si zapamatuju a proč), rozhodování pod tlakem času",
-      "Jak se dělá psychologický výzkum: otázka, hypotéza, etická pravidla (anonymita, souhlas)",
-      "Vlastní malý výzkum na spolužácích a poctivé vyhodnocení, včetně toho, co výzkum dokázat nemůže",
-      "Jak mysl ovlivňují emoce, spánek a hlad: deník a hledání souvislostí",
-      "Prezentace výsledků výzkumu pro ostatní třídy"
-    ],
-    "dif1": "—",
-    "dif2": "—",
-    "dif3": "Samostatný návrh výzkumu, práce s daty v tabulce, rozlišení korelace a příčiny, rozhovor s psycholožkou nebo psychologem.",
-    "inspirace": [],
-    "loni": "",
-    "pozn": "Odlišuje se od tématu Mozek z 1. pololetí, které bylo o učení."
-  },
-  {
-    "id": 106,
-    "cislo": 6,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC3",
-    "nazev": "Emoce pod lupou",
-    "vedouci": [
-      "3.1.3.1 Rozpoznávám emoce"
-    ],
-    "vedlejsi": [
-      "3.1.3.2 Prožívám a reguluji své emoce"
-    ],
-    "urovne": "1,2,3",
-    "sezona": "—",
-    "puvod": "P Co je ve mně?",
-    "anotace": "Budeme zkoumat své emoce: jak je poznáme v těle, jak se jmenují a co s nimi dělat. Vyzkoušíme, co pomáhá, když je emoce moc silná, a vyrobíme pro celou třídu „zásobník“ nápadů, co dělat.",
-    "aktivity": [
-      "Týdenní deník emocí: co jsem cítil, kdy, kde a proč. Na konci mapa „co mě rozladí a co mi pomůže“",
-      "Emoce v těle: kde cítím vztek, strach, radost (obrys těla a barvy)",
-      "Slovník emocí: rozšiřujeme slova pro to, co cítíme (naštvaný × zklamaný × uražený)",
-      "Strategie: dech, pohyb, odchod do klidového koutku, rozhovor. Každý je vyzkouší a zhodnotí",
-      "Karty strategií pro třídu a jejich představení mladším nebo rodičům"
-    ],
-    "dif1": "Pojmenovat základní emoce, poznat je u sebe i na obrázku, jednoduché strategie (dech, pohyb, říct to dospělému).",
-    "dif2": "Jemnější rozlišení emocí, deník a hledání spouštěčů, strategie podle situace.",
-    "dif3": "Jak emoce ovlivňují rozhodování, souvislost s myšlenkami, pomoc kamarádovi, když je mu zle.",
-    "inspirace": [
-      {
-        "t": "GHMP Zvon: Milada Schmidtová (výstava do 8. 3. 2027, program o paměti a ztrátě)",
-        "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
-      }
-    ],
-    "loni": ""
-  },
-  {
-    "id": 107,
-    "cislo": 7,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC3",
-    "nazev": "Kdo tu rozhoduje: já, nebo appka?",
-    "vedouci": [
-      "3.1.4.3 Odolávám dopaminovým pokušením"
-    ],
-    "vedlejsi": [
-      "3.1.4.4 Posuzuji riziko ztráty schopností (např. AI)",
-      "2.3.1.2 Udržuji informační hygienu"
-    ],
-    "urovne": "2,3",
-    "sezona": "—",
-    "puvod": "N",
-    "anotace": "Proč je tak těžké odložit mobil? Rozebereme, jak jsou aplikace postavené, aby nás udržely co nejdéle: upozornění, nekonečné posouvání, odměny. Pak navrhneme vlastní „férovou appku“ a budeme hledat, kdy nám appka pomáhá a kdy rozhoduje za nás.",
-    "aktivity": [
-      "Rozbor appky: najít upozornění, nekonečné posouvání, odměny a série (streaky) a říct, k čemu slouží",
-      "Pozorování sebe: kolikrát za den sáhnu po mobilu a co tomu předchází (deník, ne kontrola)",
-      "Dopamin jednoduše: proč nás přitahuje „ještě jedno video“",
-      "Návrh férové appky na papíře: má stejnou funkci, ale nebere mi čas proti mé vůli. Prezentace a debata",
-      "Data detox (DOX): aktivity z příručky o digitálním životě"
-    ],
-    "dif1": "—",
-    "dif2": "Rozbor známé hry nebo appky, deník, návrh vlastní férové hry.",
-    "dif3": "Pojmy (pozornost jako zboží, temné vzory v designu), co se děje s mými daty, debata o pravidlech pro mobily ve škole.",
-    "inspirace": [
-      {
-        "t": "DOX, Data detox a další materiály pro učitele",
-        "u": "https://www.dox.cz/en/programmes-for-teachers"
-      }
-    ],
-    "loni": "",
-    "pozn": "Odlišit od tématu V zajetí obrazovek z 1. pololetí: tady nejde o omezování obrazovek, ale o design aplikací."
-  },
-  {
-    "id": 109,
-    "cislo": 9,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC3",
-    "nazev": "Továrna na nápady",
-    "vedouci": [
-      "3.1.2.5 Myslím divergentně"
-    ],
-    "vedlejsi": [
-      "3.1.2.6 Myslím konvergentně"
-    ],
-    "urovne": "1,2,3",
-    "sezona": "—",
-    "puvod": "N",
-    "anotace": "Jak vymyslet hodně nápadů a jak z nich vybrat ten nejlepší? Budeme střídat chvíle, kdy vymýšlíme co nejvíc, s chvílemi, kdy vybíráme a vylepšujeme. Na konci postavíme model jednoho nápadu a zjistíme, že dobrý nápad je i kus práce.",
-    "aktivity": [
-      "Rozcvičky tvořivosti: 30 použití pro kancelářskou sponku, kresba z jedné čáry, příběh ze tří náhodných slov",
-      "Brainstorming s pravidly (žádná kritika, co nejvíc nápadů, stavět na nápadech druhých), potom výběr podle kritérií",
-      "Surrealisté a nečekaná spojení: návštěva výstavy Proti proudu v NG a vlastní koláž",
-      "Problém ze školy, pro který děti vymyslí co nejvíc řešení a jedno dotáhnou do prototypu",
-      "Veletrh nápadů: prezentace prototypů a zpětná vazba od spolužáků"
-    ],
-    "dif1": "Hra s materiálem a příběhem, hodně nápadů bez hodnocení, jednoduchý prototyp z krabic.",
-    "dif2": "Střídání tvoření a výběru, kritéria, zpětná vazba.",
-    "dif3": "Metody práce s nápady, testování prototypu, reflexe vlastního tvůrčího procesu.",
-    "inspirace": [
-      {
-        "t": "NG Veletržní palác, výstava Proti proudu (do 25. 4. 2027)",
-        "u": "https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac"
-      }
-    ],
-    "loni": ""
-  },
-  {
-    "id": 110,
-    "cislo": 10,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC3",
-    "nazev": "Autoportrét: kdo jsem",
-    "vedouci": [
-      "3.1.1.3 Skládám si obraz o sobě"
-    ],
-    "vedlejsi": [
-      "3.3.2.2 Přijímám sebe sama",
-      "3.3.2.3 Buduji sebedůvěru"
-    ],
-    "urovne": "1,2,3",
-    "sezona": "—",
-    "puvod": "P Fotografie, Obraz světa ve fotografii",
-    "anotace": "Kdo jsem? Jak se vidím já a jak mě vidí ostatní? Budeme tvořit autoportréty kresbou, fotografií, koláží i textem a skládat obraz o sobě, bez srovnávání s ostatními. Na konci je vystavíme.",
-    "aktivity": [
-      "Dvojice portrétů: jak se vidím já a jak mě vidí kamarád; rozhovor o rozdílech",
-      "Fotografický autoportrét: světlo, úhel, prostředí, co o mně fotka říká",
-      "Koláž „kdo jsem“: zájmy, místa, lidé, věci, na kterých mi záleží",
-      "Autoportrét v galerii: jak se zobrazovali umělci (návštěva galerie)",
-      "Výstava autoportrétů s krátkým textem, který napíše autor"
-    ],
-    "dif1": "Kresba a koláž, co mám rád, co umím, jednoduché popisky.",
-    "dif2": "Více technik, srovnání sebe a pohledu druhých, krátký text o sobě.",
-    "dif3": "Fotografie a digitální úprava, téma identity a toho, jak se prezentuju na sítích.",
-    "inspirace": [
-      {
-        "t": "GHMP Bílkova vila, program pro školy",
-        "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
-      }
-    ],
-    "loni": ""
-  },
-  {
-    "id": 111,
-    "cislo": 11,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC3",
-    "nazev": "Na čem mi záleží: hodnoty, sny, smysl",
-    "vedouci": [
-      "3.3.3.2 Vyznám se ve svých hodnotách"
-    ],
-    "vedlejsi": [
-      "3.3.3.1 Vyznám se ve svých přáních a snech",
-      "3.3.3.3 Hledám, co dává mému životu smysl"
-    ],
-    "urovne": "2,3",
-    "sezona": "—",
-    "puvod": "N",
-    "anotace": "Na čem mi záleží, o čem sním a co dává mému životu smysl? Budeme si ujasňovat své hodnoty, porovnávat je s hodnotami druhých a zkoumat, jak se podle nich rozhodujeme. Co si o sobě zjistíš, zůstane tvoje. Sdílíš jen to, co chceš.",
-    "aktivity": [
-      "Hodnotová aukce: každý má stejný rozpočet a draží hodnoty (přátelství, svoboda, úspěch…). Potom rozhovor o tom, proč jsem dražil právě tohle",
-      "Rozhovor s dospělým o tom, co mu dává smysl, a porovnání s vlastními představami",
-      "Sny a přání: co chci za rok a za pět let a co pro to můžu udělat teď",
-      "Dilema: když se dvě hodnoty dostanou do sporu (pravda × kamarádství)",
-      "Osobní „mapa hodnot“, kterou si dítě nechá (nemusí ji ukazovat)"
-    ],
-    "dif1": "—",
-    "dif2": "Hodnoty na příkladech ze života, aukce, sny a jak k nim dojít.",
-    "dif3": "Hlubší rozhovory o smyslu, rozhodování podle hodnot, příběhy lidí, kteří podle svých hodnot jednali.",
-    "inspirace": [],
-    "loni": ""
-  },
-  {
-    "id": 112,
-    "cislo": 12,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC3",
-    "nazev": "Velké otázky: mýty, náboženství a víra",
-    "vedouci": [
-      "3.3.3.4 Utvářím si vztah k duchovním otázkám"
-    ],
-    "vedlejsi": [
-      "3.3.1.1 Vztahuji se ke kulturním kořenům"
-    ],
-    "urovne": "1,2,3",
-    "sezona": "—",
-    "puvod": "Pz Biblické příběhy (Jihlava)",
-    "anotace": "Odkud se vzal svět? Co je po smrti? Proč existuje zlo? Poznáme, jak na velké otázky odpovídají mýty a náboženství různých kultur. Navštívíme místa, kde lidé věří, a budeme hledat vlastní odpovědi. Nikdo nikoho nepřesvědčuje, jde o to porozumět.",
-    "aktivity": [
-      "Příběhy o stvoření z různých kultur a co mají společného",
-      "Návštěvy míst různých náboženství v Praze a rozhovory s lidmi, kteří tam věří (nabídku je třeba ověřit)",
-      "Antické mýty na fresce Colloredo-Mansfeldského paláce (GHMP, program pro školy)",
-      "Svátky a rituály: proč je lidé slaví a co pro ně znamenají",
-      "Kruh velkých otázek: děti formulují vlastní otázku a společně o ní přemýšlejí"
-    ],
-    "dif1": "Příběhy, svátky a symboly, vyprávění a výtvarné zpracování.",
-    "dif2": "Srovnání mýtů a náboženství, návštěvy, rozhovory.",
-    "dif3": "Víra a věda, filozofické otázky, respekt k odlišnému přesvědčení.",
-    "inspirace": [
-      {
-        "t": "GHMP Colloredo-Mansfeldský palác, program pro školy",
-        "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
-      }
-    ],
-    "loni": "",
-    "pozn": "Nabídku programů v místech různých náboženství je potřeba ověřit."
-  },
-  {
-    "id": 113,
-    "cislo": 13,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC3",
-    "nazev": "Recept na radost",
-    "vedouci": [
-      "3.2.1.2 Přináším si do života radost"
-    ],
-    "vedlejsi": [
-      "3.2.1.1 Dívám se na věci pozitivně"
-    ],
-    "urovne": "1,2",
-    "sezona": "—",
-    "puvod": "N",
-    "anotace": "Co mi dělá radost a jak si ji přinést i do obyčejného dne? Budeme zkoumat, co nás nabíjí, učit se všímat si dobrých věcí a dělat radost druhým.",
-    "aktivity": [
-      "Deník tří dobrých věcí za den (týden nebo dva) a čeho jsem si všiml",
-      "Mapa radosti: činnosti, místa, lidé, kteří mě nabíjejí",
-      "Radostná výzva pro někoho jiného (navazuje na 6.2.2.2 Dělám jiným radost)",
-      "Jak se dívat na nepovedený den: hledáme, co se přesto povedlo",
-      "Společná akce radosti pro školu (překvapení, vzkazy, hudba o přestávce)"
-    ],
-    "dif1": "Radost přes hru, kresbu a pohyb, deník v obrázcích.",
-    "dif2": "Deník, hledání toho, co mě nabíjí, akce pro druhé.",
-    "dif3": "—",
-    "inspirace": [],
-    "loni": ""
-  },
-  {
-    "id": 114,
-    "cislo": 14,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC3",
-    "nazev": "Tělo v proměně: dospívání a cyklus",
-    "vedouci": [
-      "3.3.2.2 Přijímám sebe sama"
-    ],
-    "vedlejsi": [
-      "3.3.2.1 Vnímám své potřeby",
-      "3.1.1.1 Pozoruji sebe sama"
-    ],
-    "urovne": "2",
-    "sezona": "J (březen/duben)",
-    "puvod": "K (Honza, Bára)",
-    "anotace": "Co se děje s tělem v dospívání? Budeme mluvit o růstu, hormonech i menstruaci a o tom, jak o sebe pečovat. Chceme se naučit mluvit o svém těle bez studu a přijímat jeho proměny. Otázky můžeš psát i anonymně.",
-    "aktivity": [
-      "Diskusní aktivity na začátku (souhlasím × nesouhlasím), aby se ukázalo, co děti vědí a co je zajímá",
-      "Jak funguje tělo v dospívání: hormony, růst, menstruační cyklus, péče o sebe",
-      "Host: porodní asistentka nebo lékařka. Otázky jí děti napíšou předem a anonymně",
-      "Průzkum ve škole: jak škola plní, co ukládá vyhláška, a návrh zlepšení pro vedení školy",
-      "Moje tělo, moje pravidla: sebepřijetí, srovnávání se s ostatními a s tím, co vidím na sítích"
-    ],
-    "dif1": "—",
-    "dif2": "Rozhodnout, zda budou skupiny smíšené, nebo oddělené. Věcný jazyk, prostor pro anonymní otázky, spolupráce s rodiči (informovat je předem).",
-    "dif3": "—",
-    "inspirace": [
-      {
-        "t": "MZd, tisková zpráva k novele vyhlášky",
-        "u": "https://mzd.gov.cz/tiskove-centrum-mz/novela-vyhlasky-ministerstva-zdravotnictvi-zajisti-menstruacni-potreby-pro-divky-ve-skolach/"
-      },
-      {
-        "t": "Šance dětem: Žádná tabu před tabulí",
-        "u": "https://sancedetem.cz/sites/default/files/2025-07/Menstruace_Konsent_Zadna-tabu-pred-tabuli-.pdf"
-      }
-    ],
-    "loni": "",
-    "pozn": "Od 1. 1. 2026 musí mít školní toalety pro dívky starší 9 let menstruační potřeby. Děti můžou zmapovat, jak to funguje u nás. Rozhodnout, zda budou skupiny smíšené, nebo oddělené; rodiče informovat předem."
-  },
-  {
-    "id": 160,
-    "cislo": 60,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC3",
-    "nazev": "Šachy: hra, která učí myslet",
-    "vedouci": [
-      "3.1.2.6 Myslím konvergentně"
-    ],
-    "vedlejsi": [
-      "3.1.2.3 Pracuji s pozorností a mentální kapacitou",
-      "3.1.3.2 Prožívám a reguluji své emoce"
-    ],
-    "urovne": "1",
-    "sezona": "—",
-    "puvod": "K (Pavel)",
-    "anotace": "Naučíme se hrát šachy a přitom plánovat dopředu, soustředit se a zvládnout prohru. Na konci sami uspořádáme turnaj nebo naučíme hrát mladší.",
-    "aktivity": [
-      "Základy hry: tahy figur, jednoduché úlohy (mat jedním tahem)",
-      "Plánování dopředu: „co udělá soupeř, když já…“, hra s plánem vysloveným nahlas",
-      "Jak zvládnout prohru: co se ve mně děje, když prohrávám, a co mi pomáhá (dech, podání ruky, rozbor partie)",
-      "Soustředění: hra s časomírou a rozbor, kdy jsem ztratil pozornost",
-      "Turnaj, který děti samy organizují, nebo výuka šachů pro mladší"
-    ],
-    "dif1": "Hra a příběhy figur, krátké úlohy, střídání hry s pohybem, učení se prohrávat.",
-    "dif2": "—",
-    "dif3": "—",
-    "inspirace": [
-      {
-        "t": "EEF, Chess in Primary Schools",
-        "u": "https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/chess-in-primary-schools"
-      },
-      {
-        "t": "Jerrim a kol., UCL",
-        "u": "https://discovery-pp.ucl.ac.uk/id/eprint/1556447/1/Jerrim_does%20teaching%20children_chess%20instruction_REVISION_FEBRUARY_030217.pdf"
-      }
-    ],
-    "loni": "",
-    "pozn": "Velký pokus v Anglii nepotvrdil, že šachy zlepšují matematiku. Téma proto obhajovat cíli SC3 (plánování, soustředění, zvládání prohry)."
-  }
+ {
+  "id": 101,
+  "cislo": 1,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC3",
+  "nazev": "Ledová výzva: otužování",
+  "vedouci": [
+   "3.1.4.2 Buduji žádoucí návyky"
+  ],
+  "vedlejsi": [
+   "3.1.3.2 Prožívám a reguluji své emoce",
+   "3.3.2.3 Buduji sebedůvěru"
+  ],
+  "urovne": "1",
+  "sezona": "Z (nejpozději únor)",
+  "puvod": "K (Pavel; s otužilkyní, mimo květen), P Expedice",
+  "anotace": "Zvládneš něco nepříjemného? Pět zimních týdnů budeme zkoušet, že to jde, když na to jdeme postupně a každý den. Nejde o to, kdo vydrží víc. Chceme se naučit něco vydržet a udělat si z toho zvyk. Začneme vzduchem a sprchou. Ledová voda přijde až na konci, a jen s někým, kdo otužování rozumí.",
+  "aktivity": [
+   "Otužovací deník: každý den zapsat, co jsem dělal, jak dlouho a jak mi bylo předtím a potom (škála smajlíků nebo čísla)",
+   "Postupný plán: vzduchové koupele, studená voda na ruce a nohy, sprcha a nakonec dobrovolně venkovní voda s otužilkyní nebo otužilcem",
+   "Co se děje v těle, když je zima: třes, husí kůže a proč nás zahřeje pohyb. Děti samy sepíšou bezpečnostní pravidla a pověsí je",
+   "Návyk místo výkonu: každý si vybere malý denní úkol (chůze naboso po sněhu, studená voda na obličej) a sleduje, jak dlouho vydrží",
+   "Závěrečná výzva a ohlédnutí: co mi pomáhalo, když se mi nechtělo, a jak to použiju i jinde (učení, ranní vstávání)"
+  ],
+  "dif1": "Hravé zkoušky chladu v krátkých dávkách, deník obrázky nebo smajlíky, hodně pohybu a společné rituály. Bezpečnost hlídá dospělý, děti se učí poznat, kdy je toho dost.",
+  "dif2": "—",
+  "dif3": "—",
+  "inspirace": [
+   {
+    "t": "SZÚ, leták Otužování dětí",
+    "u": "https://archiv.szu.cz/uploads/documents/czzp/edice/plne_znani/letaky/Otuzovani_deti.pdf"
+   },
+   {
+    "t": "CNN Prima News",
+    "u": "https://cnn.iprima.cz/kazdodenni-otuzovani-posiluje-organismus-nemusite-pritom-hned-skakat-do-ledove-vody-18361"
+   }
+  ],
+  "loni": "",
+  "pozn": "Bezpečnostní pravidla otužování nechat zkontrolovat lékařem nebo zkušeným otužilcem."
+ },
+ {
+  "id": 102,
+  "cislo": 2,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC3",
+  "nazev": "Hurá do galerie",
+  "vedouci": [
+   "3.2.1.3 Vyjadřuji, co se ve mně děje"
+  ],
+  "vedlejsi": [
+   "3.2.1.2 Přináším si do života radost",
+   "3.1.1.1 Pozoruji sebe sama"
+  ],
+  "urovne": "1,2",
+  "sezona": "Z (4.–25. 2.)",
+  "puvod": "K (Jana); může být i součástí jiného projektu",
+  "anotace": "Budeme chodit do galerií a hledat, co v nás obrazy a sochy vyvolávají. Nebudeme se učit dějiny umění. Budeme se dívat pomalu, povídat si o jednom díle a sami tvořit. Na konci uspořádáme vlastní malou výstavu.",
+  "aktivity": [
+   "Jedno dílo, dlouhý pohled: každé dítě si v galerii vybere jedno dílo a nakreslí nebo napíše, co v něm vyvolalo",
+   "Návštěva s programem pro školy, např. v Bílkově vile v Praze 6 (kreslení mezi sochami, „živé sochy“)",
+   "Živé obrazy: skupina obraz zahraje jako zastavený okamžik, ostatní hádají, co se děje a co postavy cítí",
+   "Galerie emocí: děti přinesou obrázek nebo fotografii, která v nich vyvolává radost, smutek nebo klid, a vysvětlí proč",
+   "Malá výstava ve škole s popisky od dětí a s provázením pro rodiče nebo mladší"
+  ],
+  "dif1": "Krátké návštěvy (do hodiny), dívání formou hry (najdi na obraze, co je modré a kdo je smutný), tvorba rukama.",
+  "dif2": "Rozhovor nad dílem v kruhu, vlastní popisky a provázení, srovnání dvou děl na stejné téma.",
+  "dif3": "—",
+  "inspirace": [
+   {
+    "t": "GHMP, nabídka pro školy 2. pol. 2025/26",
+    "u": "https://www.ghmp.cz/wp-content/uploads/2026/02/nabidka-pro-skoly_2-pol_2025-26.pdf"
+   },
+   {
+    "t": "PedF UK, Metodika II",
+    "u": "https://dl1.cuni.cz/mod/resource/view.php?id=279769"
+   },
+   {
+    "t": "GHMP, nabídka pro školy 1. pol. 2026/27",
+    "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
+   },
+   {
+    "t": "Národní galerie, programy pro školy",
+    "u": "https://www.ngprague.cz/en/education/education-schools"
+   }
+  ],
+  "loni": "",
+  "pozn": "Galerii vyber podle tabulky „Galerie podle ScioCílů“ v pracovním dokumentu (místa, programy pro školy, termíny výstav)."
+ },
+ {
+  "id": 103,
+  "cislo": 3,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC3",
+  "nazev": "Divadelní dílna",
+  "vedouci": [
+   "3.2.1.3 Vyjadřuji, co se ve mně děje"
+  ],
+  "vedlejsi": [
+   "3.2.1.4 Chráním si lidský prožitek v technologické éře",
+   "3.1.2.5 Myslím divergentně"
+  ],
+  "urovne": "3",
+  "sezona": "—",
+  "puvod": "K (Eliška), Pz divadlo a cirkus",
+  "anotace": "Budeme hrát divadlo o sobě. Z toho, co jsme sami zažili, vytvoříme krátké scény a zkusíme své pocity ukázat tělem, hlasem a obrazem. Vyzkoušíme si divadlo, do kterého mohou diváci vstoupit a změnit, jak scéna skončí. Po každé zkoušce se zastavíme u toho, co jsme v roli prožívali, a na konci zahrajeme představení pro školu.",
+  "aktivity": [
+   "Herecké rozcvičky: práce s tělem, hlasem a prostorem, improvizace na jednoduché zadání",
+   "Od zážitku ke scéně: krátký text o tom, co jsem zažil, převedeme do dialogu nebo pohybu. Divadlo fórum, do kterého vstupují diváci",
+   "Vstup do role a vystoupení z ní: na začátku zkoušky si „obléknu“ postavu, na konci ji setřesu z těla, řeknu své jméno a jednu věc, která patří mně, ne postavě",
+   "Herecký deník a postava na zdi: po zkoušce si zapíšu, co jsem v roli prožíval a v čem je mi postava podobná a v čem ne. Do obrysu postavy píšeme, co cítí uvnitř a co o ní říkají ostatní",
+   "Dopis postavě a odpověď v roli. Kruh po představení: zvlášť o tom, co jsem prožíval, a zvlášť o tom, jak se nám hrálo. Potom rozhovor s diváky"
+  ],
+  "dif1": "—",
+  "dif2": "—",
+  "dif3": "Samostatné psaní scénáře, střídání rolí režiséra a herců. Pravidelná reflexe toho, co jsem prožíval (herecký deník, vystoupení z role), i toho, co jsem chtěl divákům říct.",
+  "inspirace": [
+   {
+    "t": "FHS UK, popis kurzu",
+    "u": "https://ksos.fhs.cuni.cz/KOS-59-version1.pdf"
+   },
+   {
+    "t": "Moree, Urbanová: Mezi jevištěm a hledištěm, Karolinum 2023",
+    "u": "https://karolinum.cz/data/book/28402/Moree%20-%20Mezi%20jevistem%20a%20hledistem.pdf"
+   },
+   {
+    "t": "De-roling: jak herci vystupují z náročných rolí (Kansas State University, phys.org)",
+    "u": "https://phys.org/news/2014-06-de-roling-actors-intense-roles.pdf"
+   },
+   {
+    "t": "Techniky dramatické výchovy: psaní v roli, postava na zdi, divadlo fórum (MU)",
+    "u": "https://is.muni.cz/el/phil/jaro2020/PG12B27/um/7._techniky.pdf?lang=cs"
+   },
+   {
+    "t": "Reflexe v dramatické výchově podle J. Valenty: zážitek × způsob hry (MU, výpisky)",
+    "u": "https://is.muni.cz/el/phil/podzim2016/UEV_13/um/Andrea_Polakova_428748_METODY_A_TECHNIKY_RIZENI_VYUCOVANI_V.pdf?lang=en"
+   },
+   {
+    "t": "Herecký deník v praxi (DAMU, diplomová práce)",
+    "u": "https://dspace.amu.cz/jspui/bitstream/10318/16680/1/1_Diplomova%20prace_Urban.pdf"
+   },
+   {
+    "t": "Reflexe divadelního zážitku se žáky 1. stupně (DAMU, divadlo Minor)",
+    "u": "https://dspace.amu.cz/jspui/bitstream/10318/10017/1/1_Bakalarska_prace_Vanova.pdf"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 105,
+  "cislo": 5,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC3",
+  "nazev": "Jak funguje mysl: základy psychologie",
+  "vedouci": [
+   "3.1.2.2 Rozumím fungování mysli"
+  ],
+  "vedlejsi": [
+   "3.1.1.2 Reflektuji své myšlení a jednání",
+   "3.1.2.4 Pracuji s pamětí",
+   "1.2.2.1 Využívám poznatky o procesu učení",
+   "1.1.2.7 Učím se vědeckými metodami"
+  ],
+  "urovne": "3",
+  "sezona": "—",
+  "puvod": "K (Eliška), P Programování mysli",
+  "anotace": "Jak naše mysl vnímá, rozhoduje a pamatuje si? A kdy se plete? Vyzkoušíme si na sobě jednoduché psychologické pokusy a navrhneme vlastní malý výzkum na spolužácích. Zjistíme, jak pracují psychologové a co se dá a nedá výzkumem dokázat.",
+  "aktivity": [
+   "Pokusy na sobě: pozornost (kolik toho přehlédneme), paměť (kolik slov si zapamatuju a proč), rozhodování pod tlakem času",
+   "Jak se dělá psychologický výzkum: otázka, hypotéza, etická pravidla (anonymita, souhlas)",
+   "Vlastní malý výzkum na spolužácích a poctivé vyhodnocení, včetně toho, co výzkum dokázat nemůže",
+   "Jak mysl ovlivňují emoce, spánek a hlad: deník a hledání souvislostí",
+   "Prezentace výsledků výzkumu pro ostatní třídy",
+   "Přehlédnuté změny: pokusy s nepozorností (co si nevšimneme, když sledujeme něco jiného)",
+   "Jak se učit podle psychologie: týdenní pokus na sobě s opakováním v rozestupech a s vybavováním"
+  ],
+  "dif1": "—",
+  "dif2": "—",
+  "dif3": "Samostatný návrh výzkumu, práce s daty v tabulce, rozlišení korelace a příčiny, rozhovor s psycholožkou nebo psychologem.",
+  "inspirace": [
+   {
+    "t": "APA TOPSS: databáze aktivit do hodin psychologie (paměť, pozornost, výzkum)",
+    "u": "https://www.apa.org/ed/precollege/topss/lessons/activities"
+   }
+  ],
+  "loni": "",
+  "pozn": "Odlišuje se od tématu Mozek z 1. pololetí, které bylo o učení."
+ },
+ {
+  "id": 106,
+  "cislo": 6,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC3",
+  "nazev": "Emoce pod lupou",
+  "vedouci": [
+   "3.1.3.1 Rozpoznávám emoce"
+  ],
+  "vedlejsi": [
+   "3.1.3.2 Prožívám a reguluji své emoce"
+  ],
+  "urovne": "1,2,3",
+  "sezona": "—",
+  "puvod": "P Co je ve mně?",
+  "anotace": "Budeme zkoumat své emoce: jak je poznáme v těle, jak se jmenují a co s nimi dělat. Vyzkoušíme, co pomáhá, když je emoce moc silná, a vyrobíme pro celou třídu „zásobník“ nápadů, co dělat.",
+  "aktivity": [
+   "Týdenní deník emocí: co jsem cítil, kdy, kde a proč. Na konci mapa „co mě rozladí a co mi pomůže“",
+   "Emoce v těle: kde cítím vztek, strach, radost (obrys těla a barvy)",
+   "Slovník emocí: rozšiřujeme slova pro to, co cítíme (naštvaný × zklamaný × uražený)",
+   "Strategie: dech, pohyb, odchod do klidového koutku, rozhovor. Každý je vyzkouší a zhodnotí",
+   "Karty strategií pro třídu a jejich představení mladším nebo rodičům"
+  ],
+  "dif1": "Pojmenovat základní emoce, poznat je u sebe i na obrázku, jednoduché strategie (dech, pohyb, říct to dospělému).",
+  "dif2": "Jemnější rozlišení emocí, deník a hledání spouštěčů, strategie podle situace.",
+  "dif3": "Jak emoce ovlivňují rozhodování, souvislost s myšlenkami, pomoc kamarádovi, když je mu zle.",
+  "inspirace": [
+   {
+    "t": "GHMP Zvon: Milada Schmidtová (výstava do 8. 3. 2027, program o paměti a ztrátě)",
+    "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 107,
+  "cislo": 7,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC3",
+  "nazev": "Kdo tu rozhoduje: já, nebo appka?",
+  "vedouci": [
+   "3.1.4.3 Odolávám dopaminovým pokušením"
+  ],
+  "vedlejsi": [
+   "3.1.4.4 Posuzuji riziko ztráty schopností",
+   "2.3.1.2 Udržuji informační hygienu"
+  ],
+  "urovne": "2,3",
+  "sezona": "—",
+  "puvod": "N",
+  "anotace": "Proč je tak těžké odložit mobil? Rozebereme, jak jsou aplikace postavené, aby nás udržely co nejdéle: upozornění, nekonečné posouvání, odměny. Pak navrhneme vlastní „férovou appku“ a budeme hledat, kdy nám appka pomáhá a kdy rozhoduje za nás.",
+  "aktivity": [
+   "Rozbor appky: najít upozornění, nekonečné posouvání, odměny a série (streaky) a říct, k čemu slouží",
+   "Pozorování sebe: kolikrát za den sáhnu po mobilu a co tomu předchází (deník, ne kontrola)",
+   "Dopamin jednoduše: proč nás přitahuje „ještě jedno video“",
+   "Návrh férové appky na papíře: má stejnou funkci, ale nebere mi čas proti mé vůli. Prezentace a debata",
+   "Data detox (DOX): aktivity z příručky o digitálním životě"
+  ],
+  "dif1": "—",
+  "dif2": "Rozbor známé hry nebo appky, deník, návrh vlastní férové hry.",
+  "dif3": "Pojmy (pozornost jako zboží, temné vzory v designu), co se děje s mými daty, debata o pravidlech pro mobily ve škole.",
+  "inspirace": [
+   {
+    "t": "DOX, Data detox a další materiály pro učitele",
+    "u": "https://www.dox.cz/en/programmes-for-teachers"
+   }
+  ],
+  "loni": "",
+  "pozn": "Odlišit od tématu V zajetí obrazovek z 1. pololetí: tady nejde o omezování obrazovek, ale o design aplikací."
+ },
+ {
+  "id": 109,
+  "cislo": 9,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC3",
+  "nazev": "Továrna na nápady",
+  "vedouci": [
+   "3.1.2.5 Myslím divergentně"
+  ],
+  "vedlejsi": [
+   "3.1.2.6 Myslím konvergentně"
+  ],
+  "urovne": "1,2,3",
+  "sezona": "—",
+  "puvod": "N",
+  "anotace": "Jak vymyslet hodně nápadů a jak z nich vybrat ten nejlepší? Budeme střídat chvíle, kdy vymýšlíme co nejvíc, s chvílemi, kdy vybíráme a vylepšujeme. Na konci postavíme model jednoho nápadu a zjistíme, že dobrý nápad je i kus práce.",
+  "aktivity": [
+   "Rozcvičky tvořivosti: 30 použití pro kancelářskou sponku, kresba z jedné čáry, příběh ze tří náhodných slov",
+   "Brainstorming s pravidly (žádná kritika, co nejvíc nápadů, stavět na nápadech druhých), potom výběr podle kritérií",
+   "Surrealisté a nečekaná spojení: návštěva výstavy Proti proudu v NG a vlastní koláž",
+   "Problém ze školy, pro který děti vymyslí co nejvíc řešení a jedno dotáhnou do prototypu",
+   "Veletrh nápadů: prezentace prototypů a zpětná vazba od spolužáků"
+  ],
+  "dif1": "Hra s materiálem a příběhem, hodně nápadů bez hodnocení, jednoduchý prototyp z krabic.",
+  "dif2": "Střídání tvoření a výběru, kritéria, zpětná vazba.",
+  "dif3": "Metody práce s nápady, testování prototypu, reflexe vlastního tvůrčího procesu.",
+  "inspirace": [
+   {
+    "t": "NG Veletržní palác, výstava Proti proudu (do 25. 4. 2027)",
+    "u": "https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 110,
+  "cislo": 10,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC3",
+  "nazev": "Autoportrét: kdo jsem",
+  "vedouci": [
+   "3.1.1.3 Skládám si obraz o sobě"
+  ],
+  "vedlejsi": [
+   "3.3.2.2 Přijímám sebe sama",
+   "3.3.2.3 Buduji sebedůvěru"
+  ],
+  "urovne": "1,2,3",
+  "sezona": "—",
+  "puvod": "P Fotografie, Obraz světa ve fotografii",
+  "anotace": "Kdo jsem? Jak se vidím já a jak mě vidí ostatní? Budeme tvořit autoportréty kresbou, fotografií, koláží i textem a skládat obraz o sobě, bez srovnávání s ostatními. Na konci je vystavíme.",
+  "aktivity": [
+   "Dvojice portrétů: jak se vidím já a jak mě vidí kamarád; rozhovor o rozdílech",
+   "Fotografický autoportrét: světlo, úhel, prostředí, co o mně fotka říká",
+   "Koláž „kdo jsem“: zájmy, místa, lidé, věci, na kterých mi záleží",
+   "Autoportrét v galerii: jak se zobrazovali umělci (návštěva galerie)",
+   "Výstava autoportrétů s krátkým textem, který napíše autor"
+  ],
+  "dif1": "Kresba a koláž, co mám rád, co umím, jednoduché popisky.",
+  "dif2": "Více technik, srovnání sebe a pohledu druhých, krátký text o sobě.",
+  "dif3": "Fotografie a digitální úprava, téma identity a toho, jak se prezentuju na sítích.",
+  "inspirace": [
+   {
+    "t": "GHMP Bílkova vila, program pro školy",
+    "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 111,
+  "cislo": 11,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC3",
+  "nazev": "Na čem mi záleží: hodnoty, sny, smysl",
+  "vedouci": [
+   "3.3.3.2 Vyznám se ve svých hodnotách"
+  ],
+  "vedlejsi": [
+   "3.3.3.1 Vyznám se ve svých přáních a snech",
+   "3.3.3.3 Hledám, co dává mému životu smysl",
+   "6.1.1.2 Rozhoduji se o tom, co je správné",
+   "8.1.1.1 Stanovuji si cíle"
+  ],
+  "urovne": "2,3",
+  "sezona": "—",
+  "puvod": "N",
+  "anotace": "Na čem mi záleží, o čem sním a co dává mému životu smysl? Budeme si ujasňovat své hodnoty, porovnávat je s hodnotami druhých a zkoumat, jak se podle nich rozhodujeme. Co si o sobě zjistíš, zůstane tvoje. Sdílíš jen to, co chceš.",
+  "aktivity": [
+   "Hodnotová aukce: každý má stejný rozpočet a draží hodnoty (přátelství, svoboda, úspěch…). Potom rozhovor o tom, proč jsem dražil právě tohle",
+   "Rozhovor s dospělým o tom, co mu dává smysl, a porovnání s vlastními představami",
+   "Sny a přání: co chci za rok a za pět let a co pro to můžu udělat teď",
+   "Dilema: když se dvě hodnoty dostanou do sporu (pravda × kamarádství)",
+   "Osobní „mapa hodnot“, kterou si dítě nechá (nemusí ji ukazovat)",
+   "Moje silné stránky: karty s 24 silnými stránkami charakteru a příklady z mého života, kdy jsem je použil",
+   "Hodnoty v příbězích: postava z knihy nebo filmu, která se musela rozhodnout, a co pro ni bylo nejdůležitější"
+  ],
+  "dif1": "—",
+  "dif2": "Hodnoty na příkladech ze života, aukce, sny a jak k nim dojít.",
+  "dif3": "Hlubší rozhovory o smyslu, rozhodování podle hodnot, příběhy lidí, kteří podle svých hodnot jednali.",
+  "inspirace": [
+   {
+    "t": "VIA Youth Survey: dotazník silných stránek pro 10–17 let (popis nástroje)",
+    "u": "https://edinstruments.org/instruments/youth-survey"
+   },
+   {
+    "t": "APA TOPSS: cvičení s dotazníkem silných stránek VIA",
+    "u": "https://www.apa.org/ed/precollege/topss/lessons/activities/critical-thinking-exercise-youth-inventory.pdf"
+   }
+  ],
+  "loni": "",
+  "pozn": "Dotazník VIA pro mládež je zdarma, ale dítě mladší 13 let (v EU 16 let) musí zaregistrovat dospělý a český překlad se teprve ověřuje. Jednodušší je pracovat s kartami silných stránek bez registrace."
+ },
+ {
+  "id": 112,
+  "cislo": 12,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC3",
+  "nazev": "Velké otázky: mýty, náboženství a víra",
+  "vedouci": [
+   "3.3.3.4 Utvářím si vztah k duchovním otázkám"
+  ],
+  "vedlejsi": [
+   "3.3.1.1 Vztahuji se ke kulturním kořenům"
+  ],
+  "urovne": "1,2,3",
+  "sezona": "—",
+  "puvod": "Pz Biblické příběhy (Jihlava)",
+  "anotace": "Odkud se vzal svět? Co je po smrti? Proč existuje zlo? Poznáme, jak na velké otázky odpovídají mýty a náboženství různých kultur. Navštívíme místa, kde lidé věří, a budeme hledat vlastní odpovědi. Nikdo nikoho nepřesvědčuje, jde o to porozumět.",
+  "aktivity": [
+   "Příběhy o stvoření z různých kultur a co mají společného",
+   "Návštěvy míst různých náboženství v Praze a rozhovory s lidmi, kteří tam věří (nabídku je třeba ověřit)",
+   "Antické mýty na fresce Colloredo-Mansfeldského paláce (GHMP, program pro školy)",
+   "Svátky a rituály: proč je lidé slaví a co pro ně znamenají",
+   "Kruh velkých otázek: děti formulují vlastní otázku a společně o ní přemýšlejí"
+  ],
+  "dif1": "Příběhy, svátky a symboly, vyprávění a výtvarné zpracování.",
+  "dif2": "Srovnání mýtů a náboženství, návštěvy, rozhovory.",
+  "dif3": "Víra a věda, filozofické otázky, respekt k odlišnému přesvědčení.",
+  "inspirace": [
+   {
+    "t": "GHMP Colloredo-Mansfeldský palác, program pro školy",
+    "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
+   }
+  ],
+  "loni": "",
+  "pozn": "Nabídku programů v místech různých náboženství je potřeba ověřit."
+ },
+ {
+  "id": 113,
+  "cislo": 13,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC3",
+  "nazev": "Recept na radost",
+  "vedouci": [
+   "3.2.1.2 Přináším si do života radost"
+  ],
+  "vedlejsi": [
+   "3.2.1.1 Vědomě pracuji s tím, jak nahlížím na situace",
+   "4.2.3.1 Ocením se a vydechnu si",
+   "4.1.1.4 Hýbu se",
+   "5.2.2.2 Buduji kvalitní přátelství"
+  ],
+  "urovne": "1,2",
+  "sezona": "—",
+  "puvod": "N",
+  "anotace": "Co mi dělá radost a jak si ji přinést i do obyčejného dne? Budeme zkoumat, co nás nabíjí, učit se všímat si dobrých věcí a dělat radost druhým.",
+  "aktivity": [
+   "Deník tří dobrých věcí za den (týden nebo dva) a čeho jsem si všiml",
+   "Mapa radosti: činnosti, místa, lidé, kteří mě nabíjejí",
+   "Radostná výzva pro někoho jiného (navazuje na 6.2.2.2 Dělám jiným radost)",
+   "Jak se dívat na nepovedený den: hledáme, co se přesto povedlo",
+   "Společná akce radosti pro školu (překvapení, vzkazy, hudba o přestávce)",
+   "Dopis vděčnosti: napíšu někomu, komu chci poděkovat, a předám mu ho osobně",
+   "Co dělá radost tělu: pohyb, pobyt venku, spánek. Malý pokus na sobě a záznam nálady"
+  ],
+  "dif1": "Radost přes hru, kresbu a pohyb, deník v obrázcích.",
+  "dif2": "Deník, hledání toho, co mě nabíjí, akce pro druhé.",
+  "dif3": "—",
+  "inspirace": [
+   {
+    "t": "Greater Good in Action (UC Berkeley): cvičení Tři dobré věci",
+    "u": "https://ggia.berkeley.edu/practice/three-good-things"
+   },
+   {
+    "t": "Mongrain, Anselmo-Matthews (2012): replikace studie Seligmana a kol. (2005)",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/24469930/"
+   }
+  ],
+  "loni": "",
+  "pozn": "Deník tří dobrých věcí vychází z cvičení Seligmana a kol. (2005). Replikace ukazuje, že účinek může být skromnější, než se původně uvádělo. Je to příjemný zvyk, ne terapie."
+ },
+ {
+  "id": 114,
+  "cislo": 14,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC3",
+  "nazev": "Tělo v proměně: dospívání a cyklus",
+  "vedouci": [
+   "3.3.2.2 Přijímám sebe sama"
+  ],
+  "vedlejsi": [
+   "3.3.2.1 Vnímám své potřeby",
+   "3.1.1.1 Pozoruji sebe sama"
+  ],
+  "urovne": "2",
+  "sezona": "J (březen/duben)",
+  "puvod": "K (Honza, Bára)",
+  "anotace": "Co se děje s tělem v dospívání? Budeme mluvit o růstu, hormonech i menstruaci a o tom, jak o sebe pečovat. Chceme se naučit mluvit o svém těle bez studu a přijímat jeho proměny. Otázky můžeš psát i anonymně.",
+  "aktivity": [
+   "Diskusní aktivity na začátku (souhlasím × nesouhlasím), aby se ukázalo, co děti vědí a co je zajímá",
+   "Jak funguje tělo v dospívání: hormony, růst, menstruační cyklus, péče o sebe",
+   "Host: porodní asistentka nebo lékařka. Otázky jí děti napíšou předem a anonymně",
+   "Průzkum ve škole: jak škola plní, co ukládá vyhláška, a návrh zlepšení pro vedení školy",
+   "Moje tělo, moje pravidla: sebepřijetí, srovnávání se s ostatními a s tím, co vidím na sítích"
+  ],
+  "dif1": "—",
+  "dif2": "Rozhodnout, zda budou skupiny smíšené, nebo oddělené. Věcný jazyk, prostor pro anonymní otázky, spolupráce s rodiči (informovat je předem).",
+  "dif3": "—",
+  "inspirace": [
+   {
+    "t": "MZd, tisková zpráva k novele vyhlášky",
+    "u": "https://mzd.gov.cz/tiskove-centrum-mz/novela-vyhlasky-ministerstva-zdravotnictvi-zajisti-menstruacni-potreby-pro-divky-ve-skolach/"
+   },
+   {
+    "t": "Šance dětem: Žádná tabu před tabulí",
+    "u": "https://sancedetem.cz/sites/default/files/2025-07/Menstruace_Konsent_Zadna-tabu-pred-tabuli-.pdf"
+   }
+  ],
+  "loni": "",
+  "pozn": "Od 1. 1. 2026 musí mít školní toalety pro dívky starší 9 let menstruační potřeby. Děti můžou zmapovat, jak to funguje u nás. Rozhodnout, zda budou skupiny smíšené, nebo oddělené; rodiče informovat předem."
+ },
+ {
+  "id": 160,
+  "cislo": 60,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC3",
+  "nazev": "Šachy: hra, která učí myslet",
+  "vedouci": [
+   "3.1.2.6 Myslím konvergentně"
+  ],
+  "vedlejsi": [
+   "3.1.2.3 Pracuji s pozorností a mentální kapacitou",
+   "3.1.3.2 Prožívám a reguluji své emoce"
+  ],
+  "urovne": "1",
+  "sezona": "—",
+  "puvod": "K (Pavel)",
+  "anotace": "Naučíme se hrát šachy a přitom plánovat dopředu, soustředit se a zvládnout prohru. Na konci sami uspořádáme turnaj nebo naučíme hrát mladší.",
+  "aktivity": [
+   "Základy hry: tahy figur, jednoduché úlohy (mat jedním tahem)",
+   "Plánování dopředu: „co udělá soupeř, když já…“, hra s plánem vysloveným nahlas",
+   "Jak zvládnout prohru: co se ve mně děje, když prohrávám, a co mi pomáhá (dech, podání ruky, rozbor partie)",
+   "Soustředění: hra s časomírou a rozbor, kdy jsem ztratil pozornost",
+   "Turnaj, který děti samy organizují, nebo výuka šachů pro mladší"
+  ],
+  "dif1": "Hra a příběhy figur, krátké úlohy, střídání hry s pohybem, učení se prohrávat.",
+  "dif2": "—",
+  "dif3": "—",
+  "inspirace": [
+   {
+    "t": "EEF, Chess in Primary Schools",
+    "u": "https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/chess-in-primary-schools"
+   },
+   {
+    "t": "Jerrim a kol., UCL",
+    "u": "https://discovery-pp.ucl.ac.uk/id/eprint/1556447/1/Jerrim_does%20teaching%20children_chess%20instruction_REVISION_FEBRUARY_030217.pdf"
+   }
+  ],
+  "loni": "",
+  "pozn": "Velký pokus v Anglii nepotvrdil, že šachy zlepšují matematiku. Téma proto obhajovat cíli SC3 (plánování, soustředění, zvládání prohry)."
+ }
 ]

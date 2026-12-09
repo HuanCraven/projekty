@@ -16,13 +16,13 @@ def strip_src(z):
     return re.sub(r"^RVP – ", "", z)
 print(f"Témat celkem: {len(topics)}")
 
-# ---------- parse kameny from outlines ----------
-kameny = {}  # code -> name
-for f in sorted(glob.glob("podklady/SC?_outline.md")):
-    txt = open(f, encoding="utf-8").read()
-    for m in re.finditer(r"\*\*(\d+\.\d+\.\d+\.\d+)\.?\s+([^*—]+?)\*\*", txt):
-        code, name = m.group(1), m.group(2).strip()
-        kameny.setdefault(code, name)
+# ---------- kameny z data/kameny.json (převzato z cile.scio.cz, vydání 2026-11-23-2) ----------
+_kj = json.load(open("data/kameny.json", encoding="utf-8"))
+kameny = {c: v["n"] for c, v in _kj.items() if c.split(".")[0] in ("1", "4", "5", "8")}
+for _t in topics:  # balíčky z jiných ScioCílů použité jako vedlejší
+    for _k in _t["vedouci"] + _t["vedlejsi"]:
+        _c = _k.split(" ")[0].rstrip(".")
+        if _c in _kj and _c not in kameny: kameny[_c] = _kj[_c]["n"]
 print(f"Kamenů (balíčků) nalezeno v osnovách: {len(kameny)}")
 
 # coverage from topics

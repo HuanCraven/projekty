@@ -325,3 +325,21 @@ v anotacích pro průvodce (odlišení od 1. pololetí, bezpečnost, ověřit na
 v novém poli `pozn` a na webu v sekci „Poznámka pro průvodce“. Divadelní dílna (3)
 dostala reflexi prožívání: vstup do role a vystoupení z ní (de-roling), herecký deník,
 postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry).
+
+## Odkazy na cile.scio.cz, sjednocení kódů, obohacení a RVP (9. 12. 2026, verze 2026.12.09-04)
+
+- Rozhodnuto (Matěj): odkazy ke každému balíčku na cile.scio.cz; **nejdřív sjednotit kódy s webem**;
+  u SC2 ponechat balíčky z verze k připomínkám a odkazovat na stavební kámen; vše v jednom vydání.
+- Web (vydání 2026-11-23-2) má adresy `/cil/N`, `/kompetence/N.N`, `/kamen/N.N.N`, `/balicek/N.N.N.N`.
+  163 balíčků katalogu sedělo kódem i názvem. 20 balíčků 1. pololetí se změnilo, převod:
+  4.1.1.6→4.1.1.5, 4.1.1.7→4.1.1.6, 4.1.1.8→4.1.1.7, 4.1.1.1 Dbám o duševní pohodu→4.1.1.8 Řeším
+  nepříznivé duševní stavy, 4.1.1.5 Odolávám závislostem→3.1.4.3 Odolávám dopaminovým pokušením,
+  5.1.1.10→5.1.1.8, 5.1.1.9→5.1.1.7, 5.1.1.8→5.1.1.6, 5.1.1.6 a 5.1.1.7→5.1.1.5,
+  5.1.1.5→5.1.1.5 + 5.1.1.6, 5.2.3.4 I v rodině ctím hranice→5.2.3.1, 8.2.5.2→8.2.5.1,
+  8.2.5.3→8.2.5.2; přejmenované beze změny kódu: 1.1.2.7, 5.1.1.2, 5.2.3.2, 5.2.4.3, 8.2.7.1.
+  Převody 4.1.1.1, 4.1.1.5, 5.1.1.7 a 5.2.3.4 jsou můj odhad podle obsahu — **ke kontrole**.
+- Klíče (`klice.json`) přečíslované stejně, původní kód je v `kod_puvodni`.
+- Obohaceno 23 nejchudších témat 2. pololetí (5, 11, 13, 16, 17, 18, 20, 22, 23, 24, 26, 27, 34, 38,
+  40, 41, 42, 45, 47, 49, 52, 53, 54): +2 aktivity, vedlejší balíčky i z jiných ScioCílů, zdroje.
+- Tvrdé znalosti pro všech 52 témat 2. pololetí podle revidovaného RVP ZV (viz README).
+- Patička webu uvádí licenci ScioCílů (CC BY-NC-SA 4.0) — texty balíčků katalog přebírá.

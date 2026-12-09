@@ -1,473 +1,526 @@
 [
-  {
-    "id": 129,
-    "cislo": 29,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC6",
-    "nazev": "Dílna pro školu: opravíme, co je rozbité",
-    "vedouci": [
-      "6.2.1.1 Pečuji o své blízké okolí"
-    ],
-    "vedlejsi": [
-      "6.3.2.3 Kultivuji fyzický i digitální prostor a posiluji společenské důvěru"
-    ],
-    "urovne": "2,3",
-    "sezona": "J (nátěry, venku)",
-    "puvod": "K (Patrik)",
-    "anotace": "Škola je náš společný prostor. Najdeme, co je v ní rozbité nebo zanedbané, naplánujeme opravu a uděláme ji. Možná uspořádáme i opravnu, kam můžou spolužáci a sousedé přinést rozbité věci. Na jaře budeme pracovat i venku.",
-    "aktivity": [
-      "Mapa „rozbitých oken“ ve škole: co je zničené, špinavé nebo zanedbané a proč na tom záleží",
-      "Plán opravy: co, kdo, s čím a kolik to stojí. Domluva se školníkem a vedením",
-      "Opravy a nátěry (lavičky, police, záhony) pod vedením dospělého",
-      "Repair Café ve škole: děti s dospělými opravují věci spolužáků a sousedů",
-      "Jak udržet, co jsme opravili: pravidla a péče"
-    ],
-    "dif1": "—",
-    "dif2": "Jednoduché opravy a úklid, mapa školy, péče o záhon.",
-    "dif3": "Plánování a rozpočet, vedení skupiny, Repair Café pro veřejnost.",
-    "inspirace": [
-      {
-        "t": "Ashoka",
-        "u": "https://ashoka.org/en/story/repair-cafe"
-      },
-      {
-        "t": "Opravme Česko (EU platforma)",
-        "u": "https://circulareconomy.europa.eu/platform/en/good-practices/lets-fix-czechia-linking-people-repair-needs-repair-shops-and-handymen"
-      }
-    ],
-    "loni": "",
-    "pozn": "Odlišit od tématu Vyrobeno vlastníma rukama z 1. pololetí: nejde o kurz řemesla, ale o péči o společný prostor školy."
-  },
-  {
-    "id": 130,
-    "cislo": 30,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC6",
-    "nazev": "Klima a ekologie: planeta v našich rukou",
-    "vedouci": [
-      "6.3.2.1 Chráním přírodu a planetu"
-    ],
-    "vedlejsi": [
-      "6.3.1.2 Pomáhám zlepšovat svět"
-    ],
-    "urovne": "1,2,3",
-    "sezona": "J (Den Země)",
-    "puvod": "K (Eliška), P EKO (Ekohrdinové), Pz udržitelnost",
-    "anotace": "Jak naše škola zachází s energií, odpadem a jídlem? Zjistíme to, vybereme, co chceme zlepšit, a změnu opravdu uděláme. Naučíme se také poznat nepravdivé zprávy o klimatu. Projekt končí kolem Dne Země.",
-    "aktivity": [
-      "Ekotým a analýza školy: odpad, energie, voda, jídlo",
-      "Podle analýzy vybrat jedno téma do hloubky a naplánovat činnosti",
-      "Akce ke Dni Země pro školu nebo okolí",
-      "Klimatické dezinformace: jak poznat nepravdivé tvrzení o klimatu",
-      "Eko-ateliér na zámku Troja (GHMP): tvorba z přírodních materiálů a recyklace (sezónu 2027 ověřit)"
-    ],
-    "dif1": "Příroda kolem školy, třídění odpadu, péče o rostliny a zvířata.",
-    "dif2": "Analýza školy, jedna akce, jednoduchá měření (kolik odpadu za týden).",
-    "dif3": "Data o klimatu, dezinformace, plán změny s rozpočtem, debata s odborníkem.",
-    "inspirace": [
-      {
-        "t": "Ekoškola (Tereza)",
-        "u": "https://ekoskola.cz/cz/program-ekoskola"
-      },
-      {
-        "t": "Klima se mění – a co my?",
-        "u": "https://mzp.gov.cz/system/files/2025-05/Klima_se_meni_-_a_co_my-2021.pdf"
-      },
-      {
-        "t": "Atlas klimatické změny, Fakta o klimatu",
-        "u": "https://epale.ec.europa.eu/cs/resource-centre/content/atlas-klimaticke-zmeny-zmeny-v-atmosfere-rizika-oteplovani"
-      },
-      {
-        "t": "Veronica",
-        "u": "https://nova.veronica.cz/wp-content/uploads/2025/12/Sbornik-aktivit-CO2-ligy.pdf"
-      }
-    ],
-    "loni": "",
-    "pozn": "Postup programu Ekoškola (ekotým, analýza, plán, realizace)."
-  },
-  {
-    "id": 131,
-    "cislo": 31,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC6",
-    "nazev": "Sociální práce a dobrovolnictví",
-    "vedouci": [
-      "6.2.2.1 Pomáhám jiným"
-    ],
-    "vedlejsi": [
-      "6.3.1.1 Hledám, kde je třeba přispět"
-    ],
-    "urovne": "1,2,3",
-    "sezona": "—",
-    "puvod": "K (Eliška), Pz IZS a dárcovství krve",
-    "anotace": "Kdo v našem okolí potřebuje pomoc a kdo pomáhá? Poznáme neziskové organizace a dobrovolníky, zeptáme se, co lidé opravdu potřebují, a pak pomůžeme. Na konci se ohlédneme, co jsme se naučili o druhých i o sobě.",
-    "aktivity": [
-      "Kdo pomáhá v našem okolí: mapa neziskovek a služeb",
-      "Návštěva organizace a rozhovor s pracovníky nebo dobrovolníky",
-      "Zjištění skutečné potřeby (zeptat se, ne odhadovat)",
-      "Dobrovolnická akce podle zjištěné potřeby",
-      "Reflexe: co jsem se naučil o druhých a o sobě"
-    ],
-    "dif1": "Pomoc v blízkém okolí (škola, mladší děti, zvířata), sbírka.",
-    "dif2": "Návštěva organizace, akce podle potřeby, reflexe.",
-    "dif3": "Neziskovky a sociální služby do hloubky, návštěva a dobrovolnická práce (Eliščin obsah).",
-    "inspirace": [
-      {
-        "t": "European Volunteer Centre, manuál service learningu (česky)",
-        "u": "https://europeanvolunteercentre.org/_files/ugd/7b7efb_98f7fd6f08674960b7d99f3eda696774.pdf"
-      }
-    ],
-    "loni": "",
-    "pozn": "Postup service learningu: skutečná potřeba, pomoc s lidmi (ne pro ně), reflexe."
-  },
-  {
-    "id": 132,
-    "cislo": 32,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC6",
-    "nazev": "Příběhy o odvaze: postav se zlu (Mrkev ho vcucla pod zem)",
-    "vedouci": [
-      "6.2.3.1 Zastanu se druhého"
-    ],
-    "vedlejsi": [
-      "6.1.1.1 Držím se základů morálky",
-      "7.2.1.3 Promlouvám k ostatním skrze umění",
-      "6.2.2.2 Dělám jiným radost"
-    ],
-    "urovne": "1",
-    "sezona": "J (15. 4.–13. 5.)",
-    "puvod": "K (Jana, Eva), přepracováno 8. 12.",
-    "anotace": "Přečteme si pohádku Mrkev ho vcucla pod zem, která má tři různé konce, a budeme si povídat o tom, co je dobro a co zlo. Pak napíšeme vlastní příběh, ve kterém si čtenář vybírá, jestli se hrdina zlu postaví.",
-    "aktivity": [
-      "Čtení knihy Mrkev ho vcucla pod zem a hádanky na konci kapitol",
-      "Kruh „co je dobro a co zlo“: příklady ze školy a z pohádek",
-      "Skutečný příběh člověka, který se zastal druhého",
-      "Vlastní příběh s větvením: v klíčových místech čtenář volí a každá volba vede k jinému konci",
-      "Čtení příběhů mladším nebo rodičům (6.2.2.2 Dělám jiným radost)"
-    ],
-    "dif1": "Společné čtení, kreslení, psaní ve skupinách s pomocí dospělého, dramatizace příběhu.",
-    "dif2": "—",
-    "dif3": "—",
-    "inspirace": [
-      {
-        "t": "Goodreads, anotace knihy",
-        "u": "https://www.goodreads.com/book/show/27799100"
-      }
-    ],
-    "loni": "",
-    "pozn": "Kniha: Petr Stančík, Mrkev ho vcucla pod zem (2013), interaktivní pohádka se třemi konci."
-  },
-  {
-    "id": 133,
-    "cislo": 33,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC6",
-    "nazev": "Zastanu se: odvaha nebo přihlížení",
-    "vedouci": [
-      "6.2.3.1 Zastanu se druhého"
-    ],
-    "vedlejsi": [
-      "6.1.1.3 Jednám v souladu se svým svědomím"
-    ],
-    "urovne": "2,3",
-    "sezona": "—",
-    "puvod": "N",
-    "anotace": "Proč často nikdo nepomůže, i když se kolem děje něco špatného? Budeme zkoumat odvahu i to, proč lidé jen přihlížejí, a hrát situace, ve kterých se dá zastat druhého. V divadle si bezpečně vyzkoušíme různá řešení.",
-    "aktivity": [
-      "Efekt přihlížejícího: proč nikdo nepomůže, když přihlíží hodně lidí (navazuje na klíč 8.2.6.4)",
-      "Divadlo fórum o šikaně: scéna skončí špatně, diváci vstupují a hledají řešení",
-      "Program „Hurá, chyba“ podle Heroic Imagination Project (metodika DOX)",
-      "Příběhy lidí, kteří se zastali druhých (spolužák, svědek, hrdina dějin)",
-      "Pravidla třídy: co udělám, když vidím, že někomu ubližují"
-    ],
-    "dif1": "—",
-    "dif2": "Hraní situací, příběhy, pravidla třídy.",
-    "dif3": "Psychologické výzkumy přihlížení, divadlo fórum, debata o hranicích zásahu.",
-    "inspirace": [
-      {
-        "t": "Prevence hrou (Zdravotní klaun)",
-        "u": "https://www.zdravotniklaun.cz/fileadmin/czech/Fotky_do_news/2024_Press_releases/Prevence_hrou.pdf"
-      },
-      {
-        "t": "DOX, Heroic Imagination Project (metodika ke stažení)",
-        "u": "https://www.dox.cz/en/programmes-for-teachers"
-      }
-    ],
-    "loni": ""
-  },
-  {
-    "id": 134,
-    "cislo": 34,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC6",
-    "nazev": "Co je správné? Etická dílna",
-    "vedouci": [
-      "6.1.1.2 Rozhoduji se o tom, co je správné"
-    ],
-    "vedlejsi": [
-      "6.1.1.1 Držím se základů morálky"
-    ],
-    "urovne": "1,2,3",
-    "sezona": "—",
-    "puvod": "N",
-    "anotace": "Co je správné? Budeme se rozhodovat v těžkých situacích, kde není snadné vybrat, a učit se svá rozhodnutí vysvětlit. Nejde o správnou odpověď, ale o to přemýšlet a slyšet důvody druhých.",
-    "aktivity": [
-      "Dilemata z dětského světa: skupiny hledají ke každému dvě odpovědi a jejich důvody",
-      "Filozofie pro děti: otázka a společné hledání v kruhu",
-      "Příběh s morálním problémem (pohádka, bajka, film) a co bych udělal já",
-      "Pravidla, na kterých se shodneme: zlaté pravidlo a jeho varianty",
-      "Vlastní dilema, které děti napíšou pro ostatní"
-    ],
-    "dif1": "Bajky a pohádky, jednoduchá dilemata, kreslení řešení.",
-    "dif2": "Dilemata a jejich zdůvodnění, filozofický kruh.",
-    "dif3": "Etické teorie jednoduše (následky × pravidla), složitější dilemata, debata.",
-    "inspirace": [],
-    "loni": ""
-  },
-  {
-    "id": 135,
-    "cislo": 35,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC6",
-    "nazev": "Chyba, omluva, náprava",
-    "vedouci": [
-      "6.1.1.5 Přijímám odpovědnost za své jednání"
-    ],
-    "vedlejsi": [
-      "6.1.1.3 Jednám v souladu se svým svědomím"
-    ],
-    "urovne": "1,2",
-    "sezona": "—",
-    "puvod": "N",
-    "anotace": "Každý dělá chyby. Naučíme se chybu přiznat, omluvit se a napravit, co se dá. Zjistíme, proč je omluva těžká, jak vypadá dobrá omluva a jak se dá pokažený vztah opravit.",
-    "aktivity": [
-      "Kruh o jedné skutečné třídní situaci: co se stalo, kdo to odnesl, co to napraví",
-      "Co je dobrá omluva: rozbor omluv (od dětí, od firem, od politiků)",
-      "Program „Hurá, chyba“ (DOX): chyba jako příležitost",
-      "Hraní scének: jak se omluvit a jak omluvu přijmout",
-      "Náprava v praxi: každý udělá jednu malou nápravu"
-    ],
-    "dif1": "Scénky a příběhy, slova omluvy, kreslení nápravy.",
-    "dif2": "Kruh, rozbor omluv, náprava v praxi.",
-    "dif3": "—",
-    "inspirace": [
-      {
-        "t": "DOX, materiály pro učitele",
-        "u": "https://www.dox.cz/en/programmes-for-teachers"
-      }
-    ],
-    "loni": ""
-  },
-  {
-    "id": 136,
-    "cislo": 36,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC6",
-    "nazev": "Právo 101: legální, nebo spravedlivé?",
-    "vedouci": [
-      "6.1.1.4 Zvažuji, co je legální a legitimní"
-    ],
-    "vedlejsi": [
-      "6.3.2.4 Hájím rovná práva všech"
-    ],
-    "urovne": "3",
-    "sezona": "—",
-    "puvod": "K (Eliška)",
-    "anotace": "Je všechno, co je podle zákona, také spravedlivé? Budeme zkoumat rozdíl mezi zákonem a spravedlností a poznáme příběhy lidí, kteří kvůli spravedlnosti porušili zákon. Zjistíme, co nám zaručuje Listina základních práv a svobod, a přijde za námi advokát.",
-    "aktivity": [
-      "Dilemata legální × legitimní (nespravedlivý zákon)",
-      "Občanská neposlušnost: příběhy lidí, kteří porušili zákon kvůli spravedlnosti, a debata",
-      "Listina základních práv a svobod: co chrání a jak",
-      "Host: advokát (projekt Advokáti do škol České advokátní komory)",
-      "Odpovědnost za vlastní jednání: od kdy a za co odpovídám"
-    ],
-    "dif1": "—",
-    "dif2": "—",
-    "dif3": "Práce s textem Listiny, debata, rozhovor s advokátem, vlastní argumentace.",
-    "inspirace": [
-      {
-        "t": "Advokáti do škol (ČAK)",
-        "u": "https://www.cak.cz/assets/advokati_do_skol_2020_va4-kniha_ii_final_1.pdf"
-      }
-    ],
-    "loni": "",
-    "pozn": "Bez simulace soudu – ta byla v 1. pololetí v tématu Právo pro život."
-  },
-  {
-    "id": 137,
-    "cislo": 37,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC6",
-    "nazev": "Když svět mlčel: diktatury a odpor",
-    "vedouci": [
-      "6.3.1.3 Stavím se společenskému zlu"
-    ],
-    "vedlejsi": [
-      "6.3.2.2 Chráním liberální demokracii"
-    ],
-    "urovne": "2,3",
-    "sezona": "—",
-    "puvod": "P Diktatury a diktátoři, Dějiny 20. stol.",
-    "anotace": "Jak se lidé stavěli diktaturám a proč většina mlčela? Poznáme příběhy lidí, kteří se ve 20. století postavili zlu, uděláme rozhovor s pamětníkem a budeme přemýšlet, co bychom dělali my.",
-    "aktivity": [
-      "Rozhovor s pamětníkem a jeho zpracování do krátké reportáže (inspirace: Příběhy našich sousedů)",
-      "Paměť národa: příběhy lidí, kteří se postavili",
-      "Pomník Jana Husa a Pomník Jana Palacha (GHMP, program k veřejné plastice)",
-      "Museum Kampa: umění vzniklé v těžkých dobách (programy pro školy ověřit)",
-      "Co bych dělal já: debata o odvaze a strachu"
-    ],
-    "dif1": "—",
-    "dif2": "Příběhy, návštěva pomníků, připravený rozhovor s pamětníkem.",
-    "dif3": "Prameny a svědectví, reportáž, srovnání různých diktatur.",
-    "inspirace": [
-      {
-        "t": "Popis projektu",
-        "u": "https://smlouvy.gov.cz/smlouva/soubor/14555848/P%C5%99%C3%ADloha%20%C4%8D.%201.pdf"
-      },
-      {
-        "t": "GHMP, program k veřejné plastice",
-        "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
-      },
-      {
-        "t": "Museum Kampa",
-        "u": "https://prague.eu/en/objevujte/museum-kampa/"
-      }
-    ],
-    "loni": "",
-    "pozn": "Odlišit od tématu Století extrémů z 1. pololetí: tam šlo o přizpůsobení, tady o ty, kdo se postavili."
-  },
-  {
-    "id": 138,
-    "cislo": 38,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC6",
-    "nazev": "Demokracie se musí hlídat",
-    "vedouci": [
-      "6.3.2.2 Chráním liberální demokracii"
-    ],
-    "vedlejsi": [
-      "6.3.2.3 Kultivuji fyzický i digitální prostor a posiluji společenské důvěru"
-    ],
-    "urovne": "1,2,3",
-    "sezona": "—",
-    "puvod": "N",
-    "anotace": "Demokracie není samozřejmost a musí se hlídat. Zjistíme, co dělá volby svobodnými, jak se dá demokracie oslabit a co může udělat obyčejný člověk. Vyzkoušíme si volby ve třídě s pravidly i bez nich.",
-    "aktivity": [
-      "Volby ve třídě: jednou s porušenými pravidly, jednou podle pravidel. V čem je rozdíl?",
-      "Co dělá demokracii demokracií: svobodné volby, nezávislé soudy, svobodná média",
-      "Debata s místním zastupitelem",
-      "Jak se demokracie oslabuje: příklady z historie",
-      "Plakát nebo video „jak hlídat demokracii“"
-    ],
-    "dif1": "Hlasování ve třídě, pravidla a férovost.",
-    "dif2": "Volby ve třídě, debata se zastupitelem.",
-    "dif3": "Instituce demokracie, příklady oslabování, debata.",
-    "inspirace": [],
-    "loni": ""
-  },
-  {
-    "id": 139,
-    "cislo": 39,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC6",
-    "nazev": "Stejná práva pro všechny",
-    "vedouci": [
-      "6.3.2.4 Hájím rovná práva všech"
-    ],
-    "vedlejsi": [
-      "6.2.3.1 Zastanu se druhého"
-    ],
-    "urovne": "2,3",
-    "sezona": "—",
-    "puvod": "N",
-    "anotace": "Mají všichni stejná práva? Poznáme příběhy lidí, kteří o rovná práva bojovali, a budeme hledat, kde je nerovnost kolem nás. Můžeme zjistit, jak se po škole pohybuje člověk na vozíku, a navrhnout zlepšení.",
-    "aktivity": [
-      "Příběhy lidí, kteří bojovali za rovná práva",
-      "Průzkum přístupnosti školy (vozíček, kočárek, nevidomý) a návrh zlepšení",
-      "Mapa společenských stereotypů (DOX): předsudky a nálepky",
-      "Hra „krok vpřed“: jak různé výchozí podmínky ovlivňují příležitosti",
-      "Kampaň nebo výstava pro školu"
-    ],
-    "dif1": "—",
-    "dif2": "Příběhy, průzkum přístupnosti, nálepky a předsudky.",
-    "dif3": "Lidská práva a jejich historie, hra krok vpřed, kampaň.",
-    "inspirace": [
-      {
-        "t": "DOX, Mapa společenských stereotypů",
-        "u": "https://www.dox.cz/en/programmes-for-teachers"
-      }
-    ],
-    "loni": ""
-  },
-  {
-    "id": 140,
-    "cislo": 40,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC6",
-    "nazev": "Zlepšovatelé světa: kdo mění věci k lepšímu",
-    "vedouci": [
-      "6.3.1.2 Pomáhám zlepšovat svět"
-    ],
-    "vedlejsi": [
-      "6.3.1.1 Hledám, kde je třeba přispět"
-    ],
-    "urovne": "1,2,3",
-    "sezona": "—",
-    "puvod": "N",
-    "anotace": "Kdo mění svět k lepšímu? Poznáme lidi, kteří zlepšují své okolí, zjistíme, jak začali, a uděláme rozhovor s někým takovým z okolí školy. Pak zkusíme vlastní malé zlepšení.",
-    "aktivity": [
-      "Příběhy zlepšovatelů: od známých osobností po lidi z ulice",
-      "Rozhovor se zlepšovatelem z okolí (neziskovka, sousedská iniciativa)",
-      "Jak začít: co bylo prvním krokem a co pomohlo",
-      "Vlastní malé zlepšení ve škole nebo doma",
-      "Galerie zlepšovatelů: výstava portrétů a příběhů"
-    ],
-    "dif1": "Příběhy, kreslení, malý dobrý skutek.",
-    "dif2": "Rozhovor, vlastní zlepšení, výstava.",
-    "dif3": "Rozbor toho, díky čemu je změna úspěšná. Vlastní projekt zlepšení.",
-    "inspirace": [],
-    "loni": ""
-  },
-  {
-    "id": 141,
-    "cislo": 41,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC6",
-    "nazev": "Kdo se stará o ty, kdo se nepostarají: zvířata a lidé kolem nás",
-    "vedouci": [
-      "6.3.1.1 Hledám, kde je třeba přispět"
-    ],
-    "vedlejsi": [
-      "6.2.2.1 Pomáhám jiným"
-    ],
-    "urovne": "1",
-    "sezona": "J",
-    "puvod": "N",
-    "anotace": "Kdo se postará o ty, kdo se o sebe postarat nemohou: o zvířata v útulku, osamělé lidi, přírodu v parku? Budeme hledat, kde je v okolí potřeba pomoci, a jednu opravdovou pomoc uděláme.",
-    "aktivity": [
-      "Mapa potřeb v okolí školy: park, útulek, osamělí lidé",
-      "Návštěva útulku nebo domova pro seniory",
-      "Sbírka nebo výroba něčeho užitečného (pelíšky, přáníčka)",
-      "Úklid parku a péče o zvířata v okolí",
-      "Vyprávění rodičům o tom, co jsme udělali a proč"
-    ],
-    "dif1": "Konkrétní pomoc s dospělým, kreslení mapy, péče o zvíře nebo rostlinu.",
-    "dif2": "—",
-    "dif3": "—",
-    "inspirace": [],
-    "loni": ""
-  }
+ {
+  "id": 129,
+  "cislo": 29,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC6",
+  "nazev": "Dílna pro školu: opravíme, co je rozbité",
+  "vedouci": [
+   "6.2.1.1 Pečuji o své blízké okolí"
+  ],
+  "vedlejsi": [
+   "6.3.2.3 Kultivuji fyzický i digitální prostor a posiluji společenskou důvěru"
+  ],
+  "urovne": "2,3",
+  "sezona": "J (nátěry, venku)",
+  "puvod": "K (Patrik)",
+  "anotace": "Škola je náš společný prostor. Najdeme, co je v ní rozbité nebo zanedbané, naplánujeme opravu a uděláme ji. Možná uspořádáme i opravnu, kam můžou spolužáci a sousedé přinést rozbité věci. Na jaře budeme pracovat i venku.",
+  "aktivity": [
+   "Mapa „rozbitých oken“ ve škole: co je zničené, špinavé nebo zanedbané a proč na tom záleží",
+   "Plán opravy: co, kdo, s čím a kolik to stojí. Domluva se školníkem a vedením",
+   "Opravy a nátěry (lavičky, police, záhony) pod vedením dospělého",
+   "Repair Café ve škole: děti s dospělými opravují věci spolužáků a sousedů",
+   "Jak udržet, co jsme opravili: pravidla a péče"
+  ],
+  "dif1": "—",
+  "dif2": "Jednoduché opravy a úklid, mapa školy, péče o záhon.",
+  "dif3": "Plánování a rozpočet, vedení skupiny, Repair Café pro veřejnost.",
+  "inspirace": [
+   {
+    "t": "Ashoka",
+    "u": "https://ashoka.org/en/story/repair-cafe"
+   },
+   {
+    "t": "Opravme Česko (EU platforma)",
+    "u": "https://circulareconomy.europa.eu/platform/en/good-practices/lets-fix-czechia-linking-people-repair-needs-repair-shops-and-handymen"
+   }
+  ],
+  "loni": "",
+  "pozn": "Odlišit od tématu Vyrobeno vlastníma rukama z 1. pololetí: nejde o kurz řemesla, ale o péči o společný prostor školy."
+ },
+ {
+  "id": 130,
+  "cislo": 30,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC6",
+  "nazev": "Klima a ekologie: planeta v našich rukou",
+  "vedouci": [
+   "6.3.2.1 Chráním přírodu a planetu"
+  ],
+  "vedlejsi": [
+   "6.3.1.2 Pomáhám zlepšovat svět"
+  ],
+  "urovne": "1,2,3",
+  "sezona": "J (Den Země)",
+  "puvod": "K (Eliška), P EKO (Ekohrdinové), Pz udržitelnost",
+  "anotace": "Jak naše škola zachází s energií, odpadem a jídlem? Zjistíme to, vybereme, co chceme zlepšit, a změnu opravdu uděláme. Naučíme se také poznat nepravdivé zprávy o klimatu. Projekt končí kolem Dne Země.",
+  "aktivity": [
+   "Ekotým a analýza školy: odpad, energie, voda, jídlo",
+   "Podle analýzy vybrat jedno téma do hloubky a naplánovat činnosti",
+   "Akce ke Dni Země pro školu nebo okolí",
+   "Klimatické dezinformace: jak poznat nepravdivé tvrzení o klimatu",
+   "Eko-ateliér na zámku Troja (GHMP): tvorba z přírodních materiálů a recyklace (sezónu 2027 ověřit)"
+  ],
+  "dif1": "Příroda kolem školy, třídění odpadu, péče o rostliny a zvířata.",
+  "dif2": "Analýza školy, jedna akce, jednoduchá měření (kolik odpadu za týden).",
+  "dif3": "Data o klimatu, dezinformace, plán změny s rozpočtem, debata s odborníkem.",
+  "inspirace": [
+   {
+    "t": "Ekoškola (Tereza)",
+    "u": "https://ekoskola.cz/cz/program-ekoskola"
+   },
+   {
+    "t": "Klima se mění – a co my?",
+    "u": "https://mzp.gov.cz/system/files/2025-05/Klima_se_meni_-_a_co_my-2021.pdf"
+   },
+   {
+    "t": "Atlas klimatické změny, Fakta o klimatu",
+    "u": "https://epale.ec.europa.eu/cs/resource-centre/content/atlas-klimaticke-zmeny-zmeny-v-atmosfere-rizika-oteplovani"
+   },
+   {
+    "t": "Veronica",
+    "u": "https://nova.veronica.cz/wp-content/uploads/2025/12/Sbornik-aktivit-CO2-ligy.pdf"
+   }
+  ],
+  "loni": "",
+  "pozn": "Postup programu Ekoškola (ekotým, analýza, plán, realizace)."
+ },
+ {
+  "id": 131,
+  "cislo": 31,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC6",
+  "nazev": "Sociální práce a dobrovolnictví",
+  "vedouci": [
+   "6.2.2.1 Pomáhám jiným"
+  ],
+  "vedlejsi": [
+   "6.3.1.1 Hledám, kde je třeba přispět"
+  ],
+  "urovne": "1,2,3",
+  "sezona": "—",
+  "puvod": "K (Eliška), Pz IZS a dárcovství krve",
+  "anotace": "Kdo v našem okolí potřebuje pomoc a kdo pomáhá? Poznáme neziskové organizace a dobrovolníky, zeptáme se, co lidé opravdu potřebují, a pak pomůžeme. Na konci se ohlédneme, co jsme se naučili o druhých i o sobě.",
+  "aktivity": [
+   "Kdo pomáhá v našem okolí: mapa neziskovek a služeb",
+   "Návštěva organizace a rozhovor s pracovníky nebo dobrovolníky",
+   "Zjištění skutečné potřeby (zeptat se, ne odhadovat)",
+   "Dobrovolnická akce podle zjištěné potřeby",
+   "Reflexe: co jsem se naučil o druhých a o sobě"
+  ],
+  "dif1": "Pomoc v blízkém okolí (škola, mladší děti, zvířata), sbírka.",
+  "dif2": "Návštěva organizace, akce podle potřeby, reflexe.",
+  "dif3": "Neziskovky a sociální služby do hloubky, návštěva a dobrovolnická práce (Eliščin obsah).",
+  "inspirace": [
+   {
+    "t": "European Volunteer Centre, manuál service learningu (česky)",
+    "u": "https://europeanvolunteercentre.org/_files/ugd/7b7efb_98f7fd6f08674960b7d99f3eda696774.pdf"
+   }
+  ],
+  "loni": "",
+  "pozn": "Postup service learningu: skutečná potřeba, pomoc s lidmi (ne pro ně), reflexe."
+ },
+ {
+  "id": 132,
+  "cislo": 32,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC6",
+  "nazev": "Příběhy o odvaze: postav se zlu (Mrkev ho vcucla pod zem)",
+  "vedouci": [
+   "6.2.3.1 Zastanu se druhého"
+  ],
+  "vedlejsi": [
+   "6.1.1.1 Držím se základů morálky",
+   "7.2.1.3 Promlouvám k ostatním skrze umění",
+   "6.2.2.2 Dělám jiným radost"
+  ],
+  "urovne": "1",
+  "sezona": "J (15. 4.–13. 5.)",
+  "puvod": "K (Jana, Eva), přepracováno 8. 12.",
+  "anotace": "Přečteme si pohádku Mrkev ho vcucla pod zem, která má tři různé konce, a budeme si povídat o tom, co je dobro a co zlo. Pak napíšeme vlastní příběh, ve kterém si čtenář vybírá, jestli se hrdina zlu postaví.",
+  "aktivity": [
+   "Čtení knihy Mrkev ho vcucla pod zem a hádanky na konci kapitol",
+   "Kruh „co je dobro a co zlo“: příklady ze školy a z pohádek",
+   "Skutečný příběh člověka, který se zastal druhého",
+   "Vlastní příběh s větvením: v klíčových místech čtenář volí a každá volba vede k jinému konci",
+   "Čtení příběhů mladším nebo rodičům (6.2.2.2 Dělám jiným radost)"
+  ],
+  "dif1": "Společné čtení, kreslení, psaní ve skupinách s pomocí dospělého, dramatizace příběhu.",
+  "dif2": "—",
+  "dif3": "—",
+  "inspirace": [
+   {
+    "t": "Goodreads, anotace knihy",
+    "u": "https://www.goodreads.com/book/show/27799100"
+   }
+  ],
+  "loni": "",
+  "pozn": "Kniha: Petr Stančík, Mrkev ho vcucla pod zem (2013), interaktivní pohádka se třemi konci."
+ },
+ {
+  "id": 133,
+  "cislo": 33,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC6",
+  "nazev": "Zastanu se: odvaha nebo přihlížení",
+  "vedouci": [
+   "6.2.3.1 Zastanu se druhého"
+  ],
+  "vedlejsi": [
+   "6.1.1.3 Jednám v souladu se svým svědomím"
+  ],
+  "urovne": "2,3",
+  "sezona": "—",
+  "puvod": "N",
+  "anotace": "Proč často nikdo nepomůže, i když se kolem děje něco špatného? Budeme zkoumat odvahu i to, proč lidé jen přihlížejí, a hrát situace, ve kterých se dá zastat druhého. V divadle si bezpečně vyzkoušíme různá řešení.",
+  "aktivity": [
+   "Efekt přihlížejícího: proč nikdo nepomůže, když přihlíží hodně lidí (navazuje na klíč 8.2.6.4)",
+   "Divadlo fórum o šikaně: scéna skončí špatně, diváci vstupují a hledají řešení",
+   "Program „Hurá, chyba“ podle Heroic Imagination Project (metodika DOX)",
+   "Příběhy lidí, kteří se zastali druhých (spolužák, svědek, hrdina dějin)",
+   "Pravidla třídy: co udělám, když vidím, že někomu ubližují"
+  ],
+  "dif1": "—",
+  "dif2": "Hraní situací, příběhy, pravidla třídy.",
+  "dif3": "Psychologické výzkumy přihlížení, divadlo fórum, debata o hranicích zásahu.",
+  "inspirace": [
+   {
+    "t": "Prevence hrou (Zdravotní klaun)",
+    "u": "https://www.zdravotniklaun.cz/fileadmin/czech/Fotky_do_news/2024_Press_releases/Prevence_hrou.pdf"
+   },
+   {
+    "t": "DOX, Heroic Imagination Project (metodika ke stažení)",
+    "u": "https://www.dox.cz/en/programmes-for-teachers"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 134,
+  "cislo": 34,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC6",
+  "nazev": "Co je správné? Etická dílna",
+  "vedouci": [
+   "6.1.1.2 Rozhoduji se o tom, co je správné"
+  ],
+  "vedlejsi": [
+   "6.1.1.1 Držím se základů morálky",
+   "6.1.1.5 Přijímám odpovědnost za své jednání",
+   "5.3.2.1 Komunikuji s respektem",
+   "3.3.3.2 Vyznám se ve svých hodnotách"
+  ],
+  "urovne": "1,2,3",
+  "sezona": "—",
+  "puvod": "N",
+  "anotace": "Co je správné? Budeme se rozhodovat v těžkých situacích, kde není snadné vybrat, a učit se svá rozhodnutí vysvětlit. Nejde o správnou odpověď, ale o to přemýšlet a slyšet důvody druhých.",
+  "aktivity": [
+   "Dilemata z dětského světa: skupiny hledají ke každému dvě odpovědi a jejich důvody",
+   "Filozofie pro děti: otázka a společné hledání v kruhu",
+   "Příběh s morálním problémem (pohádka, bajka, film) a co bych udělal já",
+   "Pravidla, na kterých se shodneme: zlaté pravidlo a jeho varianty",
+   "Vlastní dilema, které děti napíšou pro ostatní",
+   "Etika na hřišti: děti týden sbírají skutečné situace ze školy a nosí je do kruhu jako otázky",
+   "Rozhodovací kroky: co se děje, koho se to týká, jaké mám možnosti, co by bylo fér pro všechny"
+  ],
+  "dif1": "Bajky a pohádky, jednoduchá dilemata, kreslení řešení.",
+  "dif2": "Dilemata a jejich zdůvodnění, filozofický kruh.",
+  "dif3": "Etické teorie jednoduše (následky × pravidla), složitější dilemata, debata.",
+  "inspirace": [
+   {
+    "t": "Člověk v tísni, Varianty: Filozofie pro děti",
+    "u": "https://www.clovekvtisni.cz/en/what-we-do/education-program-varianty/philosophy-for-children"
+   },
+   {
+    "t": "Evaluační zpráva programu Filozofie pro děti (MU)",
+    "u": "https://www.clovekvtisni.cz/media/publications/1842/file/p4c_zpra-va_fina-lni--verze1.pdf"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 135,
+  "cislo": 35,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC6",
+  "nazev": "Chyba, omluva, náprava",
+  "vedouci": [
+   "6.1.1.5 Přijímám odpovědnost za své jednání"
+  ],
+  "vedlejsi": [
+   "6.1.1.3 Jednám v souladu se svým svědomím"
+  ],
+  "urovne": "1,2",
+  "sezona": "—",
+  "puvod": "N",
+  "anotace": "Každý dělá chyby. Naučíme se chybu přiznat, omluvit se a napravit, co se dá. Zjistíme, proč je omluva těžká, jak vypadá dobrá omluva a jak se dá pokažený vztah opravit.",
+  "aktivity": [
+   "Kruh o jedné skutečné třídní situaci: co se stalo, kdo to odnesl, co to napraví",
+   "Co je dobrá omluva: rozbor omluv (od dětí, od firem, od politiků)",
+   "Program „Hurá, chyba“ (DOX): chyba jako příležitost",
+   "Hraní scének: jak se omluvit a jak omluvu přijmout",
+   "Náprava v praxi: každý udělá jednu malou nápravu"
+  ],
+  "dif1": "Scénky a příběhy, slova omluvy, kreslení nápravy.",
+  "dif2": "Kruh, rozbor omluv, náprava v praxi.",
+  "dif3": "—",
+  "inspirace": [
+   {
+    "t": "DOX, materiály pro učitele",
+    "u": "https://www.dox.cz/en/programmes-for-teachers"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 136,
+  "cislo": 36,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC6",
+  "nazev": "Právo 101: legální, nebo spravedlivé?",
+  "vedouci": [
+   "6.1.1.4 Zvažuji, co je legální a legitimní"
+  ],
+  "vedlejsi": [
+   "6.3.2.4 Hájím rovná práva všech"
+  ],
+  "urovne": "3",
+  "sezona": "—",
+  "puvod": "K (Eliška)",
+  "anotace": "Je všechno, co je podle zákona, také spravedlivé? Budeme zkoumat rozdíl mezi zákonem a spravedlností a poznáme příběhy lidí, kteří kvůli spravedlnosti porušili zákon. Zjistíme, co nám zaručuje Listina základních práv a svobod, a přijde za námi advokát.",
+  "aktivity": [
+   "Dilemata legální × legitimní (nespravedlivý zákon)",
+   "Občanská neposlušnost: příběhy lidí, kteří porušili zákon kvůli spravedlnosti, a debata",
+   "Listina základních práv a svobod: co chrání a jak",
+   "Host: advokát (projekt Advokáti do škol České advokátní komory)",
+   "Odpovědnost za vlastní jednání: od kdy a za co odpovídám"
+  ],
+  "dif1": "—",
+  "dif2": "—",
+  "dif3": "Práce s textem Listiny, debata, rozhovor s advokátem, vlastní argumentace.",
+  "inspirace": [
+   {
+    "t": "Advokáti do škol (ČAK)",
+    "u": "https://www.cak.cz/assets/advokati_do_skol_2020_va4-kniha_ii_final_1.pdf"
+   }
+  ],
+  "loni": "",
+  "pozn": "Bez simulace soudu – ta byla v 1. pololetí v tématu Právo pro život."
+ },
+ {
+  "id": 137,
+  "cislo": 37,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC6",
+  "nazev": "Když svět mlčel: diktatury a odpor",
+  "vedouci": [
+   "6.3.1.3 Stavím se společenskému zlu"
+  ],
+  "vedlejsi": [
+   "6.3.2.2 Chráním liberální demokracii"
+  ],
+  "urovne": "2,3",
+  "sezona": "—",
+  "puvod": "P Diktatury a diktátoři, Dějiny 20. stol.",
+  "anotace": "Jak se lidé stavěli diktaturám a proč většina mlčela? Poznáme příběhy lidí, kteří se ve 20. století postavili zlu, uděláme rozhovor s pamětníkem a budeme přemýšlet, co bychom dělali my.",
+  "aktivity": [
+   "Rozhovor s pamětníkem a jeho zpracování do krátké reportáže (inspirace: Příběhy našich sousedů)",
+   "Paměť národa: příběhy lidí, kteří se postavili",
+   "Pomník Jana Husa a Pomník Jana Palacha (GHMP, program k veřejné plastice)",
+   "Museum Kampa: umění vzniklé v těžkých dobách (programy pro školy ověřit)",
+   "Co bych dělal já: debata o odvaze a strachu"
+  ],
+  "dif1": "—",
+  "dif2": "Příběhy, návštěva pomníků, připravený rozhovor s pamětníkem.",
+  "dif3": "Prameny a svědectví, reportáž, srovnání různých diktatur.",
+  "inspirace": [
+   {
+    "t": "Popis projektu",
+    "u": "https://smlouvy.gov.cz/smlouva/soubor/14555848/P%C5%99%C3%ADloha%20%C4%8D.%201.pdf"
+   },
+   {
+    "t": "GHMP, program k veřejné plastice",
+    "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
+   },
+   {
+    "t": "Museum Kampa",
+    "u": "https://prague.eu/en/objevujte/museum-kampa/"
+   }
+  ],
+  "loni": "",
+  "pozn": "Odlišit od tématu Století extrémů z 1. pololetí: tam šlo o přizpůsobení, tady o ty, kdo se postavili."
+ },
+ {
+  "id": 138,
+  "cislo": 38,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC6",
+  "nazev": "Demokracie se musí hlídat",
+  "vedouci": [
+   "6.3.2.2 Chráním liberální demokracii"
+  ],
+  "vedlejsi": [
+   "6.3.2.3 Kultivuji fyzický i digitální prostor a posiluji společenskou důvěru",
+   "7.2.2.1 Prosazuji svůj záměr tam, kde se rozhoduje",
+   "5.1.1.6 Nakládám s autoritou",
+   "2.1.2.2 Posuzuji důvěryhodnost zdrojů informací"
+  ],
+  "urovne": "1,2,3",
+  "sezona": "—",
+  "puvod": "N",
+  "anotace": "Demokracie není samozřejmost a musí se hlídat. Zjistíme, co dělá volby svobodnými, jak se dá demokracie oslabit a co může udělat obyčejný člověk. Vyzkoušíme si volby ve třídě s pravidly i bez nich.",
+  "aktivity": [
+   "Volby ve třídě: jednou s porušenými pravidly, jednou podle pravidel. V čem je rozdíl?",
+   "Co dělá demokracii demokracií: svobodné volby, nezávislé soudy, svobodná média",
+   "Debata s místním zastupitelem",
+   "Jak se demokracie oslabuje: příklady z historie",
+   "Plakát nebo video „jak hlídat demokracii“",
+   "Studentské volby nanečisto podle vzoru JSNS (pro mladší zjednodušené)",
+   "Jedna země, kde demokracie oslabila: co se změnilo pro obyčejné lidi (3. trojročí)"
+  ],
+  "dif1": "Hlasování ve třídě, pravidla a férovost.",
+  "dif2": "Volby ve třídě, debata se zastupitelem.",
+  "dif3": "Instituce demokracie, příklady oslabování, debata.",
+  "inspirace": [
+   {
+    "t": "JSNS: Studentské volby, příručka pro pedagogy",
+    "u": "https://www.jsns.cz/nove/projekty/studentske_volby/materialy/sv_2017_prirucka_pedagog.pdf"
+   },
+   {
+    "t": "ČŠI: participace žáků ve škole",
+    "u": "https://www.csicr.cz/html/TZ_participace_zaku/resources/_pdfs_/a7e5307b3457d670083ee779dcb54818_19.pdf"
+   }
+  ],
+  "loni": "",
+  "pozn": "Studentské volby JSNS jsou určené pro žáky od 15 let. Pro nás jsou inspirací, ne hotovým programem."
+ },
+ {
+  "id": 139,
+  "cislo": 39,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC6",
+  "nazev": "Stejná práva pro všechny",
+  "vedouci": [
+   "6.3.2.4 Hájím rovná práva všech"
+  ],
+  "vedlejsi": [
+   "6.2.3.1 Zastanu se druhého"
+  ],
+  "urovne": "2,3",
+  "sezona": "—",
+  "puvod": "N",
+  "anotace": "Mají všichni stejná práva? Poznáme příběhy lidí, kteří o rovná práva bojovali, a budeme hledat, kde je nerovnost kolem nás. Můžeme zjistit, jak se po škole pohybuje člověk na vozíku, a navrhnout zlepšení.",
+  "aktivity": [
+   "Příběhy lidí, kteří bojovali za rovná práva",
+   "Průzkum přístupnosti školy (vozíček, kočárek, nevidomý) a návrh zlepšení",
+   "Mapa společenských stereotypů (DOX): předsudky a nálepky",
+   "Hra „krok vpřed“: jak různé výchozí podmínky ovlivňují příležitosti",
+   "Kampaň nebo výstava pro školu"
+  ],
+  "dif1": "—",
+  "dif2": "Příběhy, průzkum přístupnosti, nálepky a předsudky.",
+  "dif3": "Lidská práva a jejich historie, hra krok vpřed, kampaň.",
+  "inspirace": [
+   {
+    "t": "DOX, Mapa společenských stereotypů",
+    "u": "https://www.dox.cz/en/programmes-for-teachers"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 140,
+  "cislo": 40,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC6",
+  "nazev": "Zlepšovatelé světa: kdo mění věci k lepšímu",
+  "vedouci": [
+   "6.3.1.2 Pomáhám zlepšovat svět"
+  ],
+  "vedlejsi": [
+   "6.3.1.1 Hledám, kde je třeba přispět",
+   "7.1.1.2 Vyhledávám příležitosti pro svou aktivitu",
+   "7.3.2.2 Vybírám řešení a plánuji projekt",
+   "3.3.3.3 Hledám, co dává mému životu smysl"
+  ],
+  "urovne": "1,2,3",
+  "sezona": "—",
+  "puvod": "N",
+  "anotace": "Kdo mění svět k lepšímu? Poznáme lidi, kteří zlepšují své okolí, zjistíme, jak začali, a uděláme rozhovor s někým takovým z okolí školy. Pak zkusíme vlastní malé zlepšení.",
+  "aktivity": [
+   "Příběhy zlepšovatelů: od známých osobností po lidi z ulice",
+   "Rozhovor se zlepšovatelem z okolí (neziskovka, sousedská iniciativa)",
+   "Jak začít: co bylo prvním krokem a co pomohlo",
+   "Vlastní malé zlepšení ve škole nebo doma",
+   "Galerie zlepšovatelů: výstava portrétů a příběhů",
+   "Malý týmový projekt podle metodiky Kdo jiný?: problém v okolí, plán, akce, zhodnocení",
+   "Kdo už v naší čtvrti něco zlepšuje: mapa spolků a neziskovek a co potřebují"
+  ],
+  "dif1": "Příběhy, kreslení, malý dobrý skutek.",
+  "dif2": "Rozhovor, vlastní zlepšení, výstava.",
+  "dif3": "Rozbor toho, díky čemu je změna úspěšná. Vlastní projekt zlepšení.",
+  "inspirace": [
+   {
+    "t": "JSNS (Člověk v tísni): Kdo jiný?, týmové projekty žáků",
+    "u": "https://www.jsns.cz/projekty/kdo-jiny"
+   },
+   {
+    "t": "Active Citizens: metodika aktivního občanství pro 2. stupeň (Člověk v tísni, British Council)",
+    "u": "https://www.peopleinneed.net/media/publications/1270/file/active-citizens-final-online-1-.pdf"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 141,
+  "cislo": 41,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC6",
+  "nazev": "Kdo se stará o ty, kdo se nepostarají: zvířata a lidé kolem nás",
+  "vedouci": [
+   "6.3.1.1 Hledám, kde je třeba přispět"
+  ],
+  "vedlejsi": [
+   "6.2.2.1 Pomáhám jiným",
+   "6.2.2.2 Dělám jiným radost",
+   "8.2.5.2 Pěstuji nebo chovám",
+   "5.1.1.1 Vnímám a přijímám druhé"
+  ],
+  "urovne": "1",
+  "sezona": "J",
+  "puvod": "N",
+  "anotace": "Kdo se postará o ty, kdo se o sebe postarat nemohou: o zvířata v útulku, osamělé lidi, přírodu v parku? Budeme hledat, kde je v okolí potřeba pomoci, a jednu opravdovou pomoc uděláme.",
+  "aktivity": [
+   "Mapa potřeb v okolí školy: park, útulek, osamělí lidé",
+   "Návštěva útulku nebo domova pro seniory",
+   "Sbírka nebo výroba něčeho užitečného (pelíšky, přáníčka)",
+   "Úklid parku a péče o zvířata v okolí",
+   "Vyprávění rodičům o tom, co jsme udělali a proč",
+   "Čtení a zpívání pro seniory: děti připraví krátké vystoupení (inspirace programy Mezi námi)",
+   "Péče o zvíře: krmítko nebo školní zvíře a pozorovací deník"
+  ],
+  "dif1": "Konkrétní pomoc s dospělým, kreslení mapy, péče o zvíře nebo rostlinu.",
+  "dif2": "—",
+  "dif3": "—",
+  "inspirace": [
+   {
+    "t": "Praha 1: mezigenerační setkávání s organizací Mezi námi",
+    "u": "https://www.praha1.cz/v-pstrossove-se-opet-sesly-nejmladsi-a-nejstarsi-generace/"
+   }
+  ],
+  "loni": ""
+ }
 ]

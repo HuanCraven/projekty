@@ -1,435 +1,550 @@
 [
-  {
-    "id": 116,
-    "cislo": 16,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC2",
-    "nazev": "Mozek nás klame: zkreslení a manipulace",
-    "vedouci": [
-      "2.2.3.1 Odolám manipulaci"
-    ],
-    "vedlejsi": [
-      "2.2.1.1 Bráním se zkreslenému vnímání",
-      "2.3.3.7 Sociální konstrukce reality"
-    ],
-    "urovne": "3",
-    "sezona": "—",
-    "puvod": "K (Eliška), P Diktatury",
-    "anotace": "Proč se náš mozek nechá tak snadno oklamat? Na sobě vyzkoušíme, kde se mozek plete. Pak budeme hledat, jak toho využívá reklama, sociální sítě a propaganda, a naučíme se tomu bránit.",
-    "aktivity": [
-      "Pokusy se zkreslením: ukotvení (odhad čísla poté, co zazní náhodné číslo), potvrzovací zkreslení, tlak skupiny",
-      "Sbírka zkreslení ze života: děti hledají příklady v reklamách, titulcích a na sítích a třídí je",
-      "Jak funguje manipulace: strach, naléhavost, „všichni to dělají“, autorita",
-      "Obrana: co si říct, když mám pocit, že na mě někdo tlačí",
-      "Výstava nebo kvíz pro ostatní třídy o tom, jak nás mozek klame"
-    ],
-    "dif1": "—",
-    "dif2": "—",
-    "dif3": "Pojmy a výzkumy (s odkazem na zdroj), rozbor skutečných kampaní, vlastní pokus na spolužácích.",
-    "inspirace": [],
-    "loni": "",
-    "pozn": "Navazuje na psychologii (5) a připravuje na téma propagandy (56)."
-  },
-  {
-    "id": 117,
-    "cislo": 17,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC2",
-    "nazev": "Proč jsme takoví: základy biologie",
-    "vedouci": [
-      "2.3.3.3 Evoluce v přírodě i mimo ni"
-    ],
-    "vedlejsi": [
-      "2.3.3.6 Jak funguje věda"
-    ],
-    "urovne": "2,3",
-    "sezona": "—",
-    "puvod": "K (Eliška), P Genetika, Chemie života",
-    "anotace": "Proč jsou živé organismy takové, jaké jsou? Proč máme oči, proč se bojíme, proč si jsou sourozenci podobní? Poznáme evoluci a dědičnost a zjistíme, jak k tomu vědci došli.",
-    "aktivity": [
-      "Časová osa vývoje života natažená v měřítku přes chodbu",
-      "Přírodní výběr hrou: „ptáci“ sbírají barevné „brouky“ na různém podkladu",
-      "Dědičnost: které znaky máme po rodičích (jazyk do ruličky, ušní lalůčky) a proč to není tak jednoduché",
-      "Návštěva přírodovědného muzea nebo zoo s pracovním úkolem",
-      "Jak to víme: fosilie, DNA, pozorování a příběh jednoho objevu"
-    ],
-    "dif1": "—",
-    "dif2": "Hry a pozorování, časová osa, návštěva muzea nebo zoo.",
-    "dif3": "DNA a geny, jak funguje věda (hypotéza, důkaz), evoluce i mimo biologii (jazyk, technologie).",
-    "inspirace": [],
-    "loni": ""
-  },
-  {
-    "id": 118,
-    "cislo": 18,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC2",
-    "nazev": "Proč letadlo letí a loď pluje",
-    "vedouci": [
-      "2.3.3.2 Zákony zachování a nevratnost"
-    ],
-    "vedlejsi": [
-      "2.3.3.4 Kumulativní paměť lidstva",
-      "2.3.2.2 Pronikám hlouběji do vybrané oblasti"
-    ],
-    "urovne": "2,3",
-    "sezona": "J (venku modely)",
-    "puvod": "K (Honza), Pz letectví",
-    "anotace": "Proč železná loď pluje a letadlo se udrží ve vzduchu? Budeme stavět, testovat a měřit modely lodí, letadel a raket a objevovat zákony, které za tím stojí. Na jaře budeme testovat venku.",
-    "aktivity": [
-      "Lodě z alobalu: kolik unesou a proč. Archimédův zákon v pokusu",
-      "Soutěž papírových letadel s měřením doletu a úpravami tvaru",
-      "Proč letadlo letí: vztlak a jednoduché pokusy s prouděním vzduchu",
-      "Rakety na vodu nebo vzduch venku, měření a zapisování výsledků",
-      "Exkurze, např. do leteckého nebo technického muzea (nabídku ověřit)"
-    ],
-    "dif1": "—",
-    "dif2": "Stavění a testování, jednoduché měření, tabulka výsledků.",
-    "dif3": "Výpočty, grafy, zákony zachování, vlastní experiment s jednou proměnnou.",
-    "inspirace": [],
-    "loni": ""
-  },
-  {
-    "id": 119,
-    "cislo": 19,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC2",
-    "nazev": "Neviditelný svět: od atomu po galaxii",
-    "vedouci": [
-      "2.3.3.1 Svět v různých měřítkách"
-    ],
-    "vedlejsi": [
-      "2.3.3.6 Jak funguje věda"
-    ],
-    "urovne": "1,2,3",
-    "sezona": "—",
-    "puvod": "P Dobývání vesmíru",
-    "anotace": "Jak malý je atom a jak velká je hvězda? Budeme zkoumat svět od nejmenšího po největší, pozorovat mikroskopem a stavět modely v měřítku. Zjistíme, jak vědci zkoumají věci, které nejde vidět.",
-    "aktivity": [
-      "Film Powers of Ten (Eames 1977, 9 minut) a vlastní „mocniny deseti“ z okolí školy",
-      "Mikroskop: buňky cibule, slina, voda z louže",
-      "Měřítko v ruce: model sluneční soustavy nebo atomu v měřítku na hřišti",
-      "Jak vidíme, co nevidíme: lupa, mikroskop, dalekohled, rentgen",
-      "Kniha nebo plakát „od nejmenšího po největší“"
-    ],
-    "dif1": "Lupa a mikroskop, řazení věcí od malých po velké, hraní si s měřítkem.",
-    "dif2": "Mikroskopování, model v měřítku, jednoduché mocniny deseti.",
-    "dif3": "Atomy a molekuly, převody jednotek, jak věda měří to, co nevidí.",
-    "inspirace": [
-      {
-        "t": "J. Sci. Educ. Technol. (Springer)",
-        "u": "https://link.springer.com/doi/10.1007/s10956-006-9034-2"
-      },
-      {
-        "t": "AGI, Make Your Own Powers of Ten",
-        "u": "https://lessonplanet.com/teachers/american-geosciences-institute-earth-science-week-make-your-own-powers-of-ten"
-      }
-    ],
-    "loni": "",
-    "pozn": "Zaměřit se hlavně na mikrosvět. Vesmír byl v 1. pololetí (Vesmír: výprava za hranice známého)."
-  },
-  {
-    "id": 120,
-    "cislo": 20,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC2",
-    "nazev": "Vědci, nebo šarlatáni?",
-    "vedouci": [
-      "2.3.3.6 Jak funguje věda"
-    ],
-    "vedlejsi": [
-      "2.1.1.2 Posuzuji logiku a podloženost tvrzení"
-    ],
-    "urovne": "2,3",
-    "sezona": "—",
-    "puvod": "N",
-    "anotace": "Jak poznat, jestli je něco opravdu dokázané? Zjistíme, jak funguje věda, a naučíme se odlišit poctivý výzkum od podvodu a reklamy. Některá tvrzení sami otestujeme pokusem.",
-    "aktivity": [
-      "Test reklamního tvrzení pokusem naslepo (např. „ochucená voda zlepší soustředění“)",
-      "Rozbor tvrzení: kdo to říká, co tím získá, jaký má důkaz",
-      "Příběhy pseudovědy a omylů vědy a jak se na ně přišlo",
-      "Jak funguje věda: hypotéza, kontrolní skupina, opakování, recenze",
-      "Rádce „jak poznat šarlatána“ pro rodiče nebo mladší"
-    ],
-    "dif1": "—",
-    "dif2": "Pokus naslepo, otázky „kdo to tvrdí a jak to ví“.",
-    "dif3": "Kontrolní skupina, placebo, statistika jednoduše, rozbor skutečných kauz.",
-    "inspirace": [],
-    "loni": ""
-  },
-  {
-    "id": 121,
-    "cislo": 21,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC2",
-    "nazev": "Na ramenou obrů: jak lidstvo sbírá vědění",
-    "vedouci": [
-      "2.3.3.4 Kumulativní paměť lidstva"
-    ],
-    "vedlejsi": [
-      "2.3.2.1 Rozhlížím se po tom, co lidské poznání a konání nabízí",
-      "7.2.3.2 Měním svět technologiemi a objevy"
-    ],
-    "urovne": "1,2,3",
-    "sezona": "—",
-    "puvod": "P Dějiny technologií",
-    "anotace": "Lidé si vědění předávají a stavějí na objevech těch, kdo byli před nimi. Zjistíme, jak se vědění sbíralo a předávalo od písma přes knihtisk po internet a jak vynálezy měnily svět. Zkusíme vymyslet i vlastní vynález.",
-    "aktivity": [
-      "Časová osa vynálezů a „co by bez nich nešlo“",
-      "Dílna středověkého malíře (NG, Klášter sv. Anežky): jak se dělaly barvy a obrazy",
-      "Jak se předává vědění: hra na tichou poštu × zápis × tisk",
-      "Vynálezce v nás: navrhnout zlepšení obyčejné věci",
-      "Knihovna, archiv, muzeum: návštěva a otázka „jak se tu vědění uchovává“"
-    ],
-    "dif1": "Příběhy vynálezů, stavění jednoduchých strojů, časová osa obrázky.",
-    "dif2": "Časová osa, návštěvy, vlastní vynález.",
-    "dif3": "Vývoj technologií a jejich dopady, hledání zdrojů, prezentace jednoho objevu do hloubky.",
-    "inspirace": [
-      {
-        "t": "NG, program Dílna středověkého malíře",
-        "u": "https://goout.net/pl/bilety/skoly-dilna-stredovekeho-malire/udkmb/"
-      }
-    ],
-    "loni": "",
-    "pozn": "Napojení na SC7: 7.2.3.2 Měním svět technologiemi a objevy."
-  },
-  {
-    "id": 122,
-    "cislo": 22,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC2",
-    "nazev": "Neviditelná ruka: proč chleba stojí, kolik stojí",
-    "vedouci": [
-      "2.3.3.5 Neviditelná ruka trhu a její meze"
-    ],
-    "vedlejsi": [
-      "2.3.3.7 Sociální konstrukce reality"
-    ],
-    "urovne": "2,3",
-    "sezona": "—",
-    "puvod": "P Nakupujeme a prodáváme",
-    "anotace": "Proč stojí chleba tolik, kolik stojí? Ve třídě si postavíme tržiště a budeme zkoumat, jak vzniká cena a co se stane, když je něčeho moc nebo málo. Zjistíme také, kde obchod nestačí a o co se musíme starat společně.",
-    "aktivity": [
-      "Třídní tržiště: mění se množství zboží a děti sledují, co se děje s cenou",
-      "Hra na společnou pastvinu: co se stane s tím, co je společné, když si všichni berou víc",
-      "Cesta rohlíku: kdo všechno se na ceně podílí (zemědělec, pekař, obchod)",
-      "Rozhovor s majitelem obchodu nebo kavárny",
-      "Kde trh nestačí: veřejné služby, příroda, pomoc lidem v nouzi"
-    ],
-    "dif1": "—",
-    "dif2": "Tržiště a hry, cesta výrobku, rozhovor.",
-    "dif3": "Nabídka a poptávka v grafu, selhání trhu, debata o tom, co má platit stát.",
-    "inspirace": [],
-    "loni": ""
-  },
-  {
-    "id": 123,
-    "cislo": 23,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC2",
-    "nazev": "V zajetí geografie: hranice, moc a lidé",
-    "vedouci": [
-      "2.3.3.8 Geopolitika"
-    ],
-    "vedlejsi": [
-      "2.1.2.2 Posuzuji důvěryhodnost zdrojů informací"
-    ],
-    "urovne": "3",
-    "sezona": "—",
-    "puvod": "K (kolegyně, 8. 12.), P Mezinárodní organizace, Sociální geografie",
-    "anotace": "Proč vedou hranice právě tudy a proč se státy přou o území, vodu nebo suroviny? Budeme zkoumat mapy a zjišťovat, jak hory, řeky a bohatství země ovlivňují moc států a životy lidí. Vyzkoušíme si i vyjednávání mezi státy.",
-    "aktivity": [
-      "Hranice na mapě: hledat řeky, hory a suroviny a vysvětlit, proč hranice vede tudy",
-      "Hra na vyjednávání států o zdroji (voda, přístav)",
-      "Jedna oblast do hloubky: co ji ovlivňuje a jak to dopadá na obyčejné lidi",
-      "Zprávy o konfliktu: kdo je zdrojem a jak poznat důvěryhodnou informaci",
-      "Mapa světa podle dětí: prezentace a debata"
-    ],
-    "dif1": "—",
-    "dif2": "—",
-    "dif3": "Práce s atlasem a daty, porovnání zdrojů, vyjednávání a debata.",
-    "inspirace": [],
-    "loni": "",
-    "pozn": "Geopolitika má ve ScioCílech úroveň až od 3. trojročí."
-  },
-  {
-    "id": 124,
-    "cislo": 24,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC2",
-    "nazev": "Svět za 30 let: scénáře a předpovědi",
-    "vedouci": [
-      "2.3.4.2 Pracuji se scénáři a předpověďmi"
-    ],
-    "vedlejsi": [
-      "2.3.4.1 Sleduji, kam svět směřuje"
-    ],
-    "urovne": "2,3",
-    "sezona": "—",
-    "puvod": "P Vzpoura strojů",
-    "anotace": "Jak bude vypadat svět za 30 let? Naučíme se, jak se dělají předpovědi a proč se pletou, a vymyslíme budoucnost naší čtvrti: dobrou, špatnou i tu nejpravděpodobnější. Napíšeme dopis sobě do budoucnosti.",
-    "aktivity": [
-      "Tři scénáře pro naši čtvrť: dobrý, špatný, nejpravděpodobnější",
-      "Jak se předpovídá počasí, populace, technologie a proč se předpovědi pletou",
-      "Rozhovor s babičkou nebo dědou: co si mysleli o budoucnosti, když byli malí",
-      "Dopis sobě za 30 let",
-      "Výstava „svět 2056“ (propojení s tématem 52 Město budoucnosti)"
-    ],
-    "dif1": "—",
-    "dif2": "Scénáře na příkladech, rozhovory, dopis sobě.",
-    "dif3": "Trendy v datech, nejistota předpovědí, scénáře s argumenty.",
-    "inspirace": [],
-    "loni": ""
-  },
-  {
-    "id": 126,
-    "cislo": 26,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC2",
-    "nazev": "Kabinet kuriozit: do hloubky toho, co mě zajímá",
-    "vedouci": [
-      "2.3.2.2 Pronikám hlouběji do vybrané oblasti"
-    ],
-    "vedlejsi": [
-      "2.3.2.1 Rozhlížím se po tom, co lidské poznání a konání nabízí"
-    ],
-    "urovne": "1,2,3",
-    "sezona": "—",
-    "puvod": "N",
-    "anotace": "Vyber si jednu věc, která tě zajímá, a zjisti o ní co nejvíc. Z našich objevů postavíme „kabinet kuriozit“. Na téhle výstavě každý představí svůj exponát a vysvětlí ho ostatním.",
-    "aktivity": [
-      "Výběr tématu a otázky: co mě zajímá a co o tom chci zjistit",
-      "Hledání zdrojů: kniha, odborník, muzeum, internet a jak poznat dobrý zdroj",
-      "Exponát: model, sbírka, pokus, plakát",
-      "Kabinet kuriozit: expozice a provázení pro rodiče",
-      "Reflexe: co jsem se naučil a jak bych pokračoval"
-    ],
-    "dif1": "Téma z okolí (zvířata, věci), sbírka a vyprávění.",
-    "dif2": "Vlastní otázka, víc zdrojů, exponát s popiskou.",
-    "dif3": "Hlubší rešerše, práce s odborným zdrojem, prezentace pro dospělé.",
-    "inspirace": [],
-    "loni": ""
-  },
-  {
-    "id": 127,
-    "cislo": 27,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC2",
-    "nazev": "Optické klamy a mozkové triky",
-    "vedouci": [
-      "2.2.1.1 Bráním se zkreslenému vnímání"
-    ],
-    "vedlejsi": [
-      "2.2.2.1 Počítám s neúplností a nejistotou poznání"
-    ],
-    "urovne": "1,2",
-    "sezona": "—",
-    "puvod": "N",
-    "anotace": "Proč vidíme, co tam není? Budeme zkoumat optické klamy a další triky, které na nás hraje mozek, a zjistíme, že oči nefungují jako fotoaparát. Na konci vyrobíš vlastní klam.",
-    "aktivity": [
-      "Sbírka klamů: velikost, barva, pohyb, nemožné obrazce",
-      "Proč klamy fungují: jak mozek doplňuje, co nevidí",
-      "Výroba vlastního klamu (kresba, model, foto)",
-      "Upravené fotky a videa: co může být jinak, než vypadá (2.1.1.3)",
-      "Výstava klamů pro ostatní třídy"
-    ],
-    "dif1": "Hra s klamy, výroba jednoduchého klamu (taumatrop, kreslený klam).",
-    "dif2": "Vysvětlení, proč klam funguje, upravené fotky.",
-    "dif3": "—",
-    "inspirace": [],
-    "loni": ""
-  },
-  {
-    "id": 156,
-    "cislo": 56,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC2",
-    "nazev": "Propaganda a cenzura: čteme, píšeme, argumentujeme",
-    "vedouci": [
-      "2.1.2.3 Rozumím tomu, jak se informace vybírají a šíří"
-    ],
-    "vedlejsi": [
-      "2.1.1.2 Posuzuji logiku a podloženost tvrzení",
-      "2.2.3.1 Odolám manipulaci",
-      "6.3.2.2 Chráním liberální demokracii"
-    ],
-    "urovne": "2,3",
-    "sezona": "—",
-    "puvod": "K (kolegyně: Síla propagandy + Čteme a píšeme), P Diktatury, Dějiny 20. stol.",
-    "anotace": "Jak se vyrábí propaganda a jak funguje cenzura? Budeme rozebírat plakáty, zprávy a hesla z minulosti i dneška. Sami budeme psát komentáře a eseje a zkusíme přepsat zprávu propagandisticky a zase zpátky. Na konci vydáme vlastní samizdatový sborník.",
-    "aktivity": [
-      "Rozbor propagandy: plakáty, předměty, slogany (aktivity JSNS Bedny komunismu)",
-      "Newspeak: jak se slova mění, aby zakryla skutečnost",
-      "Cenzorská dílna: přepsat zprávu propagandisticky a zpět",
-      "Psaní: komentář nebo esej s argumentací proti propagandě",
-      "Samizdatový sborník: texty, ilustrace, vlastní „tajné“ vydání"
-    ],
-    "dif1": "—",
-    "dif2": "Rozbor plakátů, jednoduchý přepis zprávy, sborník.",
-    "dif3": "Vývoj nástrojů propagandy od plakátu po algoritmus, cenzura a svoboda slova jako hodnota demokracie, delší texty.",
-    "inspirace": [
-      {
-        "t": "V zajetí propagandy",
-        "u": "https://www.jsns.cz/nove-aktivity/bedny-komunismu/aktivita_bedny-komunismu_16_aktivita-v-zajeti-propagandy-merged.pdf"
-      },
-      {
-        "t": "Naše je pravda! (newspeak)",
-        "u": "https://www.jsns.cz/nove/lekce/beda_tomu_skrze_nehoz_prichazi_pohorseni/aktivita_beda-tomu-skrze-nehoz-prichazi-pohorseni_03_nase-je-pravda.pdf"
-      },
-      {
-        "t": "Propaganda v kostce",
-        "u": "https://jsns.cz/nove/lekce/propaganda_v_popularni_hudbe/aktivita_propaganda-v-popularni-hudbe_03_propaganda-v-kostce.pdf"
-      }
-    ],
-    "loni": ""
-  },
-  {
-    "id": 162,
-    "cislo": 62,
-    "pol": 2,
-    "navrh": true,
-    "skupina": "SC2",
-    "nazev": "Detektivové informací: pravda, výmysl, nebo reklama?",
-    "vedouci": [
-      "2.1.1.3 Ověřuji pravdivost, pravost a úplnost informací"
-    ],
-    "vedlejsi": [
-      "2.1.2.1 Mám přehled o zdrojích informací",
-      "2.1.1.1 Rozlišuji druhy tvrzení"
-    ],
-    "urovne": "1,2",
-    "sezona": "—",
-    "puvod": "N (8. 12., doplňuje oblast 2.1; odlišit od 13 Nevěř všemu z 1. pol.)",
-    "anotace": "Je to pravda, výmysl, nebo reklama? Staneme se detektivy informací. Budeme zjišťovat, kdo to říká, odkud to ví, jestli není fotka upravená a jestli něco nechybí. Na konci vydáme vlastní noviny, kde ke každé zprávě patří zdroj.",
-    "aktivity": [
-      "Detektivní kufřík: otázky, které si položím u každé zprávy (kdo, odkud, proč, co chybí)",
-      "Fakt, názor, nebo reklama? Třídění výroků z časopisů a internetu",
-      "Upravená fotka: jak se dá obrázek změnit a jak to poznat",
-      "Kde se berou zprávy: návštěva redakce nebo rozhovor s novinářem",
-      "Vlastní dětské noviny, kde ke každé zprávě patří zdroj"
-    ],
-    "dif1": "Hra na detektivy, třídění pravda × výmysl, obrázky a krátké texty.",
-    "dif2": "Fakt × názor × reklama, ověřování ve dvou zdrojích, vlastní noviny.",
-    "dif3": "—",
-    "inspirace": [
-      {
-        "t": "DOX, Data detox a další materiály pro učitele",
-        "u": "https://www.dox.cz/en/programmes-for-teachers"
-      }
-    ],
-    "loni": "",
-    "pozn": "Doplňuje jádro ScioCíle 2 (oblast 2.1). Odlišit od tématu Nevěř všemu z 1. pololetí, které bylo o zdrojích pro učení."
-  }
+ {
+  "id": 116,
+  "cislo": 16,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC2",
+  "nazev": "Mozek nás klame: zkreslení a manipulace",
+  "vedouci": [
+   "2.2.3.1 Odolám manipulaci"
+  ],
+  "vedlejsi": [
+   "2.2.1.1 Bráním se zkreslenému vnímání",
+   "2.3.3.7 Sociální konstrukce reality",
+   "3.1.2.2 Rozumím fungování mysli",
+   "8.2.4.2 Omezuji nebezpečí a rizika digitálních technologií",
+   "2.3.1.2 Udržuji informační hygienu"
+  ],
+  "urovne": "3",
+  "sezona": "—",
+  "puvod": "K (Eliška), P Diktatury",
+  "anotace": "Proč se náš mozek nechá tak snadno oklamat? Na sobě vyzkoušíme, kde se mozek plete. Pak budeme hledat, jak toho využívá reklama, sociální sítě a propaganda, a naučíme se tomu bránit.",
+  "aktivity": [
+   "Pokusy se zkreslením: ukotvení (odhad čísla poté, co zazní náhodné číslo), potvrzovací zkreslení, tlak skupiny",
+   "Sbírka zkreslení ze života: děti hledají příklady v reklamách, titulcích a na sítích a třídí je",
+   "Jak funguje manipulace: strach, naléhavost, „všichni to dělají“, autorita",
+   "Obrana: co si říct, když mám pocit, že na mě někdo tlačí",
+   "Výstava nebo kvíz pro ostatní třídy o tom, jak nás mozek klame",
+   "Malý detektivní případ: děti řeší záhadu a sledují, kdy jim první dojem zkreslil úsudek",
+   "Proč vidím to, co vidím: informační bublina a strach, že něco zmeškám"
+  ],
+  "dif1": "—",
+  "dif2": "—",
+  "dif3": "Pojmy a výzkumy (s odkazem na zdroj), rozbor skutečných kampaní, vlastní pokus na spolužácích.",
+  "inspirace": [
+   {
+    "t": "Zvol si info: workshopy a materiály k mediální gramotnosti",
+    "u": "https://zvolsi.info/"
+   },
+   {
+    "t": "JSNS: přehled materiálů k mediálnímu vzdělávání 2025",
+    "u": "https://www.jsns.cz/nove/pdf/brozura_medialni_vzdelavani_2025.pdf"
+   }
+  ],
+  "loni": "",
+  "pozn": "Navazuje na psychologii (5) a připravuje na téma propagandy (56)."
+ },
+ {
+  "id": 117,
+  "cislo": 17,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC2",
+  "nazev": "Proč jsme takoví: základy biologie",
+  "vedouci": [
+   "2.3.3.3 Evoluce v přírodě i mimo ni"
+  ],
+  "vedlejsi": [
+   "2.3.3.6 Jak funguje věda",
+   "1.1.2.7 Učím se vědeckými metodami",
+   "8.2.1.4 Pracuji se statistikou a pravděpodobností"
+  ],
+  "urovne": "2,3",
+  "sezona": "—",
+  "puvod": "K (Eliška), P Genetika, Chemie života",
+  "anotace": "Proč jsou živé organismy takové, jaké jsou? Proč máme oči, proč se bojíme, proč si jsou sourozenci podobní? Poznáme evoluci a dědičnost a zjistíme, jak k tomu vědci došli.",
+  "aktivity": [
+   "Časová osa vývoje života natažená v měřítku přes chodbu",
+   "Přírodní výběr hrou: „ptáci“ sbírají barevné „brouky“ na různém podkladu",
+   "Dědičnost: které znaky máme po rodičích (jazyk do ruličky, ušní lalůčky) a proč to není tak jednoduché",
+   "Návštěva přírodovědného muzea nebo zoo s pracovním úkolem",
+   "Jak to víme: fosilie, DNA, pozorování a příběh jednoho objevu",
+   "Souboj zobáků: děti „krmí“ ptáky různými nástroji (kolíček, lžíce, pinzeta) a sledují, kdo přežije, když se změní potrava",
+   "Jak vypadá buňka: pozorování mikroskopem (slupka cibule) a kresba"
+  ],
+  "dif1": "—",
+  "dif2": "Hry a pozorování, časová osa, návštěva muzea nebo zoo.",
+  "dif3": "DNA a geny, jak funguje věda (hypotéza, důkaz), evoluce i mimo biologii (jazyk, technologie).",
+  "inspirace": [
+   {
+    "t": "UC Museum of Paleontology: Clipbirds, simulace přírodního výběru",
+    "u": "https://evolution.berkeley.edu/teach-resources/clipbirds/"
+   },
+   {
+    "t": "UC Museum of Paleontology: Battle of the Beaks",
+    "u": "https://ucmp.berkeley.edu/education/lessons/birdbeaks/birdbeaks.html"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 118,
+  "cislo": 18,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC2",
+  "nazev": "Proč letadlo letí a loď pluje",
+  "vedouci": [
+   "2.3.3.2 Zákony zachování a nevratnost"
+  ],
+  "vedlejsi": [
+   "2.3.3.4 Kumulativní paměť lidstva",
+   "2.3.2.2 Pronikám hlouběji do vybrané oblasti",
+   "8.2.1.3 Pracuji s jednotkami",
+   "8.2.5.1 Vyrábím a opravuji věci",
+   "7.3.2.1 Tvořím, testuji a upravuji nápady"
+  ],
+  "urovne": "2,3",
+  "sezona": "J (venku modely)",
+  "puvod": "K (Honza), Pz letectví",
+  "anotace": "Proč železná loď pluje a letadlo se udrží ve vzduchu? Budeme stavět, testovat a měřit modely lodí, letadel a raket a objevovat zákony, které za tím stojí. Na jaře budeme testovat venku.",
+  "aktivity": [
+   "Lodě z alobalu: kolik unesou a proč. Archimédův zákon v pokusu",
+   "Soutěž papírových letadel s měřením doletu a úpravami tvaru",
+   "Proč letadlo letí: vztlak a jednoduché pokusy s prouděním vzduchu",
+   "Rakety na vodu nebo vzduch venku, měření a zapisování výsledků",
+   "Exkurze, např. do leteckého nebo technického muzea (nabídku ověřit)",
+   "Proč železná loď neklesne: vážíme a měříme, kolik vody předměty vytlačí",
+   "Inženýrský deník: návrh, test, úprava a nový test, tři kola se stejným modelem"
+  ],
+  "dif1": "—",
+  "dif2": "Stavění a testování, jednoduché měření, tabulka výsledků.",
+  "dif3": "Výpočty, grafy, zákony zachování, vlastní experiment s jednou proměnnou.",
+  "inspirace": [
+   {
+    "t": "Národní technické muzeum: vzdělávací programy pro školy (expozice Doprava)",
+    "u": "https://www.ntm.cz/vzdelavaci-programy"
+   }
+  ],
+  "loni": "",
+  "pozn": "Konkrétní program NTM k letectví a dopravě je potřeba ověřit v aktuální nabídce."
+ },
+ {
+  "id": 119,
+  "cislo": 19,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC2",
+  "nazev": "Neviditelný svět: od atomu po galaxii",
+  "vedouci": [
+   "2.3.3.1 Svět v různých měřítkách"
+  ],
+  "vedlejsi": [
+   "2.3.3.6 Jak funguje věda"
+  ],
+  "urovne": "1,2,3",
+  "sezona": "—",
+  "puvod": "P Dobývání vesmíru",
+  "anotace": "Jak malý je atom a jak velká je hvězda? Budeme zkoumat svět od nejmenšího po největší, pozorovat mikroskopem a stavět modely v měřítku. Zjistíme, jak vědci zkoumají věci, které nejde vidět.",
+  "aktivity": [
+   "Film Powers of Ten (Eames 1977, 9 minut) a vlastní „mocniny deseti“ z okolí školy",
+   "Mikroskop: buňky cibule, slina, voda z louže",
+   "Měřítko v ruce: model sluneční soustavy nebo atomu v měřítku na hřišti",
+   "Jak vidíme, co nevidíme: lupa, mikroskop, dalekohled, rentgen",
+   "Kniha nebo plakát „od nejmenšího po největší“"
+  ],
+  "dif1": "Lupa a mikroskop, řazení věcí od malých po velké, hraní si s měřítkem.",
+  "dif2": "Mikroskopování, model v měřítku, jednoduché mocniny deseti.",
+  "dif3": "Atomy a molekuly, převody jednotek, jak věda měří to, co nevidí.",
+  "inspirace": [
+   {
+    "t": "J. Sci. Educ. Technol. (Springer)",
+    "u": "https://link.springer.com/doi/10.1007/s10956-006-9034-2"
+   },
+   {
+    "t": "AGI, Make Your Own Powers of Ten",
+    "u": "https://lessonplanet.com/teachers/american-geosciences-institute-earth-science-week-make-your-own-powers-of-ten"
+   }
+  ],
+  "loni": "",
+  "pozn": "Zaměřit se hlavně na mikrosvět. Vesmír byl v 1. pololetí (Vesmír: výprava za hranice známého)."
+ },
+ {
+  "id": 120,
+  "cislo": 20,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC2",
+  "nazev": "Vědci, nebo šarlatáni?",
+  "vedouci": [
+   "2.3.3.6 Jak funguje věda"
+  ],
+  "vedlejsi": [
+   "2.1.1.2 Posuzuji logiku a podloženost tvrzení",
+   "1.1.2.7 Učím se vědeckými metodami",
+   "4.1.1.7 Předcházím tělesným nemocem a léčím je"
+  ],
+  "urovne": "2,3",
+  "sezona": "—",
+  "puvod": "N",
+  "anotace": "Jak poznat, jestli je něco opravdu dokázané? Zjistíme, jak funguje věda, a naučíme se odlišit poctivý výzkum od podvodu a reklamy. Některá tvrzení sami otestujeme pokusem.",
+  "aktivity": [
+   "Test reklamního tvrzení pokusem naslepo (např. „ochucená voda zlepší soustředění“)",
+   "Rozbor tvrzení: kdo to říká, co tím získá, jaký má důkaz",
+   "Příběhy pseudovědy a omylů vědy a jak se na ně přišlo",
+   "Jak funguje věda: hypotéza, kontrolní skupina, opakování, recenze",
+   "Rádce „jak poznat šarlatána“ pro rodiče nebo mladší",
+   "Jak se testuje lék: hra na klinickou studii se dvěma skupinami, losováním a tím, proč nikdo neví, kdo dostal co",
+   "Beseda s vědcem nebo s členem Klubu skeptiků Sisyfos (nabídku pro školy ověřit)"
+  ],
+  "dif1": "—",
+  "dif2": "Pokus naslepo, otázky „kdo to tvrdí a jak to ví“.",
+  "dif3": "Kontrolní skupina, placebo, statistika jednoduše, rozbor skutečných kauz.",
+  "inspirace": [
+   {
+    "t": "Český klub skeptiků Sisyfos",
+    "u": "https://www.sisyfos.cz/"
+   },
+   {
+    "t": "Zpravodaj Sisyfos 2/2019, kapitola Sisyfos pro školy",
+    "u": "https://www.sisyfos.cz/data/documents/2/17/1608_zpravodaj.pdf"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 121,
+  "cislo": 21,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC2",
+  "nazev": "Na ramenou obrů: jak lidstvo sbírá vědění",
+  "vedouci": [
+   "2.3.3.4 Kumulativní paměť lidstva"
+  ],
+  "vedlejsi": [
+   "2.3.2.1 Rozhlížím se po tom, co lidské poznání a konání nabízí",
+   "7.2.3.2 Měním svět technologiemi a objevy"
+  ],
+  "urovne": "1,2,3",
+  "sezona": "—",
+  "puvod": "P Dějiny technologií",
+  "anotace": "Lidé si vědění předávají a stavějí na objevech těch, kdo byli před nimi. Zjistíme, jak se vědění sbíralo a předávalo od písma přes knihtisk po internet a jak vynálezy měnily svět. Zkusíme vymyslet i vlastní vynález.",
+  "aktivity": [
+   "Časová osa vynálezů a „co by bez nich nešlo“",
+   "Dílna středověkého malíře (NG, Klášter sv. Anežky): jak se dělaly barvy a obrazy",
+   "Jak se předává vědění: hra na tichou poštu × zápis × tisk",
+   "Vynálezce v nás: navrhnout zlepšení obyčejné věci",
+   "Knihovna, archiv, muzeum: návštěva a otázka „jak se tu vědění uchovává“"
+  ],
+  "dif1": "Příběhy vynálezů, stavění jednoduchých strojů, časová osa obrázky.",
+  "dif2": "Časová osa, návštěvy, vlastní vynález.",
+  "dif3": "Vývoj technologií a jejich dopady, hledání zdrojů, prezentace jednoho objevu do hloubky.",
+  "inspirace": [
+   {
+    "t": "NG, program Dílna středověkého malíře",
+    "u": "https://goout.net/pl/bilety/skoly-dilna-stredovekeho-malire/udkmb/"
+   }
+  ],
+  "loni": "",
+  "pozn": "Napojení na SC7: 7.2.3.2 Měním svět technologiemi a objevy."
+ },
+ {
+  "id": 122,
+  "cislo": 22,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC2",
+  "nazev": "Neviditelná ruka: proč chleba stojí, kolik stojí",
+  "vedouci": [
+   "2.3.3.5 Neviditelná ruka trhu a její meze"
+  ],
+  "vedlejsi": [
+   "2.3.3.7 Sociální konstrukce reality",
+   "8.2.2.1 Hospodařím s penězi",
+   "8.2.1.2 Pracuji s čísly",
+   "8.3.3.3 Podnikám"
+  ],
+  "urovne": "2,3",
+  "sezona": "—",
+  "puvod": "P Nakupujeme a prodáváme",
+  "anotace": "Proč stojí chleba tolik, kolik stojí? Ve třídě si postavíme tržiště a budeme zkoumat, jak vzniká cena a co se stane, když je něčeho moc nebo málo. Zjistíme také, kde obchod nestačí a o co se musíme starat společně.",
+  "aktivity": [
+   "Třídní tržiště: mění se množství zboží a děti sledují, co se děje s cenou",
+   "Hra na společnou pastvinu: co se stane s tím, co je společné, když si všichni berou víc",
+   "Cesta rohlíku: kdo všechno se na ceně podílí (zemědělec, pekař, obchod)",
+   "Rozhovor s majitelem obchodu nebo kavárny",
+   "Kde trh nestačí: veřejné služby, příroda, pomoc lidem v nouzi",
+   "Rodinný nákupní košík: kolik stál stejný nákup před pár lety a dnes. Co je inflace",
+   "Návštěva Návštěvnického centra ČNB: odkud se berou peníze a kdo hlídá jejich hodnotu"
+  ],
+  "dif1": "—",
+  "dif2": "Tržiště a hry, cesta výrobku, rozhovor.",
+  "dif3": "Nabídka a poptávka v grafu, selhání trhu, debata o tom, co má platit stát.",
+  "inspirace": [
+   {
+    "t": "ČNB: finanční a ekonomická gramotnost",
+    "u": "https://www.cnb.cz/cs/o_cnb/financni-a-ekonomicka-gramotnost/"
+   },
+   {
+    "t": "Ministerstvo financí: Global Money Week 2026",
+    "u": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/o-penezich-na-rovinu-jubilejni-10-rocnik-global-mo-63826"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 123,
+  "cislo": 23,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC2",
+  "nazev": "V zajetí geografie: hranice, moc a lidé",
+  "vedouci": [
+   "2.3.3.8 Geopolitika"
+  ],
+  "vedlejsi": [
+   "2.1.2.2 Posuzuji důvěryhodnost zdrojů informací",
+   "7.1.1.3 Předvídám a vyhodnocuji dopady v provázaném světě",
+   "6.3.2.2 Chráním liberální demokracii"
+  ],
+  "urovne": "3",
+  "sezona": "—",
+  "puvod": "K (kolegyně, 8. 12.), P Mezinárodní organizace, Sociální geografie",
+  "anotace": "Proč vedou hranice právě tudy a proč se státy přou o území, vodu nebo suroviny? Budeme zkoumat mapy a zjišťovat, jak hory, řeky a bohatství země ovlivňují moc států a životy lidí. Vyzkoušíme si i vyjednávání mezi státy.",
+  "aktivity": [
+   "Hranice na mapě: hledat řeky, hory a suroviny a vysvětlit, proč hranice vede tudy",
+   "Hra na vyjednávání států o zdroji (voda, přístav)",
+   "Jedna oblast do hloubky: co ji ovlivňuje a jak to dopadá na obyčejné lidi",
+   "Zprávy o konfliktu: kdo je zdrojem a jak poznat důvěryhodnou informaci",
+   "Mapa světa podle dětí: prezentace a debata",
+   "Deset map: každá skupina dostane jednu oblast z knihy Tima Marshalla a vysvětlí ostatním, co z mapy plyne",
+   "Dokumentární film z Jednoho světa na školách a rozhovor o tom, jak geografie mění život obyčejných lidí"
+  ],
+  "dif1": "—",
+  "dif2": "—",
+  "dif3": "Práce s atlasem a daty, porovnání zdrojů, vyjednávání a debata.",
+  "inspirace": [
+   {
+    "t": "Tim Marshall: V zajetí geografie (Rybka Publishers 2018)",
+    "u": "https://www.databazeknih.cz/prehled-knihy/v-zajeti-geografie-jak-lze-pomoci-deseti-map-pochopit-svetovou-politiku-391702"
+   },
+   {
+    "t": "Jeden svět na školách: filmy a lekce",
+    "u": "https://www.jsns.cz/"
+   }
+  ],
+  "loni": "",
+  "pozn": "Geopolitika má ve ScioCílech úroveň až od 3. trojročí."
+ },
+ {
+  "id": 124,
+  "cislo": 24,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC2",
+  "nazev": "Svět za 30 let: scénáře a předpovědi",
+  "vedouci": [
+   "2.3.4.2 Pracuji se scénáři a předpověďmi"
+  ],
+  "vedlejsi": [
+   "2.3.4.1 Sleduji, kam svět směřuje",
+   "7.1.1.1 Promýšlím, jakou budoucnost chci tvořit",
+   "7.1.1.3 Předvídám a vyhodnocuji dopady v provázaném světě",
+   "8.2.1.4 Pracuji se statistikou a pravděpodobností"
+  ],
+  "urovne": "2,3",
+  "sezona": "—",
+  "puvod": "P Vzpoura strojů",
+  "anotace": "Jak bude vypadat svět za 30 let? Naučíme se, jak se dělají předpovědi a proč se pletou, a vymyslíme budoucnost naší čtvrti: dobrou, špatnou i tu nejpravděpodobnější. Napíšeme dopis sobě do budoucnosti.",
+  "aktivity": [
+   "Tři scénáře pro naši čtvrť: dobrý, špatný, nejpravděpodobnější",
+   "Jak se předpovídá počasí, populace, technologie a proč se předpovědi pletou",
+   "Rozhovor s babičkou nebo dědou: co si mysleli o budoucnosti, když byli malí",
+   "Dopis sobě za 30 let",
+   "Výstava „svět 2056“ (propojení s tématem 52 Město budoucnosti)",
+   "Kolo budoucnosti: jedna změna uprostřed (např. auta bez řidiče) a v dalších kruzích její dopady",
+   "Signály změny: ve zprávách hledáme věci, které dnes vypadají drobně, ale můžou svět proměnit"
+  ],
+  "dif1": "—",
+  "dif2": "Scénáře na příkladech, rozhovory, dopis sobě.",
+  "dif3": "Trendy v datech, nejistota předpovědí, scénáře s argumenty.",
+  "inspirace": [
+   {
+    "t": "NFER: Futures Thinking Teachers Pack, 15 aktivit pro školy",
+    "u": "https://nfer.ac.uk/publications/futures-thinking-teachers-pack"
+   },
+   {
+    "t": "Edutopia: jak rozvíjet u žáků přemýšlení o budoucnosti",
+    "u": "https://www.edutopia.org/article/helping-students-develop-futures-literacy"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 126,
+  "cislo": 26,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC2",
+  "nazev": "Kabinet kuriozit: do hloubky toho, co mě zajímá",
+  "vedouci": [
+   "2.3.2.2 Pronikám hlouběji do vybrané oblasti"
+  ],
+  "vedlejsi": [
+   "2.3.2.1 Rozhlížím se po tom, co lidské poznání a konání nabízí",
+   "1.2.1.1 Stanovím si cíl učení",
+   "1.1.1.3 Posoudím kvalitu zdroje učení",
+   "8.3.1.1 Naplňuji čas smysluplně"
+  ],
+  "urovne": "1,2,3",
+  "sezona": "—",
+  "puvod": "N",
+  "anotace": "Vyber si jednu věc, která tě zajímá, a zjisti o ní co nejvíc. Z našich objevů postavíme „kabinet kuriozit“. Na téhle výstavě každý představí svůj exponát a vysvětlí ho ostatním.",
+  "aktivity": [
+   "Výběr tématu a otázky: co mě zajímá a co o tom chci zjistit",
+   "Hledání zdrojů: kniha, odborník, muzeum, internet a jak poznat dobrý zdroj",
+   "Exponát: model, sbírka, pokus, plakát",
+   "Kabinet kuriozit: expozice a provázení pro rodiče",
+   "Reflexe: co jsem se naučil a jak bych pokračoval",
+   "Badatelská hodina každý týden: krátký plán, práce a zápis „co jsem dnes zjistil a co dál“",
+   "Rozhovor s odborníkem: dítě si samo domluví e-mailem nebo telefonem setkání s člověkem z oboru"
+  ],
+  "dif1": "Téma z okolí (zvířata, věci), sbírka a vyprávění.",
+  "dif2": "Vlastní otázka, víc zdrojů, exponát s popiskou.",
+  "dif3": "Hlubší rešerše, práce s odborným zdrojem, prezentace pro dospělé.",
+  "inspirace": [
+   {
+    "t": "Edutopia: projekty v duchu genius hour na 2. stupni a SŠ",
+    "u": "https://www.edutopia.org/article/using-genius-hour-projects-help-students-find-meaning/"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 127,
+  "cislo": 27,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC2",
+  "nazev": "Optické klamy a mozkové triky",
+  "vedouci": [
+   "2.2.1.1 Bráním se zkreslenému vnímání"
+  ],
+  "vedlejsi": [
+   "2.2.2.1 Počítám s neúplností a nejistotou poznání",
+   "3.1.2.1 Rozumím fungování mozku",
+   "1.1.2.7 Učím se vědeckými metodami"
+  ],
+  "urovne": "1,2",
+  "sezona": "—",
+  "puvod": "N",
+  "anotace": "Proč vidíme, co tam není? Budeme zkoumat optické klamy a další triky, které na nás hraje mozek, a zjistíme, že oči nefungují jako fotoaparát. Na konci vyrobíš vlastní klam.",
+  "aktivity": [
+   "Sbírka klamů: velikost, barva, pohyb, nemožné obrazce",
+   "Proč klamy fungují: jak mozek doplňuje, co nevidí",
+   "Výroba vlastního klamu (kresba, model, foto)",
+   "Upravené fotky a videa: co může být jinak, než vypadá (2.1.1.3)",
+   "Výstava klamů pro ostatní třídy",
+   "Klamy těla: ruce v teplé a studené vodě, zkřížené prsty a kulička (Aristotelův klam)",
+   "Klam roku ve třídě: podle soutěže Best Illusion of the Year vybíráme a hlasujeme"
+  ],
+  "dif1": "Hra s klamy, výroba jednoduchého klamu (taumatrop, kreslený klam).",
+  "dif2": "Vysvětlení, proč klam funguje, upravené fotky.",
+  "dif3": "—",
+  "inspirace": [
+   {
+    "t": "Best Illusion of the Year Contest: archiv vítězných klamů",
+    "u": "https://illusionoftheyear.com/"
+   },
+   {
+    "t": "NPR: vítězové soutěže o nejlepší klam 2024",
+    "u": "https://www.npr.org/2025/07/30/1256429522/brain-magic-illusion-of-the-year-vision"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 156,
+  "cislo": 56,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC2",
+  "nazev": "Propaganda a cenzura: čteme, píšeme, argumentujeme",
+  "vedouci": [
+   "2.1.2.3 Rozumím tomu, jak se informace vybírají a šíří"
+  ],
+  "vedlejsi": [
+   "2.1.1.2 Posuzuji logiku a podloženost tvrzení",
+   "2.2.3.1 Odolám manipulaci",
+   "6.3.2.2 Chráním liberální demokracii"
+  ],
+  "urovne": "2,3",
+  "sezona": "—",
+  "puvod": "K (kolegyně: Síla propagandy + Čteme a píšeme), P Diktatury, Dějiny 20. stol.",
+  "anotace": "Jak se vyrábí propaganda a jak funguje cenzura? Budeme rozebírat plakáty, zprávy a hesla z minulosti i dneška. Sami budeme psát komentáře a eseje a zkusíme přepsat zprávu propagandisticky a zase zpátky. Na konci vydáme vlastní samizdatový sborník.",
+  "aktivity": [
+   "Rozbor propagandy: plakáty, předměty, slogany (aktivity JSNS Bedny komunismu)",
+   "Newspeak: jak se slova mění, aby zakryla skutečnost",
+   "Cenzorská dílna: přepsat zprávu propagandisticky a zpět",
+   "Psaní: komentář nebo esej s argumentací proti propagandě",
+   "Samizdatový sborník: texty, ilustrace, vlastní „tajné“ vydání"
+  ],
+  "dif1": "—",
+  "dif2": "Rozbor plakátů, jednoduchý přepis zprávy, sborník.",
+  "dif3": "Vývoj nástrojů propagandy od plakátu po algoritmus, cenzura a svoboda slova jako hodnota demokracie, delší texty.",
+  "inspirace": [
+   {
+    "t": "V zajetí propagandy",
+    "u": "https://www.jsns.cz/nove-aktivity/bedny-komunismu/aktivita_bedny-komunismu_16_aktivita-v-zajeti-propagandy-merged.pdf"
+   },
+   {
+    "t": "Naše je pravda! (newspeak)",
+    "u": "https://www.jsns.cz/nove/lekce/beda_tomu_skrze_nehoz_prichazi_pohorseni/aktivita_beda-tomu-skrze-nehoz-prichazi-pohorseni_03_nase-je-pravda.pdf"
+   },
+   {
+    "t": "Propaganda v kostce",
+    "u": "https://jsns.cz/nove/lekce/propaganda_v_popularni_hudbe/aktivita_propaganda-v-popularni-hudbe_03_propaganda-v-kostce.pdf"
+   }
+  ],
+  "loni": ""
+ },
+ {
+  "id": 162,
+  "cislo": 62,
+  "pol": 2,
+  "navrh": true,
+  "skupina": "SC2",
+  "nazev": "Detektivové informací: pravda, výmysl, nebo reklama?",
+  "vedouci": [
+   "2.1.1.3 Ověřuji pravdivost, pravost a úplnost informací"
+  ],
+  "vedlejsi": [
+   "2.1.2.1 Mám přehled o zdrojích informací",
+   "2.1.1.1 Rozlišuji druhy tvrzení"
+  ],
+  "urovne": "1,2",
+  "sezona": "—",
+  "puvod": "N (8. 12., doplňuje oblast 2.1; odlišit od 13 Nevěř všemu z 1. pol.)",
+  "anotace": "Je to pravda, výmysl, nebo reklama? Staneme se detektivy informací. Budeme zjišťovat, kdo to říká, odkud to ví, jestli není fotka upravená a jestli něco nechybí. Na konci vydáme vlastní noviny, kde ke každé zprávě patří zdroj.",
+  "aktivity": [
+   "Detektivní kufřík: otázky, které si položím u každé zprávy (kdo, odkud, proč, co chybí)",
+   "Fakt, názor, nebo reklama? Třídění výroků z časopisů a internetu",
+   "Upravená fotka: jak se dá obrázek změnit a jak to poznat",
+   "Kde se berou zprávy: návštěva redakce nebo rozhovor s novinářem",
+   "Vlastní dětské noviny, kde ke každé zprávě patří zdroj"
+  ],
+  "dif1": "Hra na detektivy, třídění pravda × výmysl, obrázky a krátké texty.",
+  "dif2": "Fakt × názor × reklama, ověřování ve dvou zdrojích, vlastní noviny.",
+  "dif3": "—",
+  "inspirace": [
+   {
+    "t": "DOX, Data detox a další materiály pro učitele",
+    "u": "https://www.dox.cz/en/programmes-for-teachers"
+   }
+  ],
+  "loni": "",
+  "pozn": "Doplňuje jádro ScioCíle 2 (oblast 2.1). Odlišit od tématu Nevěř všemu z 1. pololetí, které bylo o zdrojích pro učení."
+ }
 ]

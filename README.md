@@ -248,9 +248,16 @@ a pustit v Node nad vygenerovanými hlasy.
   verze v6); čísla témat na webu odpovídají číslům v dokumentu.
 - Anotace, aktivity a diferenciaci napsal Claude jako návrh; dokud je Matěj nezkontroluje,
   mají `"navrh": true` a web je označuje. Po kontrole stačí `navrh` smazat (nebo dát `false`).
-- Balíčky SC2, SC3, SC6 a SC7 jsou v `data/kameny.json` jen s názvem a úrovněmi 1–3
-  (bez postojů, znalostí…); SC2, SC3 a SC7 jsou z verzí „k připomínkám“ (5.–23. 11. 2026),
-  SC6 z verze AKTUAL (25. 11. 2026). U 7.1.1.1 úrovně ve zdroji nejsou rozepsané.
+- `data/kameny.json` je od 9. 12. 2026 převzatý z webu https://cile.scio.cz/ (vydání 2026-11-23-2,
+  CC BY-NC-SA 4.0): název, úrovně 1–3, postoje, znalosti, sebeznalosti, dovednosti a odkaz `web`.
+  Výjimka je SC2: web má zatím jen 8 stavebních kamenů bez balíčků, takže balíčky SC2 zůstávají
+  z verze „k připomínkám“ a odkazují na stavební kámen, kam podle obsahu patří (`webkamen`, přibližné).
+- Kódy témat 1. pololetí byly sjednoceny s webem (20 balíčků SC1, SC4, SC5, SC8 se přečíslovalo
+  nebo přejmenovalo). Převodní tabulka: `podklady/sjednoceni_kodu_2026-12-09.json`, skript
+  `tools/sjednot_kody_web.py`. Při dalším vydání ScioCílů: stáhnout stránky balíčků znovu a skript pustit.
+- Tvrdé znalosti 2. pololetí (`data/znalosti_v3.json`, klíče 101–162) jsou podle revidovaného RVP ZV
+  (export prohlednout.rvp.cz z 19. 10. 2026, závazný pro ZŠ od 1. 9. 2028) s kódem očekávaného
+  výsledku učení; u SC2 a SC3 doplněné učivem ŠVP (Ú2/Ú3). 1. pololetí má znalosti podle dosavadního RVP.
 - **Word a Excel (`vystupy/`) zatím obsahují jen 1. pololetí** — 2. pololetí se do nich
   doplní, až bude obsah zkontrolovaný.
 - Hlasování (vypnuté) počítá jen s bloky 1. pololetí; pro 2. pololetí se teprve rozhodne.
