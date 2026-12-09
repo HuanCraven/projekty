@@ -353,3 +353,10 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
   a „Klíče ke kamenům SC Hostivař“ (3.1.2, 6.1.1, 6.1.3). Data: `data/podklady_pruvodci.json`.
   Převod starých čísel kamenů na balíčky webu je přibližný. Pro SC2 a SC3 (kromě emocí) nic nenalezeno.
 - Až Scio vydá oficiální klíče pro SC2/3/6/7: doplnit `klice.json` a podklady případně odebrat.
+- Doplněno 9. 12. odpoledne (verze 2026.12.09-06): podklady přiřazené **po jednotlivých konceptech** k balíčkům
+  podle obsahu (návrh Claude, kontrola nezávislým agentem, jeho úpravy převzaty: např. ITN → 6.3.1.1,
+  necitlivost k rozsahu → 6.3.1.1/6.3.1.2, equity theory → 7.3.1.3, Rogers + 7.2.3.2, tragédie občiny + 6.2.1.1).
+- Zdroje: z 24 konceptů NN6/NN7 ověřeny 3 (tragédie občiny, shifting baseline, solastalgie). Ostatní a všechny
+  metodiky Hostivař mají na webu varování „Podezřelý zdroj … doporučujeme, aby ho průvodce před použitím prověřil“
+  s důvodem. Nejzávažnější: „cena morální odvahy“ (autor nedohledatelný, odkaz 404), chybné atribuce, neexistující
+  české stránky a překlady — vzorec odpovídá generovanému textu.

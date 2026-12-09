@@ -3,7 +3,7 @@
 """Vygeneruje projekty.html – jednostránkový katalog témat s vloženými daty."""
 import json, re
 
-VERSION = "2026.12.09-05"  # při každém buildu zvyš (RRRR.MM.DD-NN)
+VERSION = "2026.12.09-06"  # při každém buildu zvyš (RRRR.MM.DD-NN)
 # Záložka Hlasování na živém webu. False = web je jen katalog k inspiraci
 # (Supabase projekt je od podzimu 2026 pozastavený; hlasování na 2. pololetí
 # se přestavuje na Google Tabulku). True = původní hlasování přes Supabase.
@@ -60,7 +60,7 @@ PRIPRAVY = json.dumps(_pripravy_map, ensure_ascii=False)
 # podklady pro průvodce k ScioCílům bez oficiálních klíčů (SC3, SC6, SC7)
 _pd_path = "data/podklady_pruvodci.json"
 _pd = json.load(open(_pd_path, encoding="utf-8")) if os.path.exists(_pd_path) else {"dokumenty": {}, "balicky": {}}
-PODKLADY = json.dumps({c: [dict(_pd["dokumenty"][d], o=o) for d, o in v] for c, v in _pd["balicky"].items()}, ensure_ascii=False)
+PODKLADY = json.dumps({c: [dict(_pd["dokumenty"][x["d"]], **{k: x[k] for k in x if k != "d"}) for x in v] for c, v in _pd["balicky"].items()}, ensure_ascii=False)
 PRIPRAVY_ODKAZ = json.dumps(_pr.get("_odkaz", ""), ensure_ascii=False)
 
 HTML = """<!DOCTYPE html>
@@ -160,7 +160,7 @@ HTML = """<!DOCTYPE html>
   .kdb{background:#f6f8f9; border-left:3px solid var(--accent); border-radius:0 8px 8px 0; padding:8px 12px 10px; margin:2px 0 8px 14px; font-size:.83rem;}
   .kdb b{color:var(--accent);}
   .kdb .urov{margin-bottom:6px;}
-  .kdb .podklady{margin:8px 0 4px; font-size:.85rem;} .kdb .podklady a{color:var(--accent,inherit);} .kdb .podklady ul{margin:4px 0 0 18px; padding:0;}
+  .kdb .podklady{margin:8px 0 4px; font-size:.85rem;} .kdb .podklady a{color:var(--accent,inherit);} .kdb .podezrely{color:#9a3412; font-size:.8rem;} body.dark .kdb .podezrely{color:#fdba74;} .kdb .podklady ul{margin:4px 0 0 18px; padding:0;}
   .kdb .weblink{display:inline-block; margin:2px 0 8px; font-size:.82rem; color:var(--accent,inherit);}
   .kdb .weblink small{color:var(--muted);}
   .chipsmini{display:flex; gap:5px; flex-wrap:wrap; margin-top:6px;}
@@ -572,7 +572,7 @@ function klicHtml(code){
 }
 function podkladyHtml(code){
   const p = PODKLADY[code]; if(!p || !p.length) return "";
-  return `<div class="podklady"><b>Podklady pro průvodce</b> <small class="muted">(nejsou to oficiální Klíče ke ScioCílům; staré číslování kamenů, otevře se po přihlášení školním účtem)</small><ul>${p.map(x=>`<li><a href="${x.u}" target="_blank" rel="noopener">${x.t}</a> <small class="muted">· ${x.o}</small></li>`).join("")}</ul></div>`;
+  return `<div class="podklady"><b>Podklady pro průvodce</b> <small class="muted">(nejsou to oficiální Klíče ke ScioCílům; staré číslování kamenů, otevře se po přihlášení školním účtem)</small><ul>${p.map(x=>`<li><a href="${x.u}" target="_blank" rel="noopener">${x.t}</a>${x.k?` — ${x.k}`:""} <small class="muted">· ${x.o}</small>${x.stav!=="ověřeno"?`<br><span class="podezrely">⚠ Podezřelý zdroj${x.pozn?": "+x.pozn:""}. Doporučujeme, aby ho průvodce před použitím prověřil.</span>`:""}</li>`).join("")}</ul></div>`;
 }
 function webLink(code){
   const info = KAM[code]; if(!info || !info.web) return "";
