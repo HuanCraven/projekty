@@ -343,3 +343,13 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
   40, 41, 42, 45, 47, 49, 52, 53, 54): +2 aktivity, vedlejší balíčky i z jiných ScioCílů, zdroje.
 - Tvrdé znalosti pro všech 52 témat 2. pololetí podle revidovaného RVP ZV (viz README).
 - Patička webu uvádí licenci ScioCílů (CC BY-NC-SA 4.0) — texty balíčků katalog přebírá.
+
+## Klíče pro SC2, SC3, SC6, SC7 (9. 12. 2026, verze 2026.12.09-05)
+
+- Oficiální Klíče ke ScioCílům existují jen pro SC1, SC4, SC5 a SC8 (110 klíčů od AI, 6/2026; tabulka
+  „Přehled klíčů (stav, garanti, rozesílka, školy)“ ve složce 🪢Klíče). Na cile.scio.cz jsou zatím 2 klíče (SC1).
+- Rozhodnuto (Matěj): místo klíčů přidat k balíčkům SC3, SC6, SC7 **podklady pro průvodce** jen jako
+  název + odkaz (bez přebírání textu): „Neznámé neznámé pro průvodce“ SC6 a SC7 (Akademie, 5/2026)
+  a „Klíče ke kamenům SC Hostivař“ (3.1.2, 6.1.1, 6.1.3). Data: `data/podklady_pruvodci.json`.
+  Převod starých čísel kamenů na balíčky webu je přibližný. Pro SC2 a SC3 (kromě emocí) nic nenalezeno.
+- Až Scio vydá oficiální klíče pro SC2/3/6/7: doplnit `klice.json` a podklady případně odebrat.

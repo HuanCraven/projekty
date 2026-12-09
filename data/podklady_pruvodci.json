@@ -1,0 +1,26 @@
+{
+ "_zdroj": "Podklady pro průvodce k ScioCílům, které zatím nemají oficiální Klíče (stav 9. 12. 2026). Nejde o oficiální Klíče ke ScioCílům. Podklady používají staré číslování kamenů; převod na balíčky cile.scio.cz je přibližný (Claude, 9. 12. 2026).",
+ "dokumenty": {
+  "NN6": {"t": "Neznámé neznámé pro průvodce — ScioCíl 6 (Akademie ScioŠkol, 5/2026, verze 1)", "u": "https://docs.google.com/document/d/12IKzVZ3Fr6CdWlyXnmY3t-geTJCdC8PPW0tukfpzfzk/edit", "typ": "Akademie"},
+  "NN7": {"t": "Neznámé neznámé pro průvodce — ScioCíl 7 (Akademie ScioŠkol, 5/2026, verze 1)", "u": "https://docs.google.com/document/d/19C8RJ3MoV_8SAjV2WVPiLrI3Iqt7bwgvxLiOMVx0Uto/edit", "typ": "Akademie"},
+  "H312_1": {"t": "ScioŠkola Hostivař: klíč ke kameni 3.1.2 Vyznám se ve svých emocích, 1. trojročí", "u": "https://docs.google.com/document/d/1LiZh_HnHrFXkDpJ-lR1i9Z3NBHr0cJITceSMHdfqnqE/edit", "typ": "Hostivař"},
+  "H312_2": {"t": "ScioŠkola Hostivař: klíč ke kameni 3.1.2 Vyznám se ve svých emocích, 2. trojročí", "u": "https://docs.google.com/document/d/1WRchSGSLJ1aBJxsyHe_VLx5LZSAvmlz5hpFeHKTOq5M/edit", "typ": "Hostivař"},
+  "H611_1": {"t": "ScioŠkola Hostivař: klíč ke kameni 6.1.1 Pomáhám lidem ve svém okolí, 1. trojročí", "u": "https://docs.google.com/document/d/1zvrs9rQDOfhXhbo1kXTEp3l3GvmWzhNVKuhlxsIq6AE/edit", "typ": "Hostivař"},
+  "H611_2": {"t": "ScioŠkola Hostivař: klíč ke kameni 6.1.1 Pomáhám lidem ve svém okolí, 2. trojročí", "u": "https://docs.google.com/document/d/1ZuNEqG1bvdraLM0SLS0bJwIw8R57abZqcTmcRN2QTys/edit", "typ": "Hostivař"},
+  "H613_2": {"t": "ScioŠkola Hostivař: klíč ke kameni 6.1.3 Zastanu se druhého, 2. trojročí", "u": "https://docs.google.com/document/d/12xXf9o9cBpLjPT-jkKsaaul3gb6NW040DUm3L6pK0Ck/edit", "typ": "Hostivař"}
+ },
+ "balicky": {
+  "3.1.3.1": [["H312_1", "kámen 3.1.2"], ["H312_2", "kámen 3.1.2"]],
+  "3.1.3.2": [["H312_1", "kámen 3.1.2"], ["H312_2", "kámen 3.1.2"]],
+  "6.2.2.1": [["NN6", "oddíl 6.1.1"], ["H611_1", "kámen 6.1.1"], ["H611_2", "kámen 6.1.1"]],
+  "6.2.3.1": [["NN6", "oddíl 6.1.3"], ["H613_2", "kámen 6.1.3"]],
+  "6.1.1.2": [["NN6", "oddíl 6.1.2"]],
+  "6.3.1.3": [["NN6", "oddíl 6.2.1"]],
+  "6.3.2.1": [["NN6", "oddíl 6.2.2"]],
+  "7.1.1.2": [["NN7", "oddíl 7.1.1"]],
+  "7.1.1.3": [["NN7", "oddíl 7.1.1"]],
+  "7.3.2.2": [["NN7", "oddíl 7.2.1"]],
+  "7.2.3.1": [["NN7", "oddíl 7.2.1"]],
+  "7.3.1.1": [["NN7", "oddíl 7.2.2"]]
+ }
+}

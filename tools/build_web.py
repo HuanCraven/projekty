@@ -3,7 +3,7 @@
 """Vygeneruje projekty.html – jednostránkový katalog témat s vloženými daty."""
 import json, re
 
-VERSION = "2026.12.09-04"  # při každém buildu zvyš (RRRR.MM.DD-NN)
+VERSION = "2026.12.09-05"  # při každém buildu zvyš (RRRR.MM.DD-NN)
 # Záložka Hlasování na živém webu. False = web je jen katalog k inspiraci
 # (Supabase projekt je od podzimu 2026 pozastavený; hlasování na 2. pololetí
 # se přestavuje na Google Tabulku). True = původní hlasování přes Supabase.
@@ -56,6 +56,11 @@ for _s in _pr.get("slozky", []):
         _pripravy_map.setdefault(str(_tid), []).append(
             {"n": _s["slozka"], "s": _s["souboru"], "o": _s["obsahuje"]})
 PRIPRAVY = json.dumps(_pripravy_map, ensure_ascii=False)
+
+# podklady pro průvodce k ScioCílům bez oficiálních klíčů (SC3, SC6, SC7)
+_pd_path = "data/podklady_pruvodci.json"
+_pd = json.load(open(_pd_path, encoding="utf-8")) if os.path.exists(_pd_path) else {"dokumenty": {}, "balicky": {}}
+PODKLADY = json.dumps({c: [dict(_pd["dokumenty"][d], o=o) for d, o in v] for c, v in _pd["balicky"].items()}, ensure_ascii=False)
 PRIPRAVY_ODKAZ = json.dumps(_pr.get("_odkaz", ""), ensure_ascii=False)
 
 HTML = """<!DOCTYPE html>
@@ -155,6 +160,7 @@ HTML = """<!DOCTYPE html>
   .kdb{background:#f6f8f9; border-left:3px solid var(--accent); border-radius:0 8px 8px 0; padding:8px 12px 10px; margin:2px 0 8px 14px; font-size:.83rem;}
   .kdb b{color:var(--accent);}
   .kdb .urov{margin-bottom:6px;}
+  .kdb .podklady{margin:8px 0 4px; font-size:.85rem;} .kdb .podklady a{color:var(--accent,inherit);} .kdb .podklady ul{margin:4px 0 0 18px; padding:0;}
   .kdb .weblink{display:inline-block; margin:2px 0 8px; font-size:.82rem; color:var(--accent,inherit);}
   .kdb .weblink small{color:var(--muted);}
   .chipsmini{display:flex; gap:5px; flex-wrap:wrap; margin-top:6px;}
@@ -427,6 +433,7 @@ HTML = """<!DOCTYPE html>
 const DATA = __DATA__;
 const KAM = __KAM__;
 const KLICE = __KLICE__;
+const PODKLADY = __PODKLADY__;
 const PRIPRAVY = __PRIPRAVY__, PRIPRAVY_ODKAZ = __PRIPRAVY_ODKAZ__;
 let znamiUcitele = [];   // příjmení těch, kdo už hlasovali nebo mají rezervaci
 const SCN = {SC4:"SC4 Rozvíjím svou odolnost", SC1:"SC1 Umím se učit", SC5:"SC5 Buduji dobré vztahy", SC8:"SC8 Mám život ve svých rukou",
@@ -505,7 +512,7 @@ function renderKam(){
     if(idx.lead.length) body+=`<div class="temrow"><b>Stěžejní v:</b> ${lk(idx.lead)}</div>`;
     if(idx.side.length) body+=`<div class="temrow"><b>Vedlejší v:</b> ${lk(idx.side)}</div>`;
     if(!idx.lead.length && !idx.side.length) body+=`<div class="temrow" style="color:var(--muted)">Zatím bez tématu.</div>`;
-    body += klicHtml(c);
+    body += klicHtml(c) + podkladyHtml(c);
     html+=`<details class="kd" style="--accent:var(--${sc.toLowerCase()});--accentbg:var(--${sc.toLowerCase()}bg)"><summary>${c} ${info.n}</summary><div class="kdb">${body}</div></details>`;
   }
   document.getElementById("kamlist").innerHTML=html;
@@ -563,6 +570,10 @@ function klicHtml(code){
       <div class="klicai">Klíč ke ScioCílům (Scio). Text generovala AI, není kontrolovaný člověkem.</div>
     </div></details>`).join("");
 }
+function podkladyHtml(code){
+  const p = PODKLADY[code]; if(!p || !p.length) return "";
+  return `<div class="podklady"><b>Podklady pro průvodce</b> <small class="muted">(nejsou to oficiální Klíče ke ScioCílům; staré číslování kamenů, otevře se po přihlášení školním účtem)</small><ul>${p.map(x=>`<li><a href="${x.u}" target="_blank" rel="noopener">${x.t}</a> <small class="muted">· ${x.o}</small></li>`).join("")}</ul></div>`;
+}
 function webLink(code){
   const info = KAM[code]; if(!info || !info.web) return "";
   if(info.webkamen) return `<a class="weblink" href="https://cile.scio.cz${info.web}" target="_blank" rel="noopener">Stavební kámen ${info.webkamen} na cile.scio.cz ↗</a> <small class="muted">(balíček je z verze k připomínkám, kámen přiřazený podle obsahu)</small>`;
@@ -571,7 +582,7 @@ function webLink(code){
 function kamHtml(k, lead){
   const code = k.split(" ")[0].replace(/\\.$/,"");
   const info = KAM[code];
-  if(!info || (!info.u1 && !info.u2 && !info.u3 && !info.p && !info.z && !info.s && !info.d && !KLICE[code]))
+  if(!info || (!info.u1 && !info.u2 && !info.u3 && !info.p && !info.z && !info.s && !info.d && !KLICE[code] && !PODKLADY[code]))
     return `<div style="padding:5px 0; font-size:.88rem; ${lead?"font-weight:600;":""}">${k}</div>`;
   let body = webLink(code);
   if(info.u1) body += `<div class="urov"><b>Úroveň 1 (1. trojročí):</b> ${info.u1}</div>`;
@@ -581,7 +592,7 @@ function kamHtml(k, lead){
   const chips = ["p","z","s","d"].filter(x=>info[x]).map(x=>
     `<button onclick="bub(event,'${code}','${x}')">${MTIT[x]}</button>`).join("");
   if(chips) body += `<div class="chipsmini">${chips}</div>`;
-  body += klicHtml(code);
+  body += klicHtml(code) + podkladyHtml(code);
   return `<details class="kd"><summary class="${lead?"lead":""}">${k}</summary><div class="kdb">${body}</div></details>`;
 }
 const bubble = document.getElementById("bubble");
@@ -1143,6 +1154,7 @@ html = (HTML.replace("__POCET__", str(sum(1 for t in topics if t.get("pol",1)==1
             .replace("__POCET2__", str(sum(1 for t in topics if t.get("pol",1)==2)))
             .replace("__DATA__", DATA).replace("__KAM__", KAM)
             .replace("__KLICE__", KLICE)
+            .replace("__PODKLADY__", PODKLADY)
             .replace("__PRIPRAVY__", PRIPRAVY).replace("__PRIPRAVY_ODKAZ__", PRIPRAVY_ODKAZ)
             .replace("__VERSION__", VERSION))
 _zbyle = sorted(set(re.findall("__[A-Z]+__", html)))
