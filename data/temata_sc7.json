@@ -16,7 +16,7 @@
     "urovne": "3",
     "sezona": "L (výjezd 24.–28. 5.?)",
     "puvod": "K (Štěpán), P Pout (harmonogram, mindset šťastného poutníka)",
-    "anotace": "Nejstarší děti si samy naplánují pouť: trasu, rozpočet, ubytování, role. Pak ji ujdou a na konci vyhodnotí, co se povedlo. Poutnictví spojuje plánování projektu s hledáním smyslu a s tím, co člověku dá cesta.",
+    "anotace": "Naplánujeme si pouť úplně sami: trasu, peníze, nocleh i kdo co dělá. Pak ji ujdeme a na konci zhodnotíme, co se povedlo. Na cestě je čas přemýšlet o tom, co je pro nás důležité.",
     "aktivity": [
       "Plán pouti: trasa, rozpočet, ubytování, jídlo, role v týmu",
       "Příprava těla a výbavy: tréninkové výšlapy, co si zabalit",
@@ -47,7 +47,7 @@
     "urovne": "2",
     "sezona": "J (Mariánskohorské boudy)",
     "puvod": "K (Pavel), P Expedice jaro 2026",
-    "anotace": "Výprava, kterou řídí děti: samy ji naplánují, cestou řeší překážky a na konci ji vyhodnotí. Liší se od Expedice z 1. pololetí tím, že řízení je v rukou dětí. Jarní cíl je zatím Mariánskohorské boudy.",
+    "anotace": "Výprava, kterou řídíme my: naplánujeme ji, cestou řešíme překážky a na konci ji vyhodnotíme. Budeme zkoumat přírodu, historii i lidi a z výpravy vznikne průvodce pro ostatní.",
     "aktivity": [
       "Hlavní otázka výpravy a dílčí zkoumání (příroda, historie, lidé)",
       "Plán: trasa, rozpočet, rozdělení rolí, krizový plán",
@@ -68,7 +68,8 @@
         "u": "https://static1.squarespace.com/static/560f2752e4b0521c79338465/t/5f831066473a9f011db4ffc1/1602424940340/ELED-StructureElementsOfExpedition-0815.pdf"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Liší se od Expedice z 1. pololetí tím, že řízení je v rukou dětí. Jarní cíl je zatím Mariánskohorské boudy."
   },
   {
     "id": 144,
@@ -87,7 +88,7 @@
     "urovne": "1,2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Děti hledají, co by se ve škole dalo zlepšit, a dotáhnou nápad od začátku až do realizace. Projekt může mít podobu malého školního participativního rozpočtu: návrhy, kontrola proveditelnosti, kampaň, hlasování a realizace vítěze. Vyžaduje souhlas vedení a peníze.",
+    "anotace": "Co by se ve škole dalo zlepšit? Najdeme nápady, spočítáme, kolik by stály, uspořádáme kampaň a hlasování a vítězný nápad opravdu uskutečníme.",
     "aktivity": [
       "Hledání příležitostí: co ve škole chybí nebo nefunguje (dotazník, procházka)",
       "Návrhy s rozpočtem a kontrola proveditelnosti s vedením",
@@ -108,7 +109,8 @@
         "u": "https://www.praha1.cz/?p=200064"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Malý školní participativní rozpočet vyžaduje souhlas vedení a peníze."
   },
   {
     "id": 145,
@@ -126,7 +128,7 @@
     "urovne": "2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Jak přesvědčit ostatní? Děti připraví kampaň pro skutečnou věc (návrh ze školy, osvěta, sbírka) a zjistí, co přitahuje pozornost a co přesvědčí. Na konci změří, jestli kampaň zabrala.",
+    "anotace": "Jak přesvědčit ostatní? Připravíme kampaň pro skutečnou věc, zjistíme, co přitahuje pozornost a co lidi opravdu přesvědčí, a na konci změříme, jestli kampaň zabrala.",
     "aktivity": [
       "Rozbor kampaní: co zabralo a proč",
       "Cíl a cílová skupina: koho a k čemu chceme přesvědčit",
@@ -156,7 +158,7 @@
     "urovne": "1,2,3",
     "sezona": "L (street art venku)",
     "puvod": "K (něco kreativního pro 3. troj.), P Komiks, Design, Fotografie",
-    "anotace": "Umění může měnit svět: upozornit na problém, dodat odvahu, spojit lidi. Děti poznávají díla, která něco změnila, a vytvoří vlastní dílo s jedním sdělením, třeba výstavu nebo street art. Může převzít galerijní část z tématu 2.",
+    "anotace": "Umění může měnit svět: upozornit na problém, dodat odvahu, spojit lidi. Poznáme díla, která něco změnila, a vytvoříme vlastní dílo s jedním sdělením, třeba výstavu nebo street art.",
     "aktivity": [
       "Díla, která něco změnila: příklady a rozhovor",
       "Návštěva galerie nebo pomníků (GHMP veřejná plastika, Kunsthalle Praha)",
@@ -177,7 +179,8 @@
         "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Může převzít galerijní část z tématu 2."
   },
   {
     "id": 147,
@@ -195,7 +198,7 @@
     "urovne": "1,2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Kdo něco ví, může to naučit druhé. Děti připraví osvětovou akci nebo výuku pro mladší či rodiče o něčem, co samy zjistily, třeba v jiném projektu (klima, dospívání, propaganda). Učí se, jak vysvětlit a jak zaujmout.",
+    "anotace": "Kdo něco ví, může to naučit druhé. Připravíme akci nebo hodinu pro mladší či rodiče o něčem, co jsme zjistili, a naučíme se, jak vysvětlovat a jak zaujmout.",
     "aktivity": [
       "Výběr tématu a publika: komu a co chceme předat",
       "Jak učit: aktivity, pomůcky, otázky",
@@ -225,7 +228,7 @@
     "urovne": "2,3",
     "sezona": "—",
     "puvod": "P Mezinárodní organizace",
-    "anotace": "Kde se rozhoduje o tom, co se děje v našem okolí? Děti poznávají radnici, petice a participativní rozpočet Prahy 6 a zkusí prosadit vlastní záměr. Hlasovat v participativním rozpočtu mohou lidé od 15 let, děti proto návrh připraví a představí.",
+    "anotace": "Kde se rozhoduje o tom, co se děje kolem nás? Navštívíme radnici, poznáme petice a participativní rozpočet Prahy 6 a zkusíme prosadit vlastní nápad pro naše okolí.",
     "aktivity": [
       "Návštěva radnice nebo zasedání zastupitelstva",
       "Návrhy z participativního rozpočtu Prahy 6 kolem školy: rozbor a výběr",
@@ -242,7 +245,8 @@
         "u": "https://www.komarekfoundation.org/en/news/support-the-transformation-of-the-space-in-front-of-na-okraji-kindegarden-in-the-napad-pro-sestku-vote"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Hlasovat v participativním rozpočtu mohou lidé od 15 let; děti návrh připraví a představí."
   },
   {
     "id": 149,
@@ -260,7 +264,7 @@
     "urovne": "1,2",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Pravidla nejsou dána shůry, dají se měnit a tvořit. Děti přepíšou jedno skutečné školní pravidlo, otestují ho dva týdny a vyhodnotí. Zjistí, co dělá pravidlo dobrým a jak se na něm shodnout.",
+    "anotace": "Pravidla nespadla z nebe, dají se měnit i tvořit. Přepíšeme jedno skutečné školní pravidlo, dva týdny ho vyzkoušíme a zhodnotíme. Zjistíme, co dělá pravidlo dobrým a jak se na něm shodnout.",
     "aktivity": [
       "Proč máme pravidla: hra bez pravidel a s pravidly",
       "Výběr jednoho školního pravidla, které nefunguje",
@@ -290,7 +294,7 @@
     "urovne": "2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Jak změnit chování lidí bez zákazů a příkazů? Děti poznávají „postrkování“ (nudge): malé úpravy prostředí, které lidem usnadní dobrou volbu. Navrhnou jedno šťouchnutí ve škole a změří, jestli funguje.",
+    "anotace": "Jak změnit chování lidí bez zákazů a příkazů? Poznáme „šťouchnutí“: malé změny prostředí, díky kterým lidé snadněji udělají dobrou volbu. Jedno šťouchnutí navrhneme ve škole a změříme, jestli funguje.",
     "aktivity": [
       "Příklady postrkování: moucha v pisoáru na Schipholu, víka košů s otvory podle tvaru odpadu",
       "Kde nás postrkují v obchodě a na webu (i proti našemu zájmu)",
@@ -334,7 +338,7 @@
     "urovne": "1,2,3",
     "sezona": "—",
     "puvod": "P Architektura",
-    "anotace": "Jak by měla vypadat naše čtvrť za 30 let? Děti promýšlejí, jakou budoucnost chtějí, a staví model města budoucnosti. Zvažují dopady svých nápadů na lidi a přírodu. Navazuje na téma 24 Svět za 30 let.",
+    "anotace": "Jak by měla vypadat naše čtvrť za 30 let? Budeme přemýšlet, jakou budoucnost chceme, a postavíme model města budoucnosti. Zjistíme, komu by se v něm žilo dobře a komu ne.",
     "aktivity": [
       "Procházka čtvrtí: co se nám líbí a co ne",
       "Rozhovor s architektem nebo urbanistou",
@@ -346,7 +350,8 @@
     "dif2": "Procházka, model, dopady na lidi.",
     "dif3": "Urbanismus a dopady, model s argumentací, prezentace.",
     "inspirace": [],
-    "loni": ""
+    "loni": "",
+    "pozn": "Navazuje na téma 24 Svět za 30 let."
   },
   {
     "id": 153,
@@ -364,7 +369,7 @@
     "urovne": "1,2,3",
     "sezona": "L (venku)",
     "puvod": "N",
-    "anotace": "Jak funguje dobrý tým a co dělá dobrého vedoucího? Děti zkoušejí týmové výzvy venku, střídají role a pozorují, co týmu pomáhá a co škodí. Projekt je pohybový a hodí se na konec roku.",
+    "anotace": "Jak funguje dobrý tým a co dělá dobrého vedoucího? Venku budeme plnit týmové výzvy, střídat role a sledovat, co týmu pomáhá a co škodí.",
     "aktivity": [
       "Týmové výzvy venku (lanové aktivity, hry na spolupráci)",
       "Role v týmu: kdo vede, kdo hlídá čas, kdo povzbuzuje; výměna rolí uprostřed",
@@ -395,7 +400,7 @@
     "urovne": "2,3",
     "sezona": "L (červen)",
     "puvod": "N",
-    "anotace": "Děti organizují slavnost na konci školního roku: od nápadu přes plán a rozpočet po realizaci. Na závěr společně vyhodnotí nejen slavnost, ale celé pololetí.",
+    "anotace": "Uspořádáme slavnost na konci školního roku: od nápadu přes plán a rozpočet až po samotnou akci. Na závěr společně zhodnotíme slavnost i celé pololetí.",
     "aktivity": [
       "Nápad a program slavnosti",
       "Plán, rozpočet, rozdělení úkolů",
@@ -427,7 +432,7 @@
     "urovne": "3",
     "sezona": "—",
     "puvod": "K (Pavel; navazuje na nedokončený 32 z 1. pol.)",
-    "anotace": "Jak vzniká firma? Nejstarší děti projdou cestu od problému přes nápad a prototyp k testu na prvních zákaznících a úpravě. Setkají se s podnikateli a zvažují, co jim podnikání přinese a vezme. Bez jarmarku, ten byl v tématu Startup v 1. pololetí.",
+    "anotace": "Jak vzniká firma? Projdeme celou cestu: najdeme problém, vymyslíme řešení, postavíme první verzi a vyzkoušíme ji na prvních zákaznících. Setkáme se s podnikateli a zjistíme, co podnikání dává a co bere.",
     "aktivity": [
       "Problém, který stojí za vyřešení: rozhovory s lidmi",
       "Nápad a prototyp (MVP)",
@@ -444,6 +449,7 @@
         "u": "https://www.novinky.cz/clanek/veda-skoly-skoly-se-mohou-hlasit-do-programu-ktere-pomahaji-studentum-se-vstupem-na-trh-prace-40007284"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Bez jarmarku, ten byl v tématu Startup v 1. pololetí."
   }
 ]

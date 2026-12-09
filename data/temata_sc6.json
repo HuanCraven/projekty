@@ -15,7 +15,7 @@
     "urovne": "2,3",
     "sezona": "J (nátěry, venku)",
     "puvod": "K (Patrik)",
-    "anotace": "Děti se starají o školu jako o společný prostor: najdou, co je rozbité nebo zanedbané, naplánují opravu a udělají ji. Projekt není kurz řemesla (to bylo v 1. pololetí ve Vyrobeno vlastníma rukama), ale služba společnému. Na jaře se pracuje i venku.",
+    "anotace": "Škola je náš společný prostor. Najdeme, co je v ní rozbité nebo zanedbané, naplánujeme opravu a uděláme ji. Možná uspořádáme i opravnu, kam můžou přinést rozbité věci spolužáci a sousedé. Na jaře pracujeme i venku.",
     "aktivity": [
       "Mapa „rozbitých oken“ ve škole: co je zničené, špinavé nebo zanedbané a proč na tom záleží",
       "Plán opravy: co, kdo, s čím, kolik to stojí; domluva se školníkem a vedením",
@@ -36,7 +36,8 @@
         "u": "https://circulareconomy.europa.eu/platform/en/good-practices/lets-fix-czechia-linking-people-repair-needs-repair-shops-and-handymen"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Odlišit od Vyrobeno vlastníma rukama z 1. pololetí: nejde o kurz řemesla, ale o službu společnému."
   },
   {
     "id": 130,
@@ -54,7 +55,7 @@
     "urovne": "1,2,3",
     "sezona": "J (Den Země)",
     "puvod": "K (Eliška), P EKO (Ekohrdinové), Pz udržitelnost",
-    "anotace": "Klima a příroda kolem nás: děti zjistí, jak škola zachází s energií, odpadem a jídlem, a navrhnou a provedou změnu. Projekt jde postupem programu Ekoškola (ekotým, analýza, plán, realizace) a končí kolem Dne Země. Jedna linka vede do SC2: klimatické dezinformace.",
+    "anotace": "Jak naše škola zachází s energií, odpadem a jídlem? Zjistíme to, vybereme, co chceme zlepšit, a změnu opravdu uděláme. Naučíme se také poznat nepravdivé zprávy o klimatu. Projekt končí kolem Dne Země.",
     "aktivity": [
       "Ekotým a analýza školy: odpad, energie, voda, jídlo",
       "Jedno téma do hloubky podle analýzy a plán činností",
@@ -83,7 +84,8 @@
         "u": "https://nova.veronica.cz/wp-content/uploads/2025/12/Sbornik-aktivit-CO2-ligy.pdf"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Postup programu Ekoškola (ekotým, analýza, plán, realizace)."
   },
   {
     "id": 131,
@@ -101,7 +103,7 @@
     "urovne": "1,2,3",
     "sezona": "—",
     "puvod": "K (Eliška), Pz IZS a dárcovství krve",
-    "anotace": "Děti poznávají, kdo potřebuje pomoc a jak se pomáhá: neziskové organizace, sociální služby, dobrovolníci. Projekt jde postupem service learningu: zjistit skutečnou potřebu, pomoci a pak se ohlédnout, co jsme se naučili. Pomoc má být s lidmi, ne pro ně.",
+    "anotace": "Kdo v našem okolí potřebuje pomoc a kdo pomáhá? Poznáme neziskové organizace a dobrovolníky, zeptáme se, co lidé opravdu potřebují, a pak pomůžeme. Na konci se ohlédneme, co jsme se naučili o druhých i o sobě.",
     "aktivity": [
       "Kdo pomáhá v našem okolí: mapa neziskovek a služeb",
       "Návštěva organizace a rozhovor s pracovníky nebo dobrovolníky",
@@ -118,7 +120,8 @@
         "u": "https://europeanvolunteercentre.org/_files/ugd/7b7efb_98f7fd6f08674960b7d99f3eda696774.pdf"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Postup service learningu: skutečná potřeba, pomoc s lidmi (ne pro ně), reflexe."
   },
   {
     "id": 132,
@@ -138,7 +141,7 @@
     "urovne": "1",
     "sezona": "J (15. 4.–13. 5.)",
     "puvod": "K (Jana, Eva), přepracováno 8. 12.",
-    "anotace": "Projekt pro nejmladší o odvaze postavit se zlu. Vychází z knihy Mrkev ho vcucla pod zem (Petr Stančík, 2013), interaktivní pohádky se třemi konci. Děti mluví o tom, co je dobro a zlo, a píšou vlastní příběh, ve kterém čtenář volí, jestli se hrdina zlu postaví.",
+    "anotace": "Přečteme si knihu Mrkev ho vcucla pod zem, pohádku, která má tři různé konce, a budeme si povídat o tom, co je dobro a co zlo. Pak napíšeme vlastní příběh, ve kterém si čtenář vybírá, jestli se hrdina zlu postaví.",
     "aktivity": [
       "Čtení knihy Mrkev ho vcucla pod zem a hádanky za kapitolami",
       "Kruh „co je dobro a co zlo“: příklady ze školy a z pohádek",
@@ -155,7 +158,8 @@
         "u": "https://www.goodreads.com/book/show/27799100"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Kniha: Petr Stančík, Mrkev ho vcucla pod zem (2013), interaktivní pohádka se třemi konci."
   },
   {
     "id": 133,
@@ -173,7 +177,7 @@
     "urovne": "2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Proč často nikdo nepomůže, i když se kolem děje něco špatného? Děti zkoumají odvahu a přihlížení a hrají situace, ve kterých se dá zastat druhého. Divadlo fórum umožní vyzkoušet si různá řešení bezpečně.",
+    "anotace": "Proč často nikdo nepomůže, i když se kolem děje něco špatného? Budeme zkoumat odvahu i to, proč lidé jen přihlížejí, a hrát situace, ve kterých se dá zastat druhého. V divadle si bezpečně vyzkoušíme různá řešení.",
     "aktivity": [
       "Efekt přihlížejícího: proč nikdo nepomůže, když přihlíží hodně lidí (navazuje na klíč 8.2.6.4)",
       "Divadlo fórum o šikaně: scéna skončí špatně, diváci vstupují a hledají řešení",
@@ -212,7 +216,7 @@
     "urovne": "1,2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Etická dílna: děti se rozhodují v dilematech a učí se svá rozhodnutí zdůvodnit. Nejde o správnou odpověď, ale o to, umět přemýšlet o tom, co je správné, a slyšet důvody druhých.",
+    "anotace": "Co je správné? Budeme se rozhodovat v těžkých situacích, kde nejde vybrat jednoduše, a učit se svá rozhodnutí vysvětlit. Nejde o správnou odpověď, ale o to, přemýšlet a slyšet důvody druhých.",
     "aktivity": [
       "Dilemata z dětského světa ve skupinách, ke každému dvě odpovědi a jejich důvody",
       "Filozofie pro děti: otázka a společné hledání v kruhu",
@@ -242,7 +246,7 @@
     "urovne": "1,2",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Každý dělá chyby. Projekt učí, jak chybu přiznat, omluvit se a napravit, co se dá. Děti zkoumají, proč je omluva těžká, co dělá dobrou omluvu a jak se dá vztah opravit.",
+    "anotace": "Každý dělá chyby. Naučíme se chybu přiznat, omluvit se a napravit, co se dá. Zjistíme, proč je omluva těžká, co dělá dobrou omluvu a jak se dá pokažený vztah opravit.",
     "aktivity": [
       "Kruh o jedné skutečné třídní situaci: co se stalo, kdo to odnesl, co to napraví",
       "Co je dobrá omluva: rozbor omluv (od dětí, od firem, od politiků)",
@@ -277,7 +281,7 @@
     "urovne": "3",
     "sezona": "—",
     "puvod": "K (Eliška)",
-    "anotace": "Je všechno, co je legální, také spravedlivé? Nejstarší děti zkoumají rozdíl mezi zákonem a spravedlností, občanskou neposlušnost a co chrání Listina základních práv a svobod. Projekt je bez simulace soudu, ta byla v 1. pololetí v tématu Právo pro život.",
+    "anotace": "Je všechno, co je podle zákona, také spravedlivé? Budeme zkoumat rozdíl mezi zákonem a spravedlností, příběhy lidí, kteří porušili zákon kvůli spravedlnosti, a co nám zaručuje Listina základních práv a svobod. Přijde za námi advokát.",
     "aktivity": [
       "Dilemata legální × legitimní (zákon, který je nespravedlivý)",
       "Občanská neposlušnost: příběhy lidí, kteří porušili zákon kvůli spravedlnosti, a debata",
@@ -294,7 +298,8 @@
         "u": "https://www.cak.cz/assets/advokati_do_skol_2020_va4-kniha_ii_final_1.pdf"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Bez simulace soudu, ta byla v 1. pololetí v tématu Právo pro život."
   },
   {
     "id": 137,
@@ -312,7 +317,7 @@
     "urovne": "2,3",
     "sezona": "—",
     "puvod": "P Diktatury a diktátoři, Dějiny 20. stol.",
-    "anotace": "Jak se lidé stavěli diktaturám a proč většina mlčela? Děti poznávají příběhy odporu z 20. století a ptají se, co by dělaly samy. Projekt se liší od tématu Století extrémů z 1. pololetí: tam šlo o přizpůsobení, tady o ty, kdo se postavili.",
+    "anotace": "Jak se lidé stavěli diktaturám a proč většina mlčela? Poznáme příběhy lidí, kteří se ve 20. století postavili zlu, uděláme rozhovor s pamětníkem a budeme přemýšlet, co bychom dělali my.",
     "aktivity": [
       "Rozhovor s pamětníkem a jeho zpracování (krátká reportáž; inspirace Příběhy našich sousedů)",
       "Paměť národa: příběhy lidí, kteří se postavili",
@@ -337,7 +342,8 @@
         "u": "https://prague.eu/en/objevujte/museum-kampa/"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Odlišit od Století extrémů z 1. pololetí: tam šlo o přizpůsobení, tady o ty, kdo se postavili."
   },
   {
     "id": 138,
@@ -355,7 +361,7 @@
     "urovne": "1,2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Demokracie není samozřejmost a musí se hlídat. Děti zjistí, co dělá volby svobodnými, jak se dá demokracie oslabit a co může udělat obyčejný člověk. Vyzkouší si volby ve třídě s pravidly i bez nich.",
+    "anotace": "Demokracie není samozřejmost a musí se hlídat. Zjistíme, co dělá volby svobodnými, jak se dá demokracie oslabit a co může udělat obyčejný člověk. Vyzkoušíme si volby ve třídě s pravidly i bez nich.",
     "aktivity": [
       "Volby ve třídě: jednou s porušenými pravidly, jednou podle pravidel; co je rozdíl",
       "Co dělá demokracii demokracií: svobodné volby, nezávislé soudy, svobodná média",
@@ -385,7 +391,7 @@
     "urovne": "2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Mají všichni stejná práva? Děti poznávají příběhy lidí, kteří o rovná práva bojovali, a zkoumají, kde nerovnost vidí kolem sebe. Mohou zmapovat přístupnost školy a navrhnout zlepšení.",
+    "anotace": "Mají všichni stejná práva? Poznáme příběhy lidí, kteří o rovná práva bojovali, a budeme hledat, kde je nerovnost kolem nás. Můžeme zjistit, jak se po škole pohybuje člověk na vozíku, a navrhnout zlepšení.",
     "aktivity": [
       "Příběhy lidí, kteří bojovali za rovná práva",
       "Průzkum přístupnosti školy (vozíček, kočárek, nevidomý) a návrh zlepšení",
@@ -420,7 +426,7 @@
     "urovne": "1,2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Kdo mění svět k lepšímu? Děti poznávají lidi a iniciativy, které zlepšují své okolí, a zjišťují, jak začali. Mohou udělat rozhovor se zlepšovatelem z okolí školy a inspirovat se pro vlastní malý čin.",
+    "anotace": "Kdo mění svět k lepšímu? Poznáme lidi, kteří zlepšují své okolí, zjistíme, jak začali, a uděláme rozhovor s někým takovým z okolí školy. Pak zkusíme vlastní malé zlepšení.",
     "aktivity": [
       "Příběhy zlepšovatelů: od známých osobností po lidi z ulice",
       "Rozhovor se zlepšovatelem z okolí (neziskovka, sousedská iniciativa)",
@@ -450,7 +456,7 @@
     "urovne": "1",
     "sezona": "J",
     "puvod": "N",
-    "anotace": "Kdo se postará o ty, kdo se o sebe postarat nemohou: zvířata v útulku, osamělí lidé, příroda v parku? Nejmladší děti hledají v okolí, kde je třeba pomoci, a jednu konkrétní pomoc udělají.",
+    "anotace": "Kdo se postará o ty, kdo se o sebe postarat nemohou: o zvířata v útulku, osamělé lidi, přírodu v parku? Budeme hledat, kde je v okolí potřeba pomoci, a jednu opravdovou pomoc uděláme.",
     "aktivity": [
       "Mapa potřeb v okolí školy: park, útulek, osamělí lidé",
       "Návštěva útulku nebo domova pro seniory",

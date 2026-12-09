@@ -315,3 +315,13 @@ v řádku s počtem a v `title`); pololetí a záložky v jednom řádku, který
 přilepené zůstávají jen filtry, hledání a počet. Na telefonu mají trojročí krátké
 popisky („Trojročí: Vše 1. 2. 3.“). Výsledek: nadpis 62 px, lišta 143 px. Lišta se
 na záložce Návod schovává celá. Nezvoleno: schovávání lišty při posunu dolů.
+
+### Anotace 2. pololetí pro děti (9. 12. 2026)
+
+Matěj: anotace mají jít rovnou použít jako anotace pro děti (cílová skupina, ne styl)
+a nemají obsahovat označení „starší/nejstarší/mladší děti“ — trojročí je uvedené jinde.
+Anotace jsou proto psané v 1. osobě množného čísla („Budeme…, zjistíme…“). Co bylo
+v anotacích pro průvodce (odlišení od 1. pololetí, bezpečnost, ověřit nabídku…), je
+v novém poli `pozn` a na webu v sekci „Poznámka pro průvodce“. Divadelní dílna (3)
+dostala reflexi prožívání: vstup do role a vystoupení z ní (de-roling), herecký deník,
+postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry).

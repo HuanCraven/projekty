@@ -16,7 +16,7 @@
     "urovne": "3",
     "sezona": "—",
     "puvod": "K (Eliška), P Diktatury",
-    "anotace": "Proč se náš mozek nechá tak snadno oklamat a jak toho využívá reklama, sítě nebo propaganda? Děti poznávají kognitivní zkreslení na vlastní kůži a pak je hledají „v divočině“. Projekt navazuje na psychologii a připravuje na téma propagandy.",
+    "anotace": "Proč se náš mozek nechá tak snadno oklamat? Vyzkoušíme na sobě, kde se mozek plete, a pak budeme hledat, jak toho využívá reklama, sociální sítě a propaganda. Naučíme se, jak se tomu bránit.",
     "aktivity": [
       "Pokusy se zkreslením: ukotvení (odhad čísla po náhodném čísle), potvrzovací zkreslení, tlak skupiny",
       "Sbírka zkreslení v divočině: děti hledají příklady v reklamách, titulcích a na sítích a třídí je",
@@ -28,7 +28,8 @@
     "dif2": "—",
     "dif3": "Pojmy a výzkumy (s odkazem na zdroj), rozbor skutečných kampaní, vlastní pokus na spolužácích.",
     "inspirace": [],
-    "loni": ""
+    "loni": "",
+    "pozn": "Navazuje na psychologii (5) a připravuje na téma propagandy (56)."
   },
   {
     "id": 117,
@@ -46,7 +47,7 @@
     "urovne": "2,3",
     "sezona": "—",
     "puvod": "K (Eliška), P Genetika, Chemie života",
-    "anotace": "Proč jsou živé věci takové, jaké jsou? Děti poznávají evoluci a dědičnost jako klíč k tomu, proč máme oči, proč se bojíme, proč si jsou sourozenci podobní. Zjišťují také, jak věda k těmto poznatkům došla.",
+    "anotace": "Proč jsou živé věci takové, jaké jsou? Proč máme oči, proč se bojíme, proč si jsou sourozenci podobní? Poznáme evoluci a dědičnost a zjistíme, jak k tomu vědci došli.",
     "aktivity": [
       "Časová osa vývoje života natažená v měřítku přes chodbu",
       "Přírodní výběr hrou: „ptáci“ sbírají barevné „brouky“ na různém podkladu",
@@ -77,7 +78,7 @@
     "urovne": "2,3",
     "sezona": "J (venku modely)",
     "puvod": "K (Honza), Pz letectví",
-    "anotace": "Fyzika v praxi: proč loď z železa pluje a letadlo se udrží ve vzduchu. Děti stavějí, testují a měří modely lodí a letadel a objevují zákony, které za tím stojí. Na jaře se testuje venku.",
+    "anotace": "Proč železná loď pluje a letadlo se udrží ve vzduchu? Budeme stavět, testovat a měřit modely lodí, letadel a raket a objevovat zákony, které za tím stojí. Na jaře testujeme venku.",
     "aktivity": [
       "Lodě z alobalu: kolik unesou a proč; Archimédův zákon pokusem",
       "Soutěž papírových letadel s měřením doletu a úpravami tvaru",
@@ -107,7 +108,7 @@
     "urovne": "1,2,3",
     "sezona": "—",
     "puvod": "P Dobývání vesmíru",
-    "anotace": "Od atomu přes buňku až po hvězdy: projekt o měřítkách světa. Děti zjišťují, jak malé a jak velké věci jsou, a jak je vědci dokážou zkoumat. Zaměřuje se hlavně na mikrosvět, vesmír je jen konec stupnice (vesmír byl v 1. pololetí).",
+    "anotace": "Jak malý je atom a jak velká je hvězda? Budeme zkoumat svět od nejmenšího po největší, pozorovat mikroskopem a stavět modely v měřítku. Zjistíme, jak vědci zkoumají věci, které nejde vidět.",
     "aktivity": [
       "Film Powers of Ten (Eames 1977, 9 minut) a vlastní „mocniny deseti“ z okolí školy",
       "Mikroskop: buňky cibule, slina, voda z louže",
@@ -128,7 +129,8 @@
         "u": "https://lessonplanet.com/teachers/american-geosciences-institute-earth-science-week-make-your-own-powers-of-ten"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Zaměřit hlavně na mikrosvět; vesmír byl v 1. pololetí (Vesmír: výprava za hranice známého)."
   },
   {
     "id": 120,
@@ -146,7 +148,7 @@
     "urovne": "2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Jak poznat, jestli je něco opravdu dokázané? Děti zkoumají, jak funguje věda, a učí se rozlišit poctivý výzkum od pseudovědy a reklamních tvrzení. Některá tvrzení samy otestují pokusem naslepo.",
+    "anotace": "Jak poznat, jestli je něco opravdu dokázané? Zjistíme, jak funguje věda, a naučíme se rozlišit poctivý výzkum od podvodu a reklamy. Některá tvrzení sami otestujeme pokusem.",
     "aktivity": [
       "Test reklamního tvrzení pokusem naslepo (např. „ochucená voda zlepší soustředění“)",
       "Rozbor tvrzení: kdo to říká, co tím získá, jaký má důkaz",
@@ -177,7 +179,7 @@
     "urovne": "1,2,3",
     "sezona": "—",
     "puvod": "P Dějiny technologií",
-    "anotace": "Lidstvo si vědění předává a staví na objevech předchůdců. Děti zkoumají, jak se poznání sbíralo a předávalo (písmo, knihtisk, internet) a jak vynálezy měnily svět. Napojení na SC7: měním svět technologiemi a objevy.",
+    "anotace": "Lidé si vědění předávají a stavějí na objevech těch, kdo byli před nimi. Zjistíme, jak se vědění sbíralo a předávalo (písmo, knihtisk, internet) a jak vynálezy měnily svět. Zkusíme vymyslet i vlastní vynález.",
     "aktivity": [
       "Časová osa vynálezů a „co by bez nich nešlo“",
       "Dílna středověkého malíře (NG, Klášter sv. Anežky): jak se dělaly barvy a obrazy",
@@ -194,7 +196,8 @@
         "u": "https://goout.net/pl/bilety/skoly-dilna-stredovekeho-malire/udkmb/"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Napojení na SC7: 7.2.3.2 Měním svět technologiemi a objevy."
   },
   {
     "id": 122,
@@ -212,7 +215,7 @@
     "urovne": "2,3",
     "sezona": "—",
     "puvod": "P Nakupujeme a prodáváme",
-    "anotace": "Proč chleba stojí tolik, kolik stojí? Děti zkoumají, jak funguje trh, nabídka a poptávka, a kde trh selhává. Hlavní nástroj je simulace: třídní tržiště a hra na společnou pastvinu.",
+    "anotace": "Proč stojí chleba tolik, kolik stojí? Ve třídě si postavíme tržiště a budeme zkoumat, jak vzniká cena a co se stane, když něčeho je moc nebo málo. Zjistíme také, kde obchod nestačí a o co se musíme starat společně.",
     "aktivity": [
       "Třídní tržiště: mění se množství zboží a děti sledují, co se děje s cenou",
       "Hra na společnou pastvinu: když všichni berou víc, co se stane se společným",
@@ -242,7 +245,7 @@
     "urovne": "3",
     "sezona": "—",
     "puvod": "K (kolegyně, 8. 12.), P Mezinárodní organizace, Sociální geografie",
-    "anotace": "Proč vedou hranice právě tudy a proč se státy přou o území, vodu nebo suroviny? Nejstarší děti zkoumají, jak geografie ovlivňuje moc a životy lidí. Geopolitika má ve ScioCílech úroveň až od 3. trojročí.",
+    "anotace": "Proč vedou hranice právě tudy a proč se státy přou o území, vodu nebo suroviny? Budeme zkoumat mapy a zjišťovat, jak hory, řeky a bohatství země ovlivňují moc států a životy lidí. Vyzkoušíme si i vyjednávání mezi státy.",
     "aktivity": [
       "Hranice na mapě: hledat řeky, hory a suroviny a vysvětlit, proč hranice vede tudy",
       "Hra na vyjednávání států o zdroji (voda, přístav)",
@@ -254,7 +257,8 @@
     "dif2": "—",
     "dif3": "Práce s atlasem a daty, porovnání zdrojů, vyjednávání a debata.",
     "inspirace": [],
-    "loni": ""
+    "loni": "",
+    "pozn": "Geopolitika má ve ScioCílech úroveň až od 3. trojročí."
   },
   {
     "id": 124,
@@ -272,7 +276,7 @@
     "urovne": "2,3",
     "sezona": "—",
     "puvod": "P Vzpoura strojů",
-    "anotace": "Jak bude vypadat svět za 30 let? Děti se učí, jak se dělají předpovědi a scénáře, a odhadují budoucnost svého okolí. Rozlišují, co je pravděpodobné, co možné a co přání.",
+    "anotace": "Jak bude vypadat svět za 30 let? Naučíme se, jak se dělají předpovědi a proč se pletou, a vymyslíme budoucnost naší čtvrti: dobrou, špatnou i tu nejpravděpodobnější. Napíšeme dopis sobě do budoucnosti.",
     "aktivity": [
       "Tři scénáře pro naši čtvrť: dobrý, špatný, nejpravděpodobnější",
       "Jak se předpovídá počasí, populace, technologie a proč se předpovědi pletou",
@@ -302,7 +306,7 @@
     "urovne": "1,2,3",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Každé dítě si vybere jednu věc, která ho zajímá, a pronikne do ní hlouběji. Výsledkem je „kabinet kuriozit“: expozice, kde každý představí svůj exponát a vysvětlí ho ostatním. Projekt učí, jak se o něčem dozvědět víc.",
+    "anotace": "Vyber si jednu věc, která tě zajímá, a zjisti o ní co nejvíc. Z našich objevů postavíme „kabinet kuriozit“, výstavu, kde každý představí svůj exponát a vysvětlí ho ostatním.",
     "aktivity": [
       "Výběr tématu a otázky: co mě zajímá a co o tom chci zjistit",
       "Hledání zdrojů: kniha, odborník, muzeum, internet; jak poznat dobrý zdroj",
@@ -332,7 +336,7 @@
     "urovne": "1,2",
     "sezona": "—",
     "puvod": "N",
-    "anotace": "Proč vidíme, co tam není? Děti zkoumají optické klamy a další triky mozku a zjišťují, že vnímání není kamera, ale výklad. Na konci vyrobí vlastní klam a vysvětlí, proč funguje.",
+    "anotace": "Proč vidíme, co tam není? Budeme zkoumat optické klamy a další triky, které na nás hraje mozek, a zjistíme, že oči nefungují jako fotoaparát. Na konci vyrobíš vlastní klam.",
     "aktivity": [
       "Sbírka klamů: velikost, barva, pohyb, nemožné obrazce",
       "Proč klamy fungují: jak mozek doplňuje, co nevidí",
@@ -364,7 +368,7 @@
     "urovne": "2,3",
     "sezona": "—",
     "puvod": "K (kolegyně: Síla propagandy + Čteme a píšeme), P Diktatury, Dějiny 20. stol.",
-    "anotace": "Jak se vyrábí propaganda a jak funguje cenzura? Děti rozebírají plakáty, zprávy a slogany z minulosti i dneška a samy píšou: komentář, esej, přepis zprávy propagandisticky a zpět. Na konci vznikne vlastní samizdatový sborník.",
+    "anotace": "Jak se vyrábí propaganda a jak funguje cenzura? Budeme rozebírat plakáty, zprávy a hesla z minulosti i dneška a sami psát: komentáře, eseje, zprávy převrácené propagandou a zase zpátky. Na konci vydáme vlastní samizdatový sborník.",
     "aktivity": [
       "Rozbor propagandy: plakáty, předměty, slogany (aktivity JSNS Bedny komunismu)",
       "Newspeak: jak se slova mění, aby zakryla skutečnost",
@@ -408,7 +412,7 @@
     "urovne": "1,2",
     "sezona": "—",
     "puvod": "N (8. 12., doplňuje oblast 2.1; odlišit od 13 Nevěř všemu z 1. pol.)",
-    "anotace": "Je to pravda, výmysl, nebo reklama? Mladší děti se učí jako detektivové ověřovat informace: kdo to říká, odkud to ví, jestli je fotka upravená a jestli něco nechybí. Projekt doplňuje jádro ScioCíle 2 a liší se od tématu Nevěř všemu z 1. pololetí, které bylo o zdrojích pro učení.",
+    "anotace": "Je to pravda, výmysl, nebo reklama? Staneme se detektivy informací: budeme zjišťovat, kdo to říká, odkud to ví, jestli je fotka upravená a jestli něco nechybí. Na konci vydáme vlastní noviny, kde ke každé zprávě patří zdroj.",
     "aktivity": [
       "Detektivní kufřík: otázky, které si položím u každé zprávy (kdo, odkud, proč, co chybí)",
       "Fakt, názor, nebo reklama? Třídění výroků z časopisů a internetu",
@@ -425,6 +429,7 @@
         "u": "https://www.dox.cz/en/programmes-for-teachers"
       }
     ],
-    "loni": ""
+    "loni": "",
+    "pozn": "Doplňuje jádro ScioCíle 2 (oblast 2.1); odlišit od Nevěř všemu z 1. pololetí, které bylo o zdrojích pro učení."
   }
 ]
