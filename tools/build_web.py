@@ -3,7 +3,7 @@
 """Vygeneruje projekty.html – jednostránkový katalog témat s vloženými daty."""
 import json, re
 
-VERSION = "2026.12.08-01"  # při každém buildu zvyš (RRRR.MM.DD-NN)
+VERSION = "2026.12.09-01"  # při každém buildu zvyš (RRRR.MM.DD-NN)
 # Záložka Hlasování na živém webu. False = web je jen katalog k inspiraci
 # (Supabase projekt je od podzimu 2026 pozastavený; hlasování na 2. pololetí
 # se přestavuje na Google Tabulku). True = původní hlasování přes Supabase.
@@ -74,10 +74,20 @@ HTML = """<!DOCTYPE html>
   }
   *{box-sizing:border-box; margin:0; padding:0;}
   body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5;}
-  header{background:#1f4e5f; color:#fff; padding:22px 16px 18px; text-align:center;}
-  header h1{font-size:1.35rem; letter-spacing:.02em;}
-  header p{opacity:.75; font-size:.85rem; margin-top:4px;}
-  .toolbar{position:sticky; top:0; z-index:20; background:#fff; border-bottom:1px solid var(--line); box-shadow:0 3px 12px rgba(0,0,0,.07); padding:10px 12px 12px; display:flex; flex-direction:column; gap:8px;}
+  header{background:#1f4e5f; color:#fff; padding:12px 16px 10px; text-align:center;}
+  header h1{font-size:1.15rem; letter-spacing:.02em;}
+  header p{opacity:.8; font-size:.78rem; margin-top:2px;}
+  @media(max-width:600px){ header{padding:9px 12px 8px;} header h1{font-size:1rem;} }
+  /* Pololetí a záložky: jeden řádek, nelepí se (posune se pryč s nadpisem) */
+  .topnav{display:flex; flex-wrap:wrap; justify-content:center; gap:8px; padding:10px 12px 8px; background:#fff;}
+  .topnav .seg .chip{padding:6px 14px;}
+  .kr{display:none;}
+  @media(max-width:600px){ #trChips .chip{min-width:2.1rem; text-align:center;} }
+  @media(max-width:600px){ .dl{display:none;} .kr{display:inline;} .topnav{gap:6px; padding:8px 6px 6px;} .topnav .seg .chip{padding:6px 9px; font-size:.78rem;} }
+  .sclabel{font-size:.76rem; color:var(--muted); align-self:center; margin-right:2px;}
+  .chip.cislo{min-width:2.1rem; text-align:center; font-weight:700;}
+  .toolbar{position:sticky; top:0; z-index:20; background:#fff; border-bottom:1px solid var(--line); box-shadow:0 3px 12px rgba(0,0,0,.07); padding:8px 12px 8px; display:flex; flex-direction:column; gap:6px;}
+  #count{font-size:.76rem;}
   .seg{display:flex; justify-content:center;}
   .seg .inner{display:inline-flex; border:1px solid var(--line); border-radius:10px; overflow:hidden;}
   .seg .chip{border:none; border-radius:0; padding:7px 18px; font-weight:600; background:#fff;}
@@ -259,28 +269,30 @@ HTML = """<!DOCTYPE html>
 <body>
 <header>
   <h1>Projekty 2026/27 — katalog témat</h1>
-  <p id="hdrSub">1. pololetí · ScioCíle 4, 1, 5 a 8 · 1.–3. trojročí · klepněte na kartu pro detail</p>
+  <p id="hdrSub">1. pololetí · ScioCíle 4, 1, 5 a 8</p>
 </header>
 
-<div class="toolbar">
+<nav class="topnav">
   <div class="seg"><div class="inner" id="polChips">
-    <span class="chip active" data-pol="1">1. pololetí</span>
-    <span class="chip" data-pol="2">2. pololetí (návrh)</span>
+    <span class="chip active" data-pol="1">1.<span class="dl"> pololetí</span><span class="kr"> pol.</span></span>
+    <span class="chip" data-pol="2">2.<span class="dl"> pololetí (návrh)</span><span class="kr"> pol.</span></span>
   </div></div>
   <div class="seg"><div class="inner" id="viewChips">
     <span class="chip active" data-view="temata">Témata</span>
-    <span class="chip" data-view="kameny">Rejstřík kamenů</span>
+    <span class="chip" data-view="kameny">Rejstřík<span class="dl"> kamenů</span></span>
     <span class="chip" data-view="hlas">Hlasování</span>
     <span class="chip" data-view="navod">Návod</span>
   </div></div>
-  <hr class="tooldiv">
+</nav>
+<div class="toolbar" id="toolbar">
   <div class="chips filtry" id="scChips">
   </div>
   <div class="chips filtry" id="trChips">
-    <span class="chip active" data-tr="vse">Všechna trojročí</span>
-    <span class="chip" data-tr="1">Pro 1. trojročí</span>
-    <span class="chip" data-tr="2">Pro 2. trojročí</span>
-    <span class="chip" data-tr="3">Pro 3. trojročí</span>
+    <span class="sclabel kr">Trojročí:</span>
+    <span class="chip active" data-tr="vse"><span class="dl">Všechna trojročí</span><span class="kr">Vše</span></span>
+    <span class="chip" data-tr="1"><span class="dl">Pro 1. trojročí</span><span class="kr">1.</span></span>
+    <span class="chip" data-tr="2"><span class="dl">Pro 2. trojročí</span><span class="kr">2.</span></span>
+    <span class="chip" data-tr="3"><span class="dl">Pro 3. trojročí</span><span class="kr">3.</span></span>
   </div>
   <div class="searchwrap"><input id="search" type="search" placeholder="Hledat v tématech, kamenech, aktivitách…"></div>
   <div id="count"></div>
@@ -291,7 +303,8 @@ HTML = """<!DOCTYPE html>
   <h2>Jak se v katalogu vyznat</h2>
   <p class="lead">Katalog obsahuje __POCET__ projektových témat na 1. pololetí 2026/27
   a __POCET2__ témat na 2. pololetí (ScioCíle 3, 2, 6 a 7). Mezi pololetími přepínáte
-  úplně nahoře. Témata 2. pololetí jsou zatím <b>pracovní návrh</b>, který se kontroluje.
+  tlačítky „1. pololetí“ a „2. pololetí“ nahoře. ScioCíle ve filtru jsou jen čísla,
+  celý název se ukáže v řádku s počtem témat. Témata 2. pololetí jsou zatím <b>pracovní návrh</b>, který se kontroluje.
   Ke každému tématu najdete anotaci, náměty aktivit, napojení na ScioCíle a to,
   jak ho pojmout v různých trojročích. Nemusíte nic instalovat ani se registrovat —
   odkaz si můžete uložit na plochu telefonu.</p>
@@ -420,9 +433,9 @@ const COL = {}; for(const k of Object.keys(SCN)) COL[k]=[`var(--${k.toLowerCase(
 /* Pololetí: pořadí ScioCílů = pořadí bloků, krátké názvy pro filtry. */
 const POL = {
   1:{sc:["SC4","SC1","SC5","SC8"], kratce:{SC4:"SC4 Odolnost",SC1:"SC1 Umím se učit",SC5:"SC5 Vztahy",SC8:"SC8 Život v rukou"},
-     pod:"1. pololetí · ScioCíle 4, 1, 5 a 8 · 1.–3. trojročí · klepněte na kartu pro detail"},
+     pod:"1. pololetí · ScioCíle 4, 1, 5 a 8"},
   2:{sc:["SC3","SC2","SC6","SC7"], kratce:{SC3:"SC3 Vyznám se v sobě",SC2:"SC2 Co si pustím do hlavy",SC6:"SC6 Dobro a zlo",SC7:"SC7 Tvořím budoucnost"},
-     pod:"2. pololetí · ScioCíle 3, 2, 6 a 7 · pracovní návrh ke kontrole · klepněte na kartu pro detail"}};
+     pod:"2. pololetí · ScioCíle 3, 2, 6 a 7 · návrh ke kontrole"}};
 const ZDROJ_TXT = {K:"návrh kolegy", P:"starší projekt na Disku", Pz:"odložený nápad z poznámek", N:"nový návrh"};
 const cis = t => t.cislo || t.id;
 let fPOL = 1;
@@ -458,8 +471,8 @@ function nastavPololeti(p){
   try { localStorage.setItem("pololeti", String(p)); } catch(e) {}
   [...document.getElementById("polChips").children].forEach(ch=>ch.classList.toggle("active", ch.dataset.pol===String(p)));
   document.getElementById("hdrSub").textContent = POL[p].pod;
-  document.getElementById("scChips").innerHTML = `<span class="chip active" data-sc="vse">Vše</span>` +
-    POL[p].sc.map(k=>`<span class="chip" data-sc="${k}">${POL[p].kratce[k]}</span>`).join("");
+  document.getElementById("scChips").innerHTML = `<span class="sclabel">ScioCíl:</span><span class="chip active" data-sc="vse">Vše</span>` +
+    POL[p].sc.map(k=>`<span class="chip cislo" data-sc="${k}" title="${SCN[k]}" aria-label="${SCN[k]}">${k.slice(2)}</span>`).join("");
 }
 
 function renderKam(){
@@ -495,7 +508,7 @@ function renderKam(){
   }
   document.getElementById("kamlist").innerHTML=html;
   const vsech = Object.keys(KAM).filter(c=>POL[fPOL].sc.includes("SC"+c.split(".")[0])).length;
-  count.textContent=`Zobrazeno ${cnt} ze ${vsech} ${fPOL===2?"balíčků":"kamenů"}`;
+  count.textContent=`${fSC!=="vse"?SCN[fSC]+" · ":""}${fSC!=="vse"?"":"Zobrazeno "}${cnt} ze ${vsech} ${fPOL===2?"balíčků":"kamenů"}`;
 }
 function render(){
   document.getElementById("grid").style.display = view==="temata" ? "" : "none";
@@ -508,6 +521,7 @@ function render(){
   document.getElementById("scChips").style.display = bezFiltru ? "none" : "";
   document.querySelector(".searchwrap").style.display = bezFiltru ? "none" : "";
   count.style.display = bezFiltru ? "none" : "";
+  document.getElementById("toolbar").style.display = bezFiltru ? "none" : "";
   if(view==="navod") return;
   if(view==="kameny"){ renderKam(); return; }
   if(view==="hlas"){
@@ -529,7 +543,7 @@ function render(){
       <p>${t.anotace}</p>
       <div class="kam">${(t.pol||1)===2?"Balíčky":"Kameny"}: ${t.vedouci.map(k=>k.split(" ")[0]).join(", ")}${t.vedlejsi.length?" + "+t.vedlejsi.map(k=>k.split(" ")[0]).join(", "):""}</div>
     </div>`;}).join("");
-  count.textContent=`Zobrazeno ${items.length} z ${vPol.length} témat`;
+  count.textContent=`${fSC!=="vse"?SCN[fSC]+" · ":""}${fSC!=="vse"?"":"Zobrazeno "}${items.length} z ${vPol.length} témat`;
 }
 
 const MTIT = {p:"Postoje", z:"Znalosti", s:"Sebeznalosti", d:"Dovednosti"};
@@ -1077,25 +1091,25 @@ async function toggleNavrh(){
 }
 
 document.getElementById("polChips").addEventListener("click",e=>{
-  if(!e.target.dataset.pol) return;
-  nastavPololeti(parseInt(e.target.dataset.pol));
+  const c=e.target.closest("[data-pol]"); if(!c) return;
+  nastavPololeti(parseInt(c.dataset.pol));
   if(view==="hlas" && fPOL===2){ view="temata"; [...document.getElementById("viewChips").children].forEach(ch=>ch.classList.toggle("active",ch.dataset.view==="temata")); }
   render();});
 document.getElementById("scChips").addEventListener("click",e=>{
-  if(!e.target.dataset.sc) return;
-  fSC=e.target.dataset.sc;
-  [...e.currentTarget.children].forEach(ch=>ch.classList.toggle("active",ch===e.target));
+  const c=e.target.closest("[data-sc]"); if(!c) return;
+  fSC=c.dataset.sc;
+  [...e.currentTarget.querySelectorAll("[data-sc]")].forEach(ch=>ch.classList.toggle("active",ch===c));
   render();});
 document.getElementById("trChips").addEventListener("click",e=>{
-  if(!e.target.dataset.tr) return;
-  fTR=e.target.dataset.tr;
-  [...e.currentTarget.children].forEach(ch=>ch.classList.toggle("active",ch===e.target));
+  const c=e.target.closest("[data-tr]"); if(!c) return;
+  fTR=c.dataset.tr;
+  [...e.currentTarget.querySelectorAll("[data-tr]")].forEach(ch=>ch.classList.toggle("active",ch===c));
   render();});
 document.getElementById("search").addEventListener("input",e=>{q=e.target.value; render();});
 document.getElementById("viewChips").addEventListener("click",e=>{
-  if(!e.target.dataset.view) return;
-  view=e.target.dataset.view;
-  [...e.currentTarget.children].forEach(ch=>ch.classList.toggle("active",ch===e.target));
+  const c=e.target.closest("[data-view]"); if(!c) return;
+  view=c.dataset.view;
+  [...e.currentTarget.children].forEach(ch=>ch.classList.toggle("active",ch===c));
   render();});
 /* Kdo přijde poprvé, uvidí návod; při dalších návštěvách rovnou katalog.
    Odkaz přímo na téma (…/#14) má přednost — ten návod nikdy nepřebije. */

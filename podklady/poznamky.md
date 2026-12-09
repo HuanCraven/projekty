@@ -306,3 +306,12 @@ jen nové nevzniknou.
   33 jen 2. a 3. trojročí.
 - Otevřené: vedlejší balíčky navržené u 1, 5, 20, 27; anotace 7, 19, 29, 37 musí jasně
   odlišovat od 1. pololetí; Word a Excel pro 2. pololetí; hlasování na 2. pololetí.
+
+### Kompaktní horní lišta (9. 12. 2026)
+
+Na telefonu (360 px) zabíral nadpis 150 px a přilepená lišta 323 px. Matěj vybral:
+menší nadpis a kratší podtitul; ScioCíle ve filtru jen jako čísla (celý název se ukáže
+v řádku s počtem a v `title`); pololetí a záložky v jednom řádku, který se nelepí;
+přilepené zůstávají jen filtry, hledání a počet. Na telefonu mají trojročí krátké
+popisky („Trojročí: Vše 1. 2. 3.“). Výsledek: nadpis 62 px, lišta 143 px. Lišta se
+na záložce Návod schovává celá. Nezvoleno: schovávání lišty při posunu dolů.
