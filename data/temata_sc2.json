@@ -107,9 +107,11 @@
   "skupina": "SC2",
   "nazev": "Proč letadlo letí a loď pluje",
   "vedouci": [
-   "2.3.3.2 Zákony zachování a nevratnost"
+   "2.3.3.6 Jak funguje věda",
+   "1.1.2.7 Učím se vědeckými metodami"
   ],
   "vedlejsi": [
+   "2.3.3.2 Zákony zachování a nevratnost",
    "2.3.3.4 Kumulativní paměť lidstva",
    "2.3.2.2 Pronikám hlouběji do vybrané oblasti",
    "8.2.1.3 Pracuji s jednotkami",
@@ -142,8 +144,8 @@
   "pozn": "Konkrétní program NTM k letectví a dopravě je potřeba ověřit v aktuální nabídce.",
   "otazka": "Proč železná loď pluje a letadlo se udrží ve vzduchu?",
   "pokrok": [
-   "2. tr.: Na papírovém letadle nebo raketě vysvětlí, proč zpomalí: pohyb se třením o vzduch mění v teplo.",
-   "3. tr.: Popíše na raketě nebo letadle, jak se energie přeměňuje z jedné formy na jinou a nakonec se rozptýlí jako teplo."
+   "2. tr.: Při testu modelu mění jen jednu podmínku, pokus opakuje a při neúspěchu hledá příčinu.",
+   "3. tr.: Zformuluje výzkumnou otázku (např. co ovlivní nosnost lodi), navrhne a provede jednoduchý experiment a výsledek vysvětlí."
   ],
   "reflexe": "Inženýrský deník: u každého kola zapíše „co jsem změnil, co se stalo, proč si to myslím“."
  },

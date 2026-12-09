@@ -370,3 +370,7 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - Otevřené (k rozhodnutí): u témat 14 Tělo v proměně, 18 Proč letadlo letí a 60 Šachy stěžejní balíček nesedí na
   obsah tématu, proto vodítka nepokrývají jeho jádro (dospívání, vztlak, zvládání prohry). Zvážit změnu balíčku.
   Aktivity nepokrývají: obranné mechanismy (5), test publicity (34), algoritmy (45), dědičnost ve hře se zobáky (17).
+- Verze 2026.12.09-08: sekce přejmenovaná na „Co by se dalo sledovat (návrh)“, sbalená, s poznámkou, že jde jen
+  o inspiraci (rozhodnutí Matěje: témata nejsou hotové projekty). Stěžejní balíčky upraveny: 14 → 4.1.1.1 Rozumím
+  svému tělu + 3.3.2.2; 18 → 2.3.3.6 Jak funguje věda + 1.1.2.7 (2.3.3.2 přesunut mezi vedlejší); 60 → 3.1.2.6 +
+  3.1.3.2 Prožívám a reguluji své emoce. Vodítka u těchto témat přepsána podle nových balíčků.

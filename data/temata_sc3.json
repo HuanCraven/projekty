@@ -530,6 +530,7 @@
   "skupina": "SC3",
   "nazev": "Tělo v proměně: dospívání a cyklus",
   "vedouci": [
+   "4.1.1.1 Rozumím svému tělu",
    "3.3.2.2 Přijímám sebe sama"
   ],
   "vedlejsi": [
@@ -564,7 +565,7 @@
   "pozn": "Od 1. 1. 2026 musí mít školní toalety pro dívky starší 9 let menstruační potřeby. Děti můžou zmapovat, jak to funguje u nás. Rozhodnout, zda budou skupiny smíšené, nebo oddělené; rodiče informovat předem.",
   "otazka": "Co se děje s mým tělem v dospívání?",
   "pokrok": [
-   "Vyjmenuje své role (sourozenec, kamarád, žák).",
+   "2. tr.: Vysvětlí, co přináší dospívání, a zná základy reprodukce.",
    "Na obecných příkladech, ne na sobě, rozliší, co člověk na sobě může ovlivnit (péče, chování) a co ne (výška, tempo dospívání)."
   ],
   "reflexe": "Anonymní lístečky: na konci napíše jednu věc, kterou teď ví, a jednu otázku, která mu zůstala. Co na sobě přijímá snadno a co obtížněji, si může zapsat jen pro sebe."
@@ -577,11 +578,11 @@
   "skupina": "SC3",
   "nazev": "Šachy: hra, která učí myslet",
   "vedouci": [
-   "3.1.2.6 Myslím konvergentně"
+   "3.1.2.6 Myslím konvergentně",
+   "3.1.3.2 Prožívám a reguluji své emoce"
   ],
   "vedlejsi": [
-   "3.1.2.3 Pracuji s pozorností a mentální kapacitou",
-   "3.1.3.2 Prožívám a reguluji své emoce"
+   "3.1.2.3 Pracuji s pozorností a mentální kapacitou"
   ],
   "urovne": "1",
   "sezona": "—",
@@ -612,7 +613,8 @@
   "otazka": "Jak přemýšlet dopředu a zvládnout prohru?",
   "pokrok": [
    "Před tahem zváží, co udělá soupeř, a porovná dva možné tahy (co získám, co ztratím).",
-   "Úlohu rozloží na části (kde je král, co je ohrožené)."
+   "Úlohu rozloží na části (kde je král, co je ohrožené).",
+   "Po prohře si dovolí být smutný nebo naštvaný a s pomocí použije jednoduchý způsob, jak se zklidnit (např. dýchání)."
   ]
  }
 ]
