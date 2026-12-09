@@ -3,7 +3,7 @@
 """Vygeneruje projekty.html – jednostránkový katalog témat s vloženými daty."""
 import json, re
 
-VERSION = "2026.12.09-06"  # při každém buildu zvyš (RRRR.MM.DD-NN)
+VERSION = "2026.12.09-07"  # při každém buildu zvyš (RRRR.MM.DD-NN)
 # Záložka Hlasování na živém webu. False = web je jen katalog k inspiraci
 # (Supabase projekt je od podzimu 2026 pozastavený; hlasování na 2. pololetí
 # se přestavuje na Google Tabulku). True = původní hlasování přes Supabase.
@@ -160,6 +160,8 @@ HTML = """<!DOCTYPE html>
   .kdb{background:#f6f8f9; border-left:3px solid var(--accent); border-radius:0 8px 8px 0; padding:8px 12px 10px; margin:2px 0 8px 14px; font-size:.83rem;}
   .kdb b{color:var(--accent);}
   .kdb .urov{margin-bottom:6px;}
+  .otazka{margin:8px 0 12px; padding:8px 12px; border-left:3px solid var(--accent); background:var(--card,#fafafa); font-size:.95rem;}
+  .reflexe{margin:6px 0; font-size:.9rem;}
   .kdb .podklady{margin:8px 0 4px; font-size:.85rem;} .kdb .podklady a{color:var(--accent,inherit);} .kdb .podezrely{color:#9a3412; font-size:.8rem;} body.dark .kdb .podezrely{color:#fdba74;} .kdb .podklady ul{margin:4px 0 0 18px; padding:0;}
   .kdb .weblink{display:inline-block; margin:2px 0 8px; font-size:.82rem; color:var(--accent,inherit);}
   .kdb .weblink small{color:var(--muted);}
@@ -474,7 +476,7 @@ const grid=document.getElementById("grid"), count=document.getElementById("count
 const overlay=document.getElementById("overlay"), detail=document.getElementById("detail");
 
 function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"");}
-function hay(t){return norm([t.nazev,t.anotace,t.vedouci.join(" "),t.vedlejsi.join(" "),t.aktivity.join(" "),(t.znalosti||[]).join(" "),t.puvod||"",(t.inspirace||[]).map(i=>i.t).join(" ")].join(" "));}
+function hay(t){return norm([t.nazev,t.anotace,t.otazka||"",t.vedouci.join(" "),t.vedlejsi.join(" "),t.aktivity.join(" "),(t.znalosti||[]).join(" "),t.puvod||"",(t.inspirace||[]).map(i=>i.t).join(" ")].join(" "));}
 function nastavPololeti(p){
   fPOL = p; fSC = "vse";
   try { localStorage.setItem("pololeti", String(p)); } catch(e) {}
@@ -617,10 +619,11 @@ function openD(id){
     <div class="num">${(t.pol||1)===2?"2. pololetí · ":""}Téma ${cis(t)} · ${SCN[t.skupina]} · ${trt(t.urovne)}</div>
     <h2>${t.nazev}</h2>
     ${t.navrh?`<div class="navrhnote">Pracovní návrh ke kontrole — anotaci, aktivity a diferenciaci připravil Claude, zatím je nikdo nezkontroloval.</div>`:""}
-    <div class="anot">${t.anotace}</div>`;
+    <div class="anot">${t.anotace}</div>${t.otazka?`<div class="otazka"><b>Hlavní otázka:</b> ${t.otazka}</div>`:""}`;
   const kn = (t.pol||1)===2 ? "balíčky" : "kameny";
   h+=sec("Stěžejní "+kn,t.vedouci.map(k=>kamHtml(k,true)).join(""),true);
   h+=sec("Vedlejší "+kn,t.vedlejsi.map(k=>kamHtml(k,false)).join(""));
+  if(t.pokrok&&t.pokrok.length) h+=sec("Jak poznám pokrok",`<ul>${t.pokrok.map(a=>`<li>${a}</li>`).join("")}</ul>${t.reflexe?`<p class="reflexe"><b>Reflexe:</b> ${t.reflexe}</p>`:""}<p class="muted" style="font-size:.8rem">Vodítka vycházejí z úrovní stěžejního balíčku. Jde o pozorovatelné projevy pro formativní hodnocení, ne o kritéria známky.</p>`,true);
   h+=sec("Náměty aktivit",`<ul>${t.aktivity.map(a=>`<li>${a}</li>`).join("")}</ul>`);
   if(t.znalosti&&t.znalosti.length) h+=sec("Tvrdé znalosti — příklady učiva",`<ul>${t.znalosti.map(z=>`<li>${z}</li>`).join("")}</ul>`);
   if(t.didaktika&&t.didaktika.length) h+=sec("Z didaktiky ScioCíle",`<ul>${t.didaktika.map(d=>`<li>${d}</li>`).join("")}</ul>`);

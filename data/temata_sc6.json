@@ -37,7 +37,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Odlišit od tématu Vyrobeno vlastníma rukama z 1. pololetí: nejde o kurz řemesla, ale o péči o společný prostor školy."
+  "pozn": "Odlišit od tématu Vyrobeno vlastníma rukama z 1. pololetí: nejde o kurz řemesla, ale o péči o společný prostor školy.",
+  "otazka": "Co ve škole potřebuje opravit a kdo se o to postará?",
+  "pokrok": [
+   "2. tr.: Najde ve škole zanedbané místo a s ostatními ho opraví nebo zvelebí.",
+   "3. tr.: Vysvětlí teorii rozbitých oken a navrhne pravidlo, jak opravené udržet."
+  ],
+  "reflexe": "Fotky před a po a krátký zápis „co jsme udělali a jak to vydrží“."
  },
  {
   "id": 130,
@@ -85,7 +91,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Postup programu Ekoškola (ekotým, analýza, plán, realizace)."
+  "pozn": "Postup programu Ekoškola (ekotým, analýza, plán, realizace).",
+  "otazka": "Jak naše škola zachází s planetou a co můžeme změnit?",
+  "pokrok": [
+   "1. tr.: Při změně ve škole netřídí odpad a nešetří vodu jen podle pokynu, ale ví, proč to dělá.",
+   "2. tr.: Najde ve svém životním stylu jednu příležitost ke zlepšení a uvede ji v život.",
+   "3. tr.: Vysvětlí, podle jakých kritérií tým změnu vybral a jak snižuje ekologickou stopu."
+  ]
  },
  {
   "id": 131,
@@ -121,7 +133,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Postup service learningu: skutečná potřeba, pomoc s lidmi (ne pro ně), reflexe."
+  "pozn": "Postup service learningu: skutečná potřeba, pomoc s lidmi (ne pro ně), reflexe.",
+  "otazka": "Kdo potřebuje pomoc a jak pomoci tak, aby opravdu pomohla?",
+  "pokrok": [
+   "1. tr.: Než pomůže, zeptá se, jestli o to druhý stojí, a ví, koho přivolat v nouzi.",
+   "2. tr.: Rozliší, jestli druhý potřebuje povzbudit, poradit, nebo prakticky pomoci.",
+   "3. tr.: Vysvětlí efekt přihlížejícího a pozná, kdy je lepší zprostředkovat odbornou pomoc."
+  ]
  },
  {
   "id": 132,
@@ -159,7 +177,12 @@
    }
   ],
   "loni": "",
-  "pozn": "Kniha: Petr Stančík, Mrkev ho vcucla pod zem (2013), interaktivní pohádka se třemi konci."
+  "pozn": "Kniha: Petr Stančík, Mrkev ho vcucla pod zem (2013), interaktivní pohádka se třemi konci.",
+  "otazka": "Co udělám, když se děje něco zlého?",
+  "pokrok": [
+   "Pozná v příběhu i na příkladech ze školy (bez jmen), kdy někdo ubližuje, a řekne, co by mohl udělat.",
+   "Ve vlastním příběhu nebo scénce ukáže, jak se hrdina může zastat: slovně zasáhne, odvede kamaráda pryč nebo přivolá dospělého."
+  ]
  },
  {
   "id": 133,
@@ -198,7 +221,13 @@
     "u": "https://www.dox.cz/en/programmes-for-teachers"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Proč lidé přihlížejí a jak se můžu bezpečně zastat druhého?",
+  "pokrok": [
+   "2. tr.: Rozliší fyzické, slovní a skryté ubližování a vybere bezpečný krok, jak se zastat.",
+   "3. tr.: Vysvětlí efekt přihlížejícího a konformitu a řekne, kdy by zapojil dospělého nebo odbornou pomoc."
+  ],
+  "reflexe": "Po divadle fóra: „Který krok bych si troufl já?“ Odpověď si nechá pro sebe nebo ji řekne průvodci."
  },
  {
   "id": 134,
@@ -242,7 +271,13 @@
     "u": "https://www.clovekvtisni.cz/media/publications/1842/file/p4c_zpra-va_fina-lni--verze1.pdf"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Jak se rozhodnout, co je správné, když to není jednoduché?",
+  "pokrok": [
+   "1. tr.: U dilematu řekne, jak se cítí ten druhý a co by bylo férové pro všechny.",
+   "2. tr.: U dilematu uvede aspoň dva pohledy a důvody pro ně.",
+   "3. tr.: Použije test publicity nebo časového odstupu a vysvětlí, podle čeho se rozhodl."
+  ]
  },
  {
   "id": 135,
@@ -277,7 +312,14 @@
     "u": "https://www.dox.cz/en/programmes-for-teachers"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Jak chybu přiznat, omluvit se a napravit?",
+  "pokrok": [
+   "1. tr.: Ve scénce vysvětlí, co se stalo, bez vymlouvání na druhé a nabídne nápravu.",
+   "2. tr.: Ve scénce pozná výmluvu typu „vždyť se nic nestalo“ a omluví se bez ní.",
+   "Navrhne a udělá konkrétní nápravu, ne jen slova. Vodítka se pozorují ve scénkách, ne na skutečném osobním selhání."
+  ],
+  "reflexe": "Soukromý zápis: „Kdy se mi omluva povedla a co mi ji usnadnilo.“"
  },
  {
   "id": 136,
@@ -313,7 +355,12 @@
    }
   ],
   "loni": "",
-  "pozn": "Bez simulace soudu – ta byla v 1. pololetí v tématu Právo pro život."
+  "pozn": "Bez simulace soudu – ta byla v 1. pololetí v tématu Právo pro život.",
+  "otazka": "Kdy se to, co je legální, liší od toho, co je spravedlivé?",
+  "pokrok": [
+   "Rozliší na příkladech právo, morálku a spravedlnost.",
+   "U dilematu z příběhů občanské neposlušnosti najde legální cestu, jak jednat v souladu se svědomím."
+  ]
  },
  {
   "id": 137,
@@ -357,7 +404,12 @@
    }
   ],
   "loni": "",
-  "pozn": "Odlišit od tématu Století extrémů z 1. pololetí: tam šlo o přizpůsobení, tady o ty, kdo se postavili."
+  "pozn": "Odlišit od tématu Století extrémů z 1. pololetí: tam šlo o přizpůsobení, tady o ty, kdo se postavili.",
+  "otazka": "Proč většina mlčela a co dělali ti, kdo se postavili?",
+  "pokrok": [
+   "2. tr.: Z příběhu pamětníka vysvětlí, proč se lidé ke zlu přidávají nebo mlčí.",
+   "3. tr.: Posoudí rizika různých způsobů odporu a řekne, kde je jeho vlastní hranice, nebo si ji zapíše pro sebe."
+  ]
  },
  {
   "id": 138,
@@ -402,7 +454,12 @@
    }
   ],
   "loni": "",
-  "pozn": "Studentské volby JSNS jsou určené pro žáky od 15 let. Pro nás jsou inspirací, ne hotovým programem."
+  "pozn": "Studentské volby JSNS jsou určené pro žáky od 15 let. Pro nás jsou inspirací, ne hotovým programem.",
+  "otazka": "Co dělá demokracii demokracií a jak se dá oslabit?",
+  "pokrok": [
+   "Po volbách ve třídě vysvětlí, co z voleb udělalo svobodné volby a co je porušilo.",
+   "3. tr.: Pojmenuje znaky demokratického právního státu a pozná situaci, kdy se pravidla ohýbají."
+  ]
  },
  {
   "id": 139,
@@ -437,7 +494,13 @@
     "u": "https://www.dox.cz/en/programmes-for-teachers"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Proč nemají všichni stejné šance a co se s tím dá dělat?",
+  "pokrok": [
+   "2. tr.: Na roli ze hry „krok vpřed“ pojmenuje, jaké výhody mají někteří lidé oproti jiným. Vlastní výhody si může zapsat jen pro sebe.",
+   "3. tr.: Navrhne a zdůvodní konkrétní zlepšení (např. přístupnost školy) a rozliší jednorázovou pomoc od řešení, které odstraňuje příčinu."
+  ],
+  "reflexe": "Po hře „krok vpřed“, kde děti hrají přidělené role, ne samy sebe: co mě na místě mé role v řadě překvapilo."
  },
  {
   "id": 140,
@@ -481,7 +544,13 @@
     "u": "https://www.peopleinneed.net/media/publications/1270/file/active-citizens-final-online-1-.pdf"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Kdo mění svět k lepšímu a jak začít?",
+  "pokrok": [
+   "1. tr.: Řekne, jak může pomoci svým časem nebo darováním věcí, a s třídou vybere a udělá dobrý skutek.",
+   "Vybere si zlepšení, které zvládne, a ověří, jestli bylo prospěšné.",
+   "3. tr.: Zdůvodní, proč je zvolená pomoc efektivní a nenadělá víc škody než užitku."
+  ]
  },
  {
   "id": 141,
@@ -521,6 +590,12 @@
     "u": "https://www.praha1.cz/v-pstrossove-se-opet-sesly-nejmladsi-a-nejstarsi-generace/"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Kdo se o sebe nepostará a jak mu můžeme pomoci?",
+  "pokrok": [
+   "Najde v okolí, kdo nebo co potřebuje pomoc, a řekne proč.",
+   "Pomůže tak, že se nejdřív zeptá nebo zjistí, co je opravdu potřeba."
+  ],
+  "reflexe": "Vyprávění rodičům: co jsme udělali, pro koho a jak jsme poznali, že to pomohlo."
  }
 ]

@@ -360,3 +360,13 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
   metodiky Hostivař mají na webu varování „Podezřelý zdroj … doporučujeme, aby ho průvodce před použitím prověřil“
   s důvodem. Nejzávažnější: „cena morální odvahy“ (autor nedohledatelný, odkaz 404), chybné atribuce, neexistující
   české stránky a překlady — vzorec odpovídá generovanému textu.
+
+## Hlavní otázka, Jak poznám pokrok, reflexe (9. 12. 2026, verze 2026.12.09-07)
+
+- Rozhodnuto (Matěj): přidat body 1 (hlavní otázka), 3 (pozorovatelná vodítka pokroku) a 7 (reflexe, ne všude,
+  může být propojená s vodítky). Pole v JSON: `otazka`, `pokrok` (seznam, předpona trojročí), `reflexe`.
+- Návrh Claude, kontrola nezávislým agentem proti úrovním stěžejního balíčku; opravy převzaty u 39 témat
+  (rozdělení podle trojročí, vodítka jen z textu úrovní, citlivá témata bez nucení ke sdílení).
+- Otevřené (k rozhodnutí): u témat 14 Tělo v proměně, 18 Proč letadlo letí a 60 Šachy stěžejní balíček nesedí na
+  obsah tématu, proto vodítka nepokrývají jeho jádro (dospívání, vztlak, zvládání prohry). Zvážit změnu balíčku.
+  Aktivity nepokrývají: obranné mechanismy (5), test publicity (34), algoritmy (45), dědičnost ve hře se zobáky (17).

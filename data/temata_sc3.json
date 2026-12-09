@@ -38,7 +38,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Bezpečnostní pravidla otužování nechat zkontrolovat lékařem nebo zkušeným otužilcem."
+  "pozn": "Bezpečnostní pravidla otužování nechat zkontrolovat lékařem nebo zkušeným otužilcem.",
+  "otazka": "Jak se dá zvládnout něco nepříjemného?",
+  "pokrok": [
+   "Vede si otužovací deník a s průvodcem zvolí další malý krok.",
+   "Řekne, co mu pomáhalo, když se mu nechtělo, a jaký návyk chce udržet i po projektu."
+  ],
+  "reflexe": "Na konci každého týdne nakreslí „teploměr odvahy“: jak moc se bál a jak moc to zvládl."
  },
  {
   "id": 102,
@@ -87,7 +93,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Galerii vyber podle tabulky „Galerie podle ScioCílů“ v pracovním dokumentu (místa, programy pro školy, termíny výstav)."
+  "pozn": "Galerii vyber podle tabulky „Galerie podle ScioCílů“ v pracovním dokumentu (místa, programy pro školy, termíny výstav).",
+  "otazka": "Co ve mně umění probouzí?",
+  "pokrok": [
+   "1. tr.: Řekne nebo ukáže, jestli mu tvoření přineslo radost nebo úlevu.",
+   "Vybere jedno dílo a popíše, co v něm vyvolává, slovy, pohybem nebo kresbou.",
+   "2. tr.: Řekne, který způsob vyjádření mu sedí, a s podporou ho ukáže ostatním."
+  ]
  },
  {
   "id": 103,
@@ -147,7 +159,12 @@
     "u": "https://dspace.amu.cz/jspui/bitstream/10318/10017/1/1_Bakalarska_prace_Vanova.pdf"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Jak ukázat na jevišti to, co prožívám?",
+  "pokrok": [
+   "Převede vlastní zážitek do scény a rozliší, co chce ukázat veřejně a co si nechá pro sebe.",
+   "Po zkoušce pojmenuje, co v roli prožíval, a řekne, k čemu mu vyjádření bylo."
+  ]
  },
  {
   "id": 105,
@@ -188,7 +205,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Odlišuje se od tématu Mozek z 1. pololetí, které bylo o učení."
+  "pozn": "Odlišuje se od tématu Mozek z 1. pololetí, které bylo o učení.",
+  "otazka": "Jak naše mysl vnímá, rozhoduje a kdy se plete?",
+  "pokrok": [
+   "Vysvětlí jedno kognitivní zkreslení na vlastním pokusu a přizná situaci, kdy se týká i jeho.",
+   "Na modelové situaci rozpozná motivované uvažování nebo racionalizaci a vysvětlí, jak funguje."
+  ],
+  "reflexe": "Ke konci projektu si vybere jeden poznatek o mysli a týden ho zkouší používat v učení. Pak zapíše, jestli to pomohlo."
  },
  {
   "id": 106,
@@ -223,7 +246,14 @@
     "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Co se ve mně děje, když cítím emoci, a co s tím můžu dělat?",
+  "pokrok": [
+   "1. tr.: Pojmenuje emoci, ukáže, kde ji cítí v těle, a odliší ji od toho, co udělal.",
+   "2. tr.: Popíše, co konkrétní emoci spustilo, a rozliší její složky (tělo, myšlenky, chování, prožitek).",
+   "3. tr.: Vysvětlí, co mu běžná emoce signalizuje a k čemu slouží, a pojmenuje podněty, které ji u něj typicky vyvolávají."
+  ],
+  "reflexe": "Deník emocí s otázkou na konci týdne: „Která strategie mi pomohla a kdy?“ Deník si dítě nechává pro sebe a sdílí jen to, co chce."
  },
  {
   "id": 107,
@@ -260,7 +290,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Odlišit od tématu V zajetí obrazovek z 1. pololetí: tady nejde o omezování obrazovek, ale o design aplikací."
+  "pozn": "Odlišit od tématu V zajetí obrazovek z 1. pololetí: tady nejde o omezování obrazovek, ale o design aplikací.",
+  "otazka": "Kdo rozhoduje o mém čase: já, nebo aplikace?",
+  "pokrok": [
+   "2. tr.: Najde v aplikaci prvky, které ho drží u obrazovky, a vysvětlí, proč na něj fungují.",
+   "3. tr.: Vybere a týden zkouší konkrétní strategii proti „ještě jednomu videu“ a vyhodnotí ji."
+  ],
+  "reflexe": "Před a po: týden sleduje, kolikrát sáhne po mobilu a co tomu předcházelo; na konci porovná."
  },
  {
   "id": 109,
@@ -295,7 +331,13 @@
     "u": "https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Jak vymyslet hodně nápadů a vybrat ten nejlepší?",
+  "pokrok": [
+   "1. tr.: Řekne nahlas vlastní nápad při brainstormingu.",
+   "2. tr.: K jednomu problému vymyslí víc řešení a hodnotí je až po fázi sběru.",
+   "3. tr.: Použije techniku (myšlenková mapa, změna perspektivy), sám oddělí vymýšlení od výběru a pojmenuje, co jeho tvořivost blokuje."
+  ]
  },
  {
   "id": 110,
@@ -331,7 +373,13 @@
     "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Kdo jsem a jak se vidím?",
+  "pokrok": [
+   "Popíše své silné stránky a zájmy bez srovnávání s ostatními.",
+   "3. tr.: Porovná, jak se vidí sám a jak ho vidí kamarád, a pojmenuje rozdíl."
+  ],
+  "reflexe": "Text k autoportrétu: „Co o mně obraz říká a co neřekne.“ Sdílí jen to, co chce."
  },
  {
   "id": 111,
@@ -376,7 +424,12 @@
    }
   ],
   "loni": "",
-  "pozn": "Dotazník VIA pro mládež je zdarma, ale dítě mladší 13 let (v EU 16 let) musí zaregistrovat dospělý a český překlad se teprve ověřuje. Jednodušší je pracovat s kartami silných stránek bez registrace."
+  "pozn": "Dotazník VIA pro mládež je zdarma, ale dítě mladší 13 let (v EU 16 let) musí zaregistrovat dospělý a český překlad se teprve ověřuje. Jednodušší je pracovat s kartami silných stránek bez registrace.",
+  "otazka": "Na čem mi opravdu záleží?",
+  "pokrok": [
+   "2. tr.: Na hodnotové aukci nebo na postavě z příběhu ukáže, jak se hodnoty projevují v chování. Vlastní žebříček si sestaví pro sebe a ukazovat ho nemusí.",
+   "3. tr.: Na dilematu (pravda × kamarádství) nebo na postavě popíše napětí mezi dvěma hodnotami a vysvětlí, že různí lidé je řadí jinak. Vlastní příklad uvede, jen když chce."
+  ]
  },
  {
   "id": 112,
@@ -412,7 +465,12 @@
    }
   ],
   "loni": "",
-  "pozn": "Nabídku programů v místech různých náboženství je potřeba ověřit."
+  "pozn": "Nabídku programů v místech různých náboženství je potřeba ověřit.",
+  "otazka": "Jak lidé odpovídají na velké otázky?",
+  "pokrok": [
+   "Porovná, jak na stejnou otázku odpovídají dva mýty nebo náboženství.",
+   "Formuluje vlastní velkou otázku a v kruhu ji s ostatními zkoumá."
+  ]
  },
  {
   "id": 113,
@@ -457,7 +515,12 @@
    }
   ],
   "loni": "",
-  "pozn": "Deník tří dobrých věcí vychází z cvičení Seligmana a kol. (2005). Replikace ukazuje, že účinek může být skromnější, než se původně uvádělo. Je to příjemný zvyk, ne terapie."
+  "pozn": "Deník tří dobrých věcí vychází z cvičení Seligmana a kol. (2005). Replikace ukazuje, že účinek může být skromnější, než se původně uvádělo. Je to příjemný zvyk, ne terapie.",
+  "otazka": "Co mi dělá radost a jak si ji přinést do obyčejného dne?",
+  "pokrok": [
+   "1. tr.: Vyjmenuje víc věcí, které mu dělají radost, a s podporou si na jednu najde čas.",
+   "2. tr.: Uvede i činnosti, které dělají radost jiným lidem, samostatně si jednu radostnou činnost zařadí do týdne a řekne, co mu přinesla."
+  ]
  },
  {
   "id": 114,
@@ -498,7 +561,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Od 1. 1. 2026 musí mít školní toalety pro dívky starší 9 let menstruační potřeby. Děti můžou zmapovat, jak to funguje u nás. Rozhodnout, zda budou skupiny smíšené, nebo oddělené; rodiče informovat předem."
+  "pozn": "Od 1. 1. 2026 musí mít školní toalety pro dívky starší 9 let menstruační potřeby. Děti můžou zmapovat, jak to funguje u nás. Rozhodnout, zda budou skupiny smíšené, nebo oddělené; rodiče informovat předem.",
+  "otazka": "Co se děje s mým tělem v dospívání?",
+  "pokrok": [
+   "Vyjmenuje své role (sourozenec, kamarád, žák).",
+   "Na obecných příkladech, ne na sobě, rozliší, co člověk na sobě může ovlivnit (péče, chování) a co ne (výška, tempo dospívání)."
+  ],
+  "reflexe": "Anonymní lístečky: na konci napíše jednu věc, kterou teď ví, a jednu otázku, která mu zůstala. Co na sobě přijímá snadno a co obtížněji, si může zapsat jen pro sebe."
  },
  {
   "id": 160,
@@ -539,6 +608,11 @@
    }
   ],
   "loni": "",
-  "pozn": "Velký pokus v Anglii nepotvrdil, že šachy zlepšují matematiku. Téma proto obhajovat cíli SC3 (plánování, soustředění, zvládání prohry)."
+  "pozn": "Velký pokus v Anglii nepotvrdil, že šachy zlepšují matematiku. Téma proto obhajovat cíli SC3 (plánování, soustředění, zvládání prohry).",
+  "otazka": "Jak přemýšlet dopředu a zvládnout prohru?",
+  "pokrok": [
+   "Před tahem zváží, co udělá soupeř, a porovná dva možné tahy (co získám, co ztratím).",
+   "Úlohu rozloží na části (kde je král, co je ohrožené)."
+  ]
  }
 ]

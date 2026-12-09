@@ -43,7 +43,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Navazuje na psychologii (5) a připravuje na téma propagandy (56)."
+  "pozn": "Navazuje na psychologii (5) a připravuje na téma propagandy (56).",
+  "otazka": "Proč se můj mozek nechá oklamat a jak se tomu bránit?",
+  "pokrok": [
+   "Pojmenuje u konkrétní reklamy, titulku nebo příspěvku manipulativní techniku (strach, naléhavost, „všichni to dělají“) a vysvětlí, na co působí.",
+   "Popíše jednu manipulaci, které má tendenci podléhat, a postup, který si při podezření zvolí (odstup, ověření)."
+  ],
+  "reflexe": "Deník „kde mě to dostalo“: jednou týdně zapíše situaci, kdy ho něco ovlivnilo, a co by příště udělal jinak. Deník nemusí nikomu ukazovat."
  },
  {
   "id": 117,
@@ -86,7 +92,12 @@
     "u": "https://ucmp.berkeley.edu/education/lessons/birdbeaks/birdbeaks.html"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Proč jsou živé organismy takové, jaké jsou?",
+  "pokrok": [
+   "2. tr.: Na příkladu vysvětlí, proč víc potomků zanechají jedinci lépe přizpůsobení prostředí.",
+   "3. tr.: Vyjmenuje tři podmínky přírodního výběru (proměnlivost, dědičnost, rozdílné rozmnožování) a použije je na výsledky hry na přírodní výběr (v souboji zobáků doplnit předávání zobáku „potomkům“)."
+  ]
  },
  {
   "id": 118,
@@ -128,7 +139,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Konkrétní program NTM k letectví a dopravě je potřeba ověřit v aktuální nabídce."
+  "pozn": "Konkrétní program NTM k letectví a dopravě je potřeba ověřit v aktuální nabídce.",
+  "otazka": "Proč železná loď pluje a letadlo se udrží ve vzduchu?",
+  "pokrok": [
+   "2. tr.: Na papírovém letadle nebo raketě vysvětlí, proč zpomalí: pohyb se třením o vzduch mění v teplo.",
+   "3. tr.: Popíše na raketě nebo letadle, jak se energie přeměňuje z jedné formy na jinou a nakonec se rozptýlí jako teplo."
+  ],
+  "reflexe": "Inženýrský deník: u každého kola zapíše „co jsem změnil, co se stalo, proč si to myslím“."
  },
  {
   "id": 119,
@@ -168,7 +185,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Zaměřit se hlavně na mikrosvět. Vesmír byl v 1. pololetí (Vesmír: výprava za hranice známého)."
+  "pozn": "Zaměřit se hlavně na mikrosvět. Vesmír byl v 1. pololetí (Vesmír: výprava za hranice známého).",
+  "otazka": "Jak malé je to nejmenší a jak velké to největší a jak to víme?",
+  "pokrok": [
+   "1. tr.: Seřadí předměty od nejmenšího po největší a uvede příklad něčeho, co pouhým okem nevidíme.",
+   "2. tr.: Porovná velikosti nebo vzdálenosti podle řádů (mocniny deseti) a na modelu ukáže, že objem roste rychleji než povrch.",
+   "3. tr.: Zorientuje se na své ose „mocnin deseti“ v řádech velikostí i dob a vysvětlí škálování na příkladu."
+  ]
  },
  {
   "id": 120,
@@ -211,7 +234,13 @@
     "u": "https://www.sisyfos.cz/data/documents/2/17/1608_zpravodaj.pdf"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Jak poznám, že je něco opravdu dokázané?",
+  "pokrok": [
+   "2. tr.: Navrhne pokus, kde se mění jen jedna podmínka, a vysvětlí, proč se pokus opakuje.",
+   "3. tr.: Rozliší souvislost od příčiny na příkladu z reklamy a vysvětlí, k čemu je kontrolní skupina."
+  ],
+  "reflexe": "Na konci porovná, čemu věřil na začátku a čemu teď, a čím ho to přesvědčilo."
  },
  {
   "id": 121,
@@ -248,7 +277,14 @@
    }
   ],
   "loni": "",
-  "pozn": "Napojení na SC7: 7.2.3.2 Měním svět technologiemi a objevy."
+  "pozn": "Napojení na SC7: 7.2.3.2 Měním svět technologiemi a objevy.",
+  "otazka": "Jak se lidstvo naučilo to, co dnes umí?",
+  "pokrok": [
+   "1. tr.: Na tiché poště nebo na příkladu řemesla vysvětlí, že se dovednost předává z generace na generaci a bez předání se zapomene.",
+   "2. tr.: Vysvětlí, kolik lidí a generací stojí za výrobou obyčejné věci (tužka, chleba).",
+   "3. tr.: Ukáže, že věci rozumí méně, než si myslel (zkouška „vysvětli, jak funguje zip“), a vyjmenuje nosiče paměti lidstva."
+  ],
+  "reflexe": "Před a po: „jak funguje …“ napíše na začátku a na konci a porovná, co se změnilo."
  },
  {
   "id": 122,
@@ -292,7 +328,12 @@
     "u": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/o-penezich-na-rovinu-jubilejni-10-rocnik-global-mo-63826"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Proč stojí věci tolik, kolik stojí?",
+  "pokrok": [
+   "2. tr.: Z třídního tržiště vysvětlí, co se stalo s cenou, když zboží přibylo nebo ubylo.",
+   "3. tr.: Popíše na příkladu nabídku, poptávku a externalitu a navrhne pravidlo pro společný zdroj ze hry na pastvinu."
+  ]
  },
  {
   "id": 123,
@@ -336,7 +377,12 @@
    }
   ],
   "loni": "",
-  "pozn": "Geopolitika má ve ScioCílech úroveň až od 3. trojročí."
+  "pozn": "Geopolitika má ve ScioCílech úroveň až od 3. trojročí.",
+  "otazka": "Proč vedou hranice právě tudy a proč se o ně státy přou?",
+  "pokrok": [
+   "Na mapě vysvětlí, jak poloha, zdroje a poměr sil ovlivňují jednání vybraného státu.",
+   "Ve hře na vyjednávání vysvětlí, proč nad státy nestojí žádný „rozhodčí“, který by vynutil pravidla, a co z toho plyne pro jejich jednání."
+  ]
  },
  {
   "id": 124,
@@ -380,7 +426,13 @@
     "u": "https://www.edutopia.org/article/helping-students-develop-futures-literacy"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Jak může vypadat svět za 30 let a jak to poznáme?",
+  "pokrok": [
+   "2. tr.: Rozliší předpověď, scénář a spekulaci a ke změně ve čtvrti vymyslí aspoň tři možné vývoje.",
+   "3. tr.: Formuluje předpověď, kterou jde později ověřit, a u cizí předpovědi pozná přehnanou jistotu nebo strašení."
+  ],
+  "reflexe": "Dopis sobě: na konci si zapíše jednu svou předpověď a datum, kdy ji zkontroluje."
  },
  {
   "id": 126,
@@ -420,7 +472,12 @@
     "u": "https://www.edutopia.org/article/using-genius-hour-projects-help-students-find-meaning/"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Co mě zajímá natolik, že tomu chci rozumět do hloubky?",
+  "pokrok": [
+   "Udrží jedno téma po celý projekt a ukáže, v čem se zlepšil; 3. tr. navíc posoudí, jak daleko se dostal.",
+   "3. tr.: Ukáže, které zdroje použil, a zdůvodní, proč jsou kvalitní."
+  ]
  },
  {
   "id": 127,
@@ -463,7 +520,13 @@
     "u": "https://www.npr.org/2025/07/30/1256429522/brain-magic-illusion-of-the-year-vision"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Proč vidíme, co tam není?",
+  "pokrok": [
+   "1. tr.: Na příkladu z pohádky nebo ze třídy pozná, že někdo viděl věc tak, jak ji chtěl vidět.",
+   "2. tr.: Předvede klam, vysvětlí, jakou zkratkou si mozek ulehčuje práci, a na příkladu rozpozná stádový efekt nebo konfirmační zkreslení."
+  ],
+  "reflexe": "U výstavy klamů nechá diváky hádat a zapíše si, kolik se jich nechalo oklamat a čím to podle něj bylo."
  },
  {
   "id": 156,
@@ -508,7 +571,12 @@
     "u": "https://jsns.cz/nove/lekce/propaganda_v_popularni_hudbe/aktivita_propaganda-v-popularni-hudbe_03_propaganda-v-kostce.pdf"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Jak se vyrábí propaganda a jak se jí bránit slovem?",
+  "pokrok": [
+   "2. tr.: U zprávy nebo plakátu pozná, čím chce vyvolat silnou emoci, a zeptá se, proč se k němu dostala.",
+   "3. tr.: U propagandistického i současného sdělení vysvětlí, kdo rozhodl o jeho výběru a dosahu (redakce, cenzor, algoritmus), a zdůvodní, proč dosah není důkazem pravdivosti."
+  ]
  },
  {
   "id": 162,
@@ -545,6 +613,11 @@
    }
   ],
   "loni": "",
-  "pozn": "Doplňuje jádro ScioCíle 2 (oblast 2.1). Odlišit od tématu Nevěř všemu z 1. pololetí, které bylo o zdrojích pro učení."
+  "pozn": "Doplňuje jádro ScioCíle 2 (oblast 2.1). Odlišit od tématu Nevěř všemu z 1. pololetí, které bylo o zdrojích pro učení.",
+  "otazka": "Je to pravda, výmysl, nebo reklama?",
+  "pokrok": [
+   "1. tr.: Na příkladu ukáže, že fotka může být upravená, a informaci si ověří v knize nebo u dospělého.",
+   "2. tr.: Pozná citát nebo záběr vytržený ze souvislostí a ke každé zprávě v novinách dohledá a uvede zdroj."
+  ]
  }
 ]

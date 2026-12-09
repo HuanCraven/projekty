@@ -43,7 +43,12 @@
     "u": "https://www.kudyznudy.cz/aktivity/poutni-stezka-via-sacra"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Jak naplánovat cestu, kterou ujdeme sami?",
+  "pokrok": [
+   "Sestaví plán s trasou, rozpočtem a rolemi a odhadne potřebné zdroje.",
+   "Doplní plán o priority a milníky (co musí být hotové kdy) a u varianty trasy posoudí, zda se vyplatí a jaká má rizika."
+  ]
  },
  {
   "id": 143,
@@ -84,7 +89,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Od Expedice z 1. pololetí se liší tím, že výpravu řídí děti. Jarním cílem jsou zatím Mariánskohorské boudy."
+  "pozn": "Od Expedice z 1. pololetí se liší tím, že výpravu řídí děti. Jarním cílem jsou zatím Mariánskohorské boudy.",
+  "otazka": "Jak řídit výpravu, když se něco pokazí?",
+  "pokrok": [
+   "Hlídá, jak daleko je tým s plánem, a při nečekané situaci navrhne úpravu.",
+   "Předem promyslí, co se může pokazit, a má záložní řešení."
+  ],
+  "reflexe": "Denní porada: jedna věc, co šla dobře, jedna překážka a co s ní uděláme zítra."
  },
  {
   "id": 144,
@@ -125,7 +136,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Malý školní participativní rozpočet vyžaduje souhlas vedení a peníze."
+  "pozn": "Malý školní participativní rozpočet vyžaduje souhlas vedení a peníze.",
+  "otazka": "Co by se ve škole dalo zlepšit a jak to opravdu uskutečnit?",
+  "pokrok": [
+   "1. tr.: Najde a popíše jednoduchý problém ve škole a s pomocí rozliší, co může ovlivnit.",
+   "2. tr.: Zjistí od spolužáků, co potřebují, a pojmenuje, čeho chce dosáhnout.",
+   "3. tr.: Při zjišťování potřeb počítá se zkreslením odpovědí a vybere příležitost podle svých silných stránek a limitů."
+  ]
  },
  {
   "id": 145,
@@ -165,7 +182,12 @@
     "u": "https://www.jsns.cz/nove/projekty/kdo-jiny/kdo-jiny-projektovy-manual-pro-mv.pdf"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Co lidi opravdu přesvědčí?",
+  "pokrok": [
+   "2. tr.: Připraví sdělení pro konkrétní cílovou skupinu a opře ho o věcné argumenty.",
+   "3. tr.: Zvolí formu a kanál podle publika a vysvětlí, jak algoritmus sítě ovlivní, komu se sdělení zobrazí."
+  ]
  },
  {
   "id": 146,
@@ -205,7 +227,12 @@
    }
   ],
   "loni": "",
-  "pozn": "Může převzít galerijní část z tématu 2."
+  "pozn": "Může převzít galerijní část z tématu 2.",
+  "otazka": "Jak může umění změnit to, jak se lidé dívají na svět?",
+  "pokrok": [
+   "Vybere téma, zpracuje ho uměleckou formou a představí ho ostatním.",
+   "3. tr.: Vysvětlí, jakými prostředky dílo působí na diváky, a ověří to v rozhovoru s nimi."
+  ]
  },
  {
   "id": 147,
@@ -246,7 +273,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Podle přehledu EEF vrstevnické doučování přináší v průměru zhruba půl roku pokroku navíc. Nejlépe funguje při procvičování a když se doučující děti předem připraví."
+  "pozn": "Podle přehledu EEF vrstevnické doučování přináší v průměru zhruba půl roku pokroku navíc. Nejlépe funguje při procvičování a když se doučující děti předem připraví.",
+  "otazka": "Jak naučit druhé něco, co sám vím?",
+  "pokrok": [
+   "1. tr.: S pomocí dospělého vysvětlí spolužákovi, co umí, s příkladem nebo obrázkem, a ověří, že porozuměl.",
+   "2. tr.: Vysvětlí téma tak, aby mu porozuměl i ten, kdo o něm nic neví, a nezkreslí ho.",
+   "3. tr.: Naplánuje krátkou lekci s cílem a postupem a nechá publiku prostor pro vlastní úsudek."
+  ]
  },
  {
   "id": 148,
@@ -282,7 +315,12 @@
    }
   ],
   "loni": "",
-  "pozn": "Hlasovat v participativním rozpočtu mohou lidé od 15 let; děti návrh připraví a představí."
+  "pozn": "Hlasovat v participativním rozpočtu mohou lidé od 15 let; děti návrh připraví a představí.",
+  "otazka": "Kde se rozhoduje o tom, co se děje kolem nás?",
+  "pokrok": [
+   "2. tr.: Zjistí, kdo o věci ve škole nebo v obci rozhoduje, a podle toho zvolí postup.",
+   "3. tr.: Dostane vlastní návrh k těm, kdo rozhodují (petice, participativní rozpočet)."
+  ]
  },
  {
   "id": 149,
@@ -322,7 +360,14 @@
     "u": "https://www.csicr.cz/html/TZ_participace_zaku/resources/_pdfs_/a7e5307b3457d670083ee779dcb54818_19.pdf"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Podle čeho poznat dobré pravidlo?",
+  "pokrok": [
+   "1. tr.: Řekne, které pravidlo mu připadá nespravedlivé, a s pomocí navrhne jednoduché nové.",
+   "2. tr.: Vysvětlí, co dělá pravidlo jasným, spravedlivým a dodržitelným.",
+   "Po dvoutýdenním testu řekne, co pravidlo změnilo a co by upravil."
+  ],
+  "reflexe": "Hlasování palcem před a po testu: „Funguje pravidlo?“ a krátké zdůvodnění."
  },
  {
   "id": 150,
@@ -365,7 +410,12 @@
     "u": "https://pages.ucsd.edu/~mckenzie/Nudge%20Intro%20Ch1.pdf"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Jak změnit chování lidí bez zákazů?",
+  "pokrok": [
+   "2. tr.: Pozoruje, jak se lidé skutečně chovají, a navrhne úpravu prostředí místo přemlouvání.",
+   "3. tr.: Změří účinek šťouchnutí před a po a rozliší šťouchnutí v zájmu lidí od manipulace."
+  ]
  },
  {
   "id": 152,
@@ -411,7 +461,13 @@
    }
   ],
   "loni": "",
-  "pozn": "Navazuje na téma 24 Svět za 30 let."
+  "pozn": "Navazuje na téma 24 Svět za 30 let.",
+  "otazka": "Jakou čtvrť chceme za 30 let?",
+  "pokrok": [
+   "Popíše, co se mu ve čtvrti líbí a co ne, a z toho vytvoří vizi.",
+   "2. tr.: Z mapy pocitů pojmenuje, co ho na budoucnosti čtvrti děsí a co mu dává naději.",
+   "3. tr.: Pojmenuje, které hodnoty utvářely jeho návrh, a nespokojenost z procházky převede v konkrétní pozitivní vizi."
+  ]
  },
  {
   "id": 153,
@@ -451,7 +507,13 @@
     "u": "https://www.psl.cz/"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Co dělá z party dobrý tým?",
+  "pokrok": [
+   "1. tr.: Převezme úkol, dotáhne ho a řekne, co umí jiný člen týmu.",
+   "2. tr.: Domluví se, kdo co udělá, průběžně to ladí a vyzkouší jinou roli.",
+   "3. tr.: Řekne, která role mu vyhovuje a proč, a ohlídá, na co jeho práce navazuje."
+  ]
  },
  {
   "id": 154,
@@ -492,7 +554,12 @@
     "u": "https://www.jsns.cz/nove/projekty/kdo-jiny/kdo-jiny-projektovy-manual-pro-mv.pdf"
    }
   ],
-  "loni": ""
+  "loni": "",
+  "otazka": "Jak dotáhnout velkou akci do konce a poučit se z ní?",
+  "pokrok": [
+   "2. tr.: Otevřeně řekne, co se nepovedlo a na co je pyšný.",
+   "3. tr.: Porovná výsledek s cílem a sepíše poučení a poděkování zapojeným."
+  ]
  },
  {
   "id": 161,
@@ -530,6 +597,11 @@
    }
   ],
   "loni": "",
-  "pozn": "Bez jarmarku, ten byl v tématu Startup v 1. pololetí."
+  "pozn": "Bez jarmarku, ten byl v tématu Startup v 1. pololetí.",
+  "otazka": "Jak z nápadu vzniká firma?",
+  "pokrok": [
+   "Vyzkouší nápad nanečisto na prvních zákaznících a podle reakcí ho upraví.",
+   "Řekne si o zpětnou vazbu dřív, než je nápad hotový, a vybere vhodný prototyp."
+  ]
  }
 ]
