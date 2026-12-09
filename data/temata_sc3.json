@@ -16,7 +16,7 @@
   "urovne": "1",
   "sezona": "Z (nejpozději únor)",
   "puvod": "K (Pavel; s otužilkyní, mimo květen), P Expedice",
-  "anotace": "Zvládneš něco nepříjemného? Pět zimních týdnů budeme zkoušet, že to jde, když na to jdeme postupně a každý den. Nejde o to, kdo vydrží víc. Chceme se naučit něco vydržet a udělat si z toho zvyk. Začneme vzduchem a sprchou. Ledová voda přijde až na konci, a jen s někým, kdo otužování rozumí.",
+  "anotace": "Zvládneš něco nepříjemného? Pět zimních týdnů si budeme ověřovat, že to jde, když na to jdeme postupně a každý den. Nejde o to, kdo vydrží víc. Chceme se naučit něco vydržet a udělat si z toho zvyk. Začneme vzduchem a sprchou. Ledová voda přijde až na konci, a jen s někým, kdo otužování rozumí.",
   "aktivity": [
    "Otužovací deník: každý den zapsat, co jsem dělal, jak dlouho a jak mi bylo předtím a potom (škála smajlíků nebo čísla)",
    "Postupný plán: vzduchové koupele, studená voda na ruce a nohy, sprcha a nakonec dobrovolně venkovní voda s otužilkyní nebo otužilcem",
@@ -71,7 +71,7 @@
    "Galerie emocí: děti přinesou obrázek nebo fotografii, která v nich vyvolává radost, smutek nebo klid, a vysvětlí proč",
    "Malá výstava ve škole s popisky od dětí a s provázením pro rodiče nebo mladší"
   ],
-  "dif1": "Krátké návštěvy (do hodiny), dívání formou hry (najdi na obraze, co je modré a kdo je smutný), tvorba rukama.",
+  "dif1": "Krátké návštěvy (do hodiny), hravé dívání (najdi na obraze, co je modré a kdo je smutný), tvorba rukama.",
   "dif2": "Rozhovor nad dílem v kruhu, vlastní popisky a provázení, srovnání dvou děl na stejné téma.",
   "dif3": "—",
   "inspirace": [
@@ -97,7 +97,7 @@
   "otazka": "Co ve mně umění probouzí?",
   "pokrok": [
    "1. tr.: Řekne nebo ukáže, jestli mu tvoření přineslo radost nebo úlevu.",
-   "Vybere jedno dílo a popíše, co v něm vyvolává, slovy, pohybem nebo kresbou.",
+   "Vybere jedno dílo a slovy, pohybem nebo kresbou popíše, co v něm vyvolává.",
    "2. tr.: Řekne, který způsob vyjádření mu sedí, a s podporou ho ukáže ostatním."
   ]
  },
@@ -187,7 +187,7 @@
   "puvod": "K (Eliška), P Programování mysli",
   "anotace": "Jak naše mysl vnímá, rozhoduje a pamatuje si? A kdy se plete? Vyzkoušíme si na sobě jednoduché psychologické pokusy a navrhneme vlastní malý výzkum na spolužácích. Zjistíme, jak pracují psychologové a co se dá a nedá výzkumem dokázat.",
   "aktivity": [
-   "Pokusy na sobě: pozornost (kolik toho přehlédneme), paměť (kolik slov si zapamatuju a proč), rozhodování pod tlakem času",
+   "Pokusy na sobě: pozornost (kolik toho přehlédneme), paměť (kolik slov si zapamatuju a proč), rozhodování v časovém tlaku",
    "Jak se dělá psychologický výzkum: otázka, hypotéza, etická pravidla (anonymita, souhlas)",
    "Vlastní malý výzkum na spolužácích a poctivé vyhodnocení, včetně toho, co výzkum dokázat nemůže",
    "Jak mysl ovlivňují emoce, spánek a hlad: deník a hledání souvislostí",
@@ -211,7 +211,7 @@
    "Vysvětlí jedno kognitivní zkreslení na vlastním pokusu a přizná situaci, kdy se týká i jeho.",
    "Na modelové situaci rozpozná motivované uvažování nebo racionalizaci a vysvětlí, jak funguje."
   ],
-  "reflexe": "Ke konci projektu si vybere jeden poznatek o mysli a týden ho zkouší používat v učení. Pak zapíše, jestli to pomohlo."
+  "reflexe": "Ke konci projektu si vybere jeden poznatek o mysli a týden ho zkouší používat při učení. Pak zapíše, jestli to pomohlo."
  },
  {
   "id": 106,
@@ -251,7 +251,7 @@
   "pokrok": [
    "1. tr.: Pojmenuje emoci, ukáže, kde ji cítí v těle, a odliší ji od toho, co udělal.",
    "2. tr.: Popíše, co konkrétní emoci spustilo, a rozliší její složky (tělo, myšlenky, chování, prožitek).",
-   "3. tr.: Vysvětlí, co mu běžná emoce signalizuje a k čemu slouží, a pojmenuje podněty, které ji u něj typicky vyvolávají."
+   "3. tr.: Vysvětlí, co mu běžná emoce signalizuje a k čemu slouží, a pojmenuje, co ji u něj obvykle spouští."
   ],
   "reflexe": "Deník emocí s otázkou na konci týdne: „Která strategie mi pomohla a kdy?“ Deník si dítě nechává pro sebe a sdílí jen to, co chce."
  },
@@ -294,9 +294,9 @@
   "otazka": "Kdo rozhoduje o mém čase: já, nebo aplikace?",
   "pokrok": [
    "2. tr.: Najde v aplikaci prvky, které ho drží u obrazovky, a vysvětlí, proč na něj fungují.",
-   "3. tr.: Vybere a týden zkouší konkrétní strategii proti „ještě jednomu videu“ a vyhodnotí ji."
+   "3. tr.: Vybere konkrétní strategii proti „ještě jednomu videu“, týden ji zkouší a pak ji vyhodnotí."
   ],
-  "reflexe": "Před a po: týden sleduje, kolikrát sáhne po mobilu a co tomu předcházelo; na konci porovná."
+  "reflexe": "Před a po: týden sleduje, kolikrát sáhne po mobilu a co tomu předcházelo. Na konci porovná."
  },
  {
   "id": 109,
@@ -335,7 +335,7 @@
   "otazka": "Jak vymyslet hodně nápadů a vybrat ten nejlepší?",
   "pokrok": [
    "1. tr.: Řekne nahlas vlastní nápad při brainstormingu.",
-   "2. tr.: K jednomu problému vymyslí víc řešení a hodnotí je až po fázi sběru.",
+   "2. tr.: K jednomu problému vymyslí víc řešení a hodnotí je až po sběru nápadů.",
    "3. tr.: Použije techniku (myšlenková mapa, změna perspektivy), sám oddělí vymýšlení od výběru a pojmenuje, co jeho tvořivost blokuje."
   ]
  },
@@ -515,11 +515,11 @@
    }
   ],
   "loni": "",
-  "pozn": "Deník tří dobrých věcí vychází z cvičení Seligmana a kol. (2005). Replikace ukazuje, že účinek může být skromnější, než se původně uvádělo. Je to příjemný zvyk, ne terapie.",
+  "pozn": "Deník tří dobrých věcí vychází ze cvičení Seligmana a kol. (2005). Replikace ukazuje, že účinek může být skromnější, než se původně uvádělo. Je to příjemný zvyk, ne terapie.",
   "otazka": "Co mi dělá radost a jak si ji přinést do obyčejného dne?",
   "pokrok": [
    "1. tr.: Vyjmenuje víc věcí, které mu dělají radost, a s podporou si na jednu najde čas.",
-   "2. tr.: Uvede i činnosti, které dělají radost jiným lidem, samostatně si jednu radostnou činnost zařadí do týdne a řekne, co mu přinesla."
+   "2. tr.: Uvede i činnosti, které dělají radost jiným lidem. Sám si jednu radostnou činnost zařadí do týdne a řekne, co mu přinesla."
   ]
  },
  {
@@ -565,7 +565,7 @@
   "pozn": "Od 1. 1. 2026 musí mít školní toalety pro dívky starší 9 let menstruační potřeby. Děti můžou zmapovat, jak to funguje u nás. Rozhodnout, zda budou skupiny smíšené, nebo oddělené; rodiče informovat předem.",
   "otazka": "Co se děje s mým tělem v dospívání?",
   "pokrok": [
-   "2. tr.: Vysvětlí, co přináší dospívání, a zná základy reprodukce.",
+   "2. tr.: Vysvětlí, co přináší dospívání, a popíše základy reprodukce.",
    "Na obecných příkladech, ne na sobě, rozliší, co člověk na sobě může ovlivnit (péče, chování) a co ne (výška, tempo dospívání)."
   ],
   "reflexe": "Anonymní lístečky: na konci napíše jednu věc, kterou teď ví, a jednu otázku, která mu zůstala. Co na sobě přijímá snadno a co obtížněji, si může zapsat jen pro sebe."
@@ -609,7 +609,7 @@
    }
   ],
   "loni": "",
-  "pozn": "Velký pokus v Anglii nepotvrdil, že šachy zlepšují matematiku. Téma proto obhajovat cíli SC3 (plánování, soustředění, zvládání prohry).",
+  "pozn": "Velký pokus v Anglii nepotvrdil, že šachy zlepšují matematiku. Téma proto opírat o cíle SC3 (plánování, soustředění, zvládání prohry).",
   "otazka": "Jak přemýšlet dopředu a zvládnout prohru?",
   "pokrok": [
    "Před tahem zváží, co udělá soupeř, a porovná dva možné tahy (co získám, co ztratím).",

@@ -3,7 +3,7 @@
 """Vygeneruje projekty.html – jednostránkový katalog témat s vloženými daty."""
 import json, re
 
-VERSION = "2026.12.09-08"  # při každém buildu zvyš (RRRR.MM.DD-NN)
+VERSION = "2026.12.09-09"  # při každém buildu zvyš (RRRR.MM.DD-NN)
 # Záložka Hlasování na živém webu. False = web je jen katalog k inspiraci
 # (Supabase projekt je od podzimu 2026 pozastavený; hlasování na 2. pololetí
 # se přestavuje na Google Tabulku). True = původní hlasování přes Supabase.
@@ -623,7 +623,7 @@ function openD(id){
   const kn = (t.pol||1)===2 ? "balíčky" : "kameny";
   h+=sec("Stěžejní "+kn,t.vedouci.map(k=>kamHtml(k,true)).join(""),true);
   h+=sec("Vedlejší "+kn,t.vedlejsi.map(k=>kamHtml(k,false)).join(""));
-  if(t.pokrok&&t.pokrok.length) h+=sec("Co by se dalo sledovat (návrh)",`<ul>${t.pokrok.map(a=>`<li>${a}</li>`).join("")}</ul>${t.reflexe?`<p class="reflexe"><b>Reflexe:</b> ${t.reflexe}</p>`:""}<p class="muted" style="font-size:.8rem">Jen návrh pro inspiraci, odvozený z úrovní stěžejního balíčku. Témata nejsou hotové projekty: vyberte si, co se vám hodí, nebo vodítka upravte podle toho, jak projekt pojmete. Nejde o kritéria hodnocení.</p>`);
+  if(t.pokrok&&t.pokrok.length) h+=sec("Co by se dalo sledovat (návrh)",`<ul>${t.pokrok.map(a=>`<li>${a}</li>`).join("")}</ul>${t.reflexe?`<p class="reflexe"><b>Reflexe:</b> ${t.reflexe}</p>`:""}`);
   h+=sec("Náměty aktivit",`<ul>${t.aktivity.map(a=>`<li>${a}</li>`).join("")}</ul>`);
   if(t.znalosti&&t.znalosti.length) h+=sec("Tvrdé znalosti — příklady učiva",`<ul>${t.znalosti.map(z=>`<li>${z}</li>`).join("")}</ul>`);
   if(t.didaktika&&t.didaktika.length) h+=sec("Z didaktiky ScioCíle",`<ul>${t.didaktika.map(d=>`<li>${d}</li>`).join("")}</ul>`);

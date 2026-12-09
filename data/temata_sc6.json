@@ -94,8 +94,8 @@
   "pozn": "Postup programu Ekoškola (ekotým, analýza, plán, realizace).",
   "otazka": "Jak naše škola zachází s planetou a co můžeme změnit?",
   "pokrok": [
-   "1. tr.: Při změně ve škole netřídí odpad a nešetří vodu jen podle pokynu, ale ví, proč to dělá.",
-   "2. tr.: Najde ve svém životním stylu jednu příležitost ke zlepšení a uvede ji v život.",
+   "1. tr.: Při změně ve škole netřídí odpad a nešetří vodu jen na pokyn, ale řekne, proč to dělá.",
+   "2. tr.: Najde ve svém životním stylu jednu příležitost ke zlepšení a uskuteční ji.",
    "3. tr.: Vysvětlí, podle jakých kritérií tým změnu vybral a jak snižuje ekologickou stopu."
   ]
  },
@@ -119,7 +119,7 @@
   "aktivity": [
    "Kdo pomáhá v našem okolí: mapa neziskovek a služeb",
    "Návštěva organizace a rozhovor s pracovníky nebo dobrovolníky",
-   "Zjištění skutečné potřeby (zeptat se, ne odhadovat)",
+   "Zjistit skutečnou potřebu (zeptat se, ne odhadovat)",
    "Dobrovolnická akce podle zjištěné potřeby",
    "Reflexe: co jsem se naučil o druhých a o sobě"
   ],
@@ -227,7 +227,7 @@
    "2. tr.: Rozliší fyzické, slovní a skryté ubližování a vybere bezpečný krok, jak se zastat.",
    "3. tr.: Vysvětlí efekt přihlížejícího a konformitu a řekne, kdy by zapojil dospělého nebo odbornou pomoc."
   ],
-  "reflexe": "Po divadle fóra: „Který krok bych si troufl já?“ Odpověď si nechá pro sebe nebo ji řekne průvodci."
+  "reflexe": "Po divadle fórum: „Který krok bych si troufl já?“ Odpověď si nechá pro sebe nebo ji řekne průvodci."
  },
  {
   "id": 134,
@@ -315,7 +315,7 @@
   "loni": "",
   "otazka": "Jak chybu přiznat, omluvit se a napravit?",
   "pokrok": [
-   "1. tr.: Ve scénce vysvětlí, co se stalo, bez vymlouvání na druhé a nabídne nápravu.",
+   "1. tr.: Ve scénce vysvětlí, co se stalo, nevymlouvá se na druhé a nabídne nápravu.",
    "2. tr.: Ve scénce pozná výmluvu typu „vždyť se nic nestalo“ a omluví se bez ní.",
    "Navrhne a udělá konkrétní nápravu, ne jen slova. Vodítka se pozorují ve scénkách, ne na skutečném osobním selhání."
   ],
@@ -359,7 +359,7 @@
   "otazka": "Kdy se to, co je legální, liší od toho, co je spravedlivé?",
   "pokrok": [
    "Rozliší na příkladech právo, morálku a spravedlnost.",
-   "U dilematu z příběhů občanské neposlušnosti najde legální cestu, jak jednat v souladu se svědomím."
+   "U dilematu z příběhů občanské neposlušnosti najde legální cestu, jak jednat podle svědomí."
   ]
  },
  {
@@ -438,7 +438,7 @@
    "Jak se demokracie oslabuje: příklady z historie",
    "Plakát nebo video „jak hlídat demokracii“",
    "Studentské volby nanečisto podle vzoru JSNS (pro mladší zjednodušené)",
-   "Jedna země, kde demokracie oslabila: co se změnilo pro obyčejné lidi (3. trojročí)"
+   "Jedna země, kde demokracie oslábla: co se změnilo pro obyčejné lidi (3. trojročí)"
   ],
   "dif1": "Hlasování ve třídě, pravidla a férovost.",
   "dif2": "Volby ve třídě, debata se zastupitelem.",
@@ -457,7 +457,7 @@
   "pozn": "Studentské volby JSNS jsou určené pro žáky od 15 let. Pro nás jsou inspirací, ne hotovým programem.",
   "otazka": "Co dělá demokracii demokracií a jak se dá oslabit?",
   "pokrok": [
-   "Po volbách ve třídě vysvětlí, co z voleb udělalo svobodné volby a co je porušilo.",
+   "Po volbách ve třídě vysvětlí, čím byly volby svobodné a co jejich svobodu porušilo.",
    "3. tr.: Pojmenuje znaky demokratického právního státu a pozná situaci, kdy se pravidla ohýbají."
   ]
  },
@@ -500,7 +500,7 @@
    "2. tr.: Na roli ze hry „krok vpřed“ pojmenuje, jaké výhody mají někteří lidé oproti jiným. Vlastní výhody si může zapsat jen pro sebe.",
    "3. tr.: Navrhne a zdůvodní konkrétní zlepšení (např. přístupnost školy) a rozliší jednorázovou pomoc od řešení, které odstraňuje příčinu."
   ],
-  "reflexe": "Po hře „krok vpřed“, kde děti hrají přidělené role, ne samy sebe: co mě na místě mé role v řadě překvapilo."
+  "reflexe": "Po hře „krok vpřed“, kde děti hrají přidělené role, ne samy sebe: co mě překvapilo na tom, kde v řadě stála moje role."
  },
  {
   "id": 140,
@@ -548,7 +548,7 @@
   "otazka": "Kdo mění svět k lepšímu a jak začít?",
   "pokrok": [
    "1. tr.: Řekne, jak může pomoci svým časem nebo darováním věcí, a s třídou vybere a udělá dobrý skutek.",
-   "Vybere si zlepšení, které zvládne, a ověří, jestli bylo prospěšné.",
+   "Vybere si zlepšení, které zvládne, a ověří, jestli pomohlo.",
    "3. tr.: Zdůvodní, proč je zvolená pomoc efektivní a nenadělá víc škody než užitku."
   ]
  },
@@ -594,7 +594,7 @@
   "otazka": "Kdo se o sebe nepostará a jak mu můžeme pomoci?",
   "pokrok": [
    "Najde v okolí, kdo nebo co potřebuje pomoc, a řekne proč.",
-   "Pomůže tak, že se nejdřív zeptá nebo zjistí, co je opravdu potřeba."
+   "Než pomůže, zeptá se nebo zjistí, co je opravdu potřeba."
   ],
   "reflexe": "Vyprávění rodičům: co jsme udělali, pro koho a jak jsme poznali, že to pomohlo."
  }

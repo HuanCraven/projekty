@@ -47,7 +47,7 @@
   "otazka": "Proč se můj mozek nechá oklamat a jak se tomu bránit?",
   "pokrok": [
    "Pojmenuje u konkrétní reklamy, titulku nebo příspěvku manipulativní techniku (strach, naléhavost, „všichni to dělají“) a vysvětlí, na co působí.",
-   "Popíše jednu manipulaci, které má tendenci podléhat, a postup, který si při podezření zvolí (odstup, ověření)."
+   "Popíše jednu manipulaci, které snadno podléhá, a postup, který při podezření zvolí (odstup, ověření)."
   ],
   "reflexe": "Deník „kde mě to dostalo“: jednou týdně zapíše situaci, kdy ho něco ovlivnilo, a co by příště udělal jinak. Deník nemusí nikomu ukazovat."
  },
@@ -96,7 +96,7 @@
   "otazka": "Proč jsou živé organismy takové, jaké jsou?",
   "pokrok": [
    "2. tr.: Na příkladu vysvětlí, proč víc potomků zanechají jedinci lépe přizpůsobení prostředí.",
-   "3. tr.: Vyjmenuje tři podmínky přírodního výběru (proměnlivost, dědičnost, rozdílné rozmnožování) a použije je na výsledky hry na přírodní výběr (v souboji zobáků doplnit předávání zobáku „potomkům“)."
+   "3. tr.: Vyjmenuje tři podmínky přírodního výběru (proměnlivost, dědičnost, rozdílné rozmnožování) a vysvětlí jimi výsledky hry na přírodní výběr (v souboji zobáků doplnit předávání zobáku „potomkům“)."
   ]
  },
  {
@@ -173,7 +173,7 @@
    "Jak vidíme, co nevidíme: lupa, mikroskop, dalekohled, rentgen",
    "Kniha nebo plakát „od nejmenšího po největší“"
   ],
-  "dif1": "Lupa a mikroskop, řazení věcí od malých po velké, hraní si s měřítkem.",
+  "dif1": "Lupa a mikroskop, řazení věcí od malých po velké, hra s měřítkem.",
   "dif2": "Mikroskopování, model v měřítku, jednoduché mocniny deseti.",
   "dif3": "Atomy a molekuly, převody jednotek, jak věda měří to, co nevidí.",
   "inspirace": [
@@ -188,11 +188,11 @@
   ],
   "loni": "",
   "pozn": "Zaměřit se hlavně na mikrosvět. Vesmír byl v 1. pololetí (Vesmír: výprava za hranice známého).",
-  "otazka": "Jak malé je to nejmenší a jak velké to největší a jak to víme?",
+  "otazka": "Jak malé je to nejmenší, jak velké to největší a jak to víme?",
   "pokrok": [
    "1. tr.: Seřadí předměty od nejmenšího po největší a uvede příklad něčeho, co pouhým okem nevidíme.",
    "2. tr.: Porovná velikosti nebo vzdálenosti podle řádů (mocniny deseti) a na modelu ukáže, že objem roste rychleji než povrch.",
-   "3. tr.: Zorientuje se na své ose „mocnin deseti“ v řádech velikostí i dob a vysvětlí škálování na příkladu."
+   "3. tr.: Zorientuje se na své ose „mocnin deseti“ v řádech velikostí i času a na příkladu vysvětlí škálování."
   ]
  },
  {
@@ -220,7 +220,7 @@
    "Příběhy pseudovědy a omylů vědy a jak se na ně přišlo",
    "Jak funguje věda: hypotéza, kontrolní skupina, opakování, recenze",
    "Rádce „jak poznat šarlatána“ pro rodiče nebo mladší",
-   "Jak se testuje lék: hra na klinickou studii se dvěma skupinami, losováním a tím, proč nikdo neví, kdo dostal co",
+   "Jak se testuje lék: hra na klinickou studii se dvěma skupinami a losováním a proč nikdo neví, kdo dostal co",
    "Beseda s vědcem nebo s členem Klubu skeptiků Sisyfos (nabídku pro školy ověřit)"
   ],
   "dif1": "—",
@@ -240,9 +240,9 @@
   "otazka": "Jak poznám, že je něco opravdu dokázané?",
   "pokrok": [
    "2. tr.: Navrhne pokus, kde se mění jen jedna podmínka, a vysvětlí, proč se pokus opakuje.",
-   "3. tr.: Rozliší souvislost od příčiny na příkladu z reklamy a vysvětlí, k čemu je kontrolní skupina."
+   "3. tr.: Odliší souvislost od příčiny na příkladu z reklamy a vysvětlí, k čemu je kontrolní skupina."
   ],
-  "reflexe": "Na konci porovná, čemu věřil na začátku a čemu teď, a čím ho to přesvědčilo."
+  "reflexe": "Na konci porovná, čemu věřil na začátku a čemu teď, a co ho přesvědčilo."
  },
  {
   "id": 121,
@@ -269,7 +269,7 @@
    "Vynálezce v nás: navrhnout zlepšení obyčejné věci",
    "Knihovna, archiv, muzeum: návštěva a otázka „jak se tu vědění uchovává“"
   ],
-  "dif1": "Příběhy vynálezů, stavění jednoduchých strojů, časová osa obrázky.",
+  "dif1": "Příběhy vynálezů, stavění jednoduchých strojů, časová osa v obrázcích.",
   "dif2": "Časová osa, návštěvy, vlastní vynález.",
   "dif3": "Vývoj technologií a jejich dopady, hledání zdrojů, prezentace jednoho objevu do hloubky.",
   "inspirace": [
@@ -286,7 +286,7 @@
    "2. tr.: Vysvětlí, kolik lidí a generací stojí za výrobou obyčejné věci (tužka, chleba).",
    "3. tr.: Ukáže, že věci rozumí méně, než si myslel (zkouška „vysvětli, jak funguje zip“), a vyjmenuje nosiče paměti lidstva."
   ],
-  "reflexe": "Před a po: „jak funguje …“ napíše na začátku a na konci a porovná, co se změnilo."
+  "reflexe": "Před a po: na začátku i na konci napíše „jak funguje …“ a porovná, co se změnilo."
  },
  {
   "id": 122,
@@ -334,7 +334,7 @@
   "otazka": "Proč stojí věci tolik, kolik stojí?",
   "pokrok": [
    "2. tr.: Z třídního tržiště vysvětlí, co se stalo s cenou, když zboží přibylo nebo ubylo.",
-   "3. tr.: Popíše na příkladu nabídku, poptávku a externalitu a navrhne pravidlo pro společný zdroj ze hry na pastvinu."
+   "3. tr.: Na příkladu popíše nabídku, poptávku a externalitu a pro společný zdroj ze hry na pastvinu navrhne pravidlo."
   ]
  },
  {
@@ -507,7 +507,7 @@
    "Upravené fotky a videa: co může být jinak, než vypadá (2.1.1.3)",
    "Výstava klamů pro ostatní třídy",
    "Klamy těla: ruce v teplé a studené vodě, zkřížené prsty a kulička (Aristotelův klam)",
-   "Klam roku ve třídě: podle soutěže Best Illusion of the Year vybíráme a hlasujeme"
+   "Klam roku ve třídě: po vzoru soutěže Best Illusion of the Year vybíráme a hlasujeme"
   ],
   "dif1": "Hra s klamy, výroba jednoduchého klamu (taumatrop, kreslený klam).",
   "dif2": "Vysvětlení, proč klam funguje, upravené fotky.",
@@ -576,8 +576,8 @@
   "loni": "",
   "otazka": "Jak se vyrábí propaganda a jak se jí bránit slovem?",
   "pokrok": [
-   "2. tr.: U zprávy nebo plakátu pozná, čím chce vyvolat silnou emoci, a zeptá se, proč se k němu dostala.",
-   "3. tr.: U propagandistického i současného sdělení vysvětlí, kdo rozhodl o jeho výběru a dosahu (redakce, cenzor, algoritmus), a zdůvodní, proč dosah není důkazem pravdivosti."
+   "2. tr.: U zprávy nebo plakátu pozná, čím se sdělení snaží vyvolat silnou emoci, a zeptá se, proč se k němu dostala.",
+   "3. tr.: U propagandistického i dnešního sdělení vysvětlí, kdo rozhodl o jeho výběru a dosahu (redakce, cenzor, algoritmus), a zdůvodní, proč dosah nedokazuje pravdivost."
   ]
  },
  {

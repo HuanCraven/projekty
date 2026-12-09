@@ -374,3 +374,6 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
   o inspiraci (rozhodnutí Matěje: témata nejsou hotové projekty). Stěžejní balíčky upraveny: 14 → 4.1.1.1 Rozumím
   svému tělu + 3.3.2.2; 18 → 2.3.3.6 Jak funguje věda + 1.1.2.7 (2.3.3.2 přesunut mezi vedlejší); 60 → 3.1.2.6 +
   3.1.3.2 Prožívám a reguluji své emoce. Vodítka u těchto témat přepsána podle nových balíčků.
+- Verze 2026.12.09-09: odstraněna poznámka pod „Co by se dalo sledovat (návrh)“ (rozhodnutí Matěje);
+  stylistická redakce textů 2. pololetí agentem-redaktorem (40 polí, jen jazyk; kontrola, že se nezměnila čísla,
+  kódy, předpony trojročí ani počty položek). Lidská kontrola stylistiky Matějem ještě čeká.
