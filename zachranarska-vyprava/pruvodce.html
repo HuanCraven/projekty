@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Záchranářská výprava – průvodce</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#eef5ee;--karta:#fff;--text:#1d2a22;--tlumeny:#4a5a50;--zelena:#2e7d32;--cervena:#b3261e;--modra:#1f5fa8;--okraj:#c9d8cc;--zluta:#fff4c2;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#142019;--karta:#1e2b23;--text:#e8f1ea;--tlumeny:#b4c4b9;--zelena:#7fd185;--cervena:#ff8a80;--modra:#8fc1ff;--okraj:#3a4d40;--zluta:#3d3a1e;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.45}
+main{max-width:1150px;margin:0 auto;padding:12px}
+h1{font-size:26px;margin:6px 0}
+h2{font-size:20px;margin:0 0 8px}
+.karta{background:var(--karta);border:2px solid var(--okraj);border-radius:14px;padding:14px 16px;margin:12px 0}
+.male{font-size:14px;color:var(--tlumeny)}
+button{font:inherit;cursor:pointer;border-radius:10px;border:2px solid var(--zelena);background:var(--karta);color:var(--text);padding:7px 12px;margin:2px}
+button.hl{background:var(--zelena);color:#fff;border-color:var(--zelena)}
+@media (prefers-color-scheme:dark){button.hl{color:#10210f}}
+button.nebezpeci{border-color:var(--cervena);color:var(--cervena)}
+button:disabled{opacity:.5;cursor:default}
+.dva{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:760px){.dva{grid-template-columns:1fr}}
+.qr{background:#fff;border-radius:10px;padding:6px;width:220px;max-width:100%}
+.qr svg{display:block;width:100%;height:auto}
+.qr.velky{position:fixed;inset:0;width:auto;max-width:none;z-index:100;display:flex;align-items:center;justify-content:center;flex-direction:column;border-radius:0;cursor:zoom-out}
+.qr.velky svg{width:min(90vh,90vw)}
+.qr.velky p{color:#111;font-size:28px;margin:8px}
+.qr:not(.velky) p{display:none}
+textarea{width:100%;font:13px monospace;border:2px solid var(--okraj);border-radius:8px;padding:6px;background:var(--karta);color:var(--text)}
+input{font:inherit}
+video{width:100%;max-width:460px;border-radius:10px;background:#000;display:block}
+.stav{min-height:1.5em;font-weight:600}
+.ok{color:var(--zelena)} .chyba{color:var(--cervena)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{border-bottom:1px solid var(--okraj);padding:6px 5px;text-align:left;vertical-align:top}
+th{position:sticky;top:0;background:var(--karta)}
+tr.vybrany{background:var(--zluta)}
+.tag{display:inline-block;border-radius:8px;padding:0 6px;margin:1px;font-size:13px;background:rgba(179,38,30,.12)}
+.bar{display:inline-block;height:12px;background:var(--cervena);border-radius:4px;vertical-align:middle}
+.znak{display:inline-block;width:1.4em;font-weight:700}
+.detail td{font-size:14px}
+.varovani{background:var(--zluta);border-radius:8px;padding:6px 10px}
+pre.podklad{white-space:pre-wrap;font:14px/1.5 "Segoe UI",Arial,sans-serif;background:var(--bg);border-radius:8px;padding:10px}
+.skryte{display:none}
+a{color:var(--modra)}
+</style>
+</head>
+<body>
+<main>
+<h1>🚑 Záchranářská výprava – stránka průvodce</h1>
+<p class="male">Výsledky dětí se ukládají <b>jen v tomto prohlížeči</b> na tomto zařízení – nikam se neodesílají. Po stažení tabulky je smažte tlačítkem dole. <span id="verze"></span></p>
+
+<div class="dva">
+<section class="karta" aria-labelledby="h-deti">
+  <h2 id="h-deti">1. Pusťte hru dětem</h2>
+  <p>Děti otevřou hru tímto odkazem nebo QR kódem. Hra funguje v prohlížeči na tabletu i počítači, bez přihlášení.</p>
+  <div class="qr" id="qrHra" title="Klikni pro zvětšení" onclick="this.classList.toggle('velky')"></div>
+  <p><a id="odkazHra" target="_blank" rel="noopener"></a><br>
+  <button onclick="kopiruj(adresaHry(),this)">📋 Zkopírovat odkaz pro děti</button> <button onclick="el('qrHra').classList.add('velky')">🔍 QR na celou obrazovku</button></p>
+  <p class="male">Na konci hry dítě uvidí QR kód a odkaz se svým výsledkem. Když okno zavře dřív, najde výsledek na úvodní obrazovce pod „Moje výsledky“.</p>
+</section>
+
+<section class="karta" aria-labelledby="h-pridat">
+  <h2 id="h-pridat">2. Seberte výsledky</h2>
+  <p><button class="hl" id="btnSken" onclick="sken()">📷 Skenovat QR kódy dětí</button> <button id="btnStop" class="skryte" onclick="stopSken()">⏹ Ukončit skenování</button></p>
+  <video id="video" class="skryte" playsinline muted></video>
+  <p class="stav" id="stavSken" role="status" aria-live="polite"></p>
+  <label for="vloz"><b>Nebo vložte odkazy či kódy</b>, které vám děti poslaly (klidně víc najednou, každý na řádek):</label>
+  <textarea id="vloz" rows="4"></textarea>
+  <p><button onclick="pridatVlozene()">➕ Přidat</button></p>
+  <p class="male">Odkaz s výsledkem otevřený přímo v tomto prohlížeči se přidá sám.</p>
+</section>
+</div>
+
+<section class="karta" aria-labelledby="h-prehled">
+  <h2 id="h-prehled">3. Přehled skupiny</h2>
+  <p class="male">Počítá se <b>první odpověď z prvního pokusu</b>. Úkol, který dítě v prvním pokusu nemělo (nedohrálo, nešlo na to místo), se doplní z dalšího pokusu. Klikněte na jméno pro detail a podklad ke slovnímu hodnocení.</p>
+  <div id="prehled"></div>
+</section>
+
+<section class="karta skryte" id="detailKarta" aria-labelledby="h-detail">
+  <h2 id="h-detail">Detail</h2>
+  <div id="detail"></div>
+</section>
+
+<section class="karta" aria-labelledby="h-trida">
+  <h2 id="h-trida">4. Co dělalo potíže</h2>
+  <div id="trida"></div>
+</section>
+
+<section class="karta" aria-labelledby="h-export">
+  <h2 id="h-export">5. Uložte a smažte</h2>
+  <p><button onclick="stahniCSV('souhrn')">⬇ Tabulka – souhrn po dětech (Excel/CSV)</button>
+     <button onclick="stahniCSV('odpovedi')">⬇ Všechny odpovědi (Excel/CSV)</button>
+     <button onclick="kopirujTSV(this)">📋 Kopírovat souhrn pro Google Tabulky</button></p>
+  <p class="male">CSV otevře Excel i Google Tabulky (Soubor → Importovat). Ke kopírování: v Google Tabulce klikněte do buňky A1 a vložte (Ctrl+V).</p>
+  <p><button class="nebezpeci" onclick="smazatVse()">🗑 Smazat všechna data z tohoto prohlížeče</button></p>
+</section>
+<p class="male">Hra: projekt První pomoc, ScioŠkola Dejvice. QR knihovny: qrcode-generator (MIT, Kazuhiko Arase), jsQR (Apache-2.0, cozmo).</p>
+</main>
+
+<script src="lib/qrcode.js"></script>
+<script src="lib/jsQR.js"></script>
+<script src="hra.js"></script>
+<script>
+/* ---------- data průvodce (jen localStorage) ---------- */
+var KLIC_P='zv_pruvodce_data', vybrany=null;
+function data(){return ls(KLIC_P)||[];}
+function ulozData(d){ls(KLIC_P,d);}
+function klicJm(j){return String(j||'?').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\./g,'').replace(/\s+/g,' ').trim();}
+function adresaHry(){return new URL('index.html',location.href.split('#')[0]).href;}
+el('verze').textContent='Verze hry na této stránce: '+VERZE+'.';
+
+function pridejVysledek(o){
+  var d=data(), id=klicJm(o.j)+'|'+o.t, i=d.findIndex(function(x){return klicJm(x.j)+'|'+x.t===id;});
+  if(i>=0){ if(o.k.length>d[i].k.length||(o.h&&!d[i].h)){d[i]=o;ulozData(d);return 'aktualizován';} return 'už je v přehledu'; }
+  d.push(o); ulozData(d); return 'přidán';
+}
+function zpracuj(text){
+  return dekoduj(text).then(function(o){var r=pridejVysledek(o);prekresli();return {ok:true,msg:o.j+' – '+r+(o.h?'':' (nedohraná hra)')};},
+                         function(e){return {ok:false,msg:e.message};});
+}
+function pridatVlozene(){
+  var radky=el('vloz').value.split(/\s+/).filter(function(x){return x.length>10;});
+  if(!radky.length){stav('Nic k přidání.',false);return;}
+  Promise.all(radky.map(zpracuj)).then(function(v){
+    var ok=v.filter(function(x){return x.ok;}), sp=v.filter(function(x){return !x.ok;});
+    stav(ok.map(function(x){return x.msg;}).join(' · ')+(sp.length?' | Nepodařilo se: '+sp.length+' ('+sp[0].msg+')':''),!sp.length);
+    if(!sp.length)el('vloz').value='';
+  });
+}
+function stav(t,ok){var s=el('stavSken');s.textContent=t;s.className='stav '+(ok?'ok':'chyba');}
+
+/* ---------- skenování kamerou ---------- */
+var proud=null, posledni={}, bezi=false;
+function sken(){
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){stav('Tento prohlížeč neumí použít kameru. Vložte odkazy ručně.',false);return;}
+  navigator.mediaDevices.getUserMedia({video:{facingMode:'environment',width:{ideal:1280}}}).then(function(s){
+    proud=s; var v=el('video'); v.srcObject=s; v.classList.remove('skryte'); v.play();
+    el('btnSken').classList.add('skryte'); el('btnStop').classList.remove('skryte'); bezi=true;
+    stav('Namiřte kameru na QR kód na obrazovce dítěte…',true); smycka();
+  },function(){stav('Kameru se nepodařilo zapnout (povolte ji v prohlížeči). Můžete vložit odkazy ručně.',false);});
+}
+function stopSken(){bezi=false;if(proud)proud.getTracks().forEach(function(t){t.stop();});proud=null;el('video').classList.add('skryte');el('btnSken').classList.remove('skryte');el('btnStop').classList.add('skryte');}
+var cv=document.createElement('canvas'), cx=cv.getContext('2d',{willReadFrequently:true});
+function smycka(){
+  if(!bezi)return; var v=el('video');
+  if(v.readyState>=2&&v.videoWidth){
+    var sc=Math.min(1,900/v.videoWidth); cv.width=Math.round(v.videoWidth*sc); cv.height=Math.round(v.videoHeight*sc);
+    cx.drawImage(v,0,0,cv.width,cv.height);
+    var q=jsQR(cx.getImageData(0,0,cv.width,cv.height).data,cv.width,cv.height,{inversionAttempts:'dontInvert'});
+    if(q&&q.data&&(!posledni[q.data]||Date.now()-posledni[q.data]>4000)){
+      posledni[q.data]=Date.now();
+      zpracuj(q.data).then(function(r){stav((r.ok?'✔ ':'✗ ')+r.msg+(r.ok?' – můžete skenovat dalšího.':''),r.ok);if(r.ok&&navigator.vibrate)navigator.vibrate(80);});
+    }
+  }
+  setTimeout(function(){requestAnimationFrame(smycka);},120);
+}
+
+/* ---------- sloučení pokusů ---------- */
+function deti(){
+  var g={}; data().forEach(function(o){var k=klicJm(o.j);(g[k]=g[k]||[]).push(o);});
+  return Object.keys(g).map(function(k){
+    var p=g[k].slice().sort(function(a,b){return a.t<b.t?-1:1;}), od={};
+    p.forEach(function(o,i){o.k.forEach(function(x){if(!od[x[0]])od[x[0]]={R:x[0],ok:x[1],sep:x[2],t:x[3],pokus:i+1,v:o.v};});});
+    var body=0,max=0,chyby=[],dopl=[];
+    PORADI_R.forEach(function(R){var a=od[R];if(!a)return;if(a.ok!==2){max++;if(a.ok===1)body++;else chyby.push(R);}if(a.pokus>1)dopl.push(R);});
+    return {klic:k,jm:p[0].j,pokusy:p,od:od,body:body,max:max,chyby:chyby,dopl:dopl,chybi:PORADI_R.filter(function(R){return !od[R];})};
+  }).sort(function(a,b){return a.jm.localeCompare(b.jm,'cs');});
+}
+function datum(t){var d=new Date(t);return isNaN(d)?'':d.toLocaleDateString('cs-CZ')+' '+d.toLocaleTimeString('cs-CZ',{hour:'2-digit',minute:'2-digit'});}
+
+/* ---------- vykreslení ---------- */
+function prekresli(){
+  var D=deti();
+  if(!D.length){el('prehled').innerHTML='<p>Zatím žádné výsledky.</p>';el('trida').innerHTML='<p class="male">Zobrazí se, až přidáte výsledky.</p>';el('detailKarta').classList.add('skryte');return;}
+  var h='<p>Dětí: <b>'+D.length+'</b> · výsledků celkem: '+data().length+'</p><div style="overflow:auto"><table><thead><tr><th>Jméno</th><th>Pokusy</th><th>Správně (1. pokus + doplněno)</th><th>Odznak a zdraví (1. pokus)</th><th>Chyby</th><th></th></tr></thead><tbody>';
+  D.forEach(function(c){
+    var p1=c.pokusy[0];
+    h+='<tr'+(vybrany===c.klic?' class="vybrany"':'')+'><td><button onclick="detail(\''+c.klic.replace(/'/g,"\\'")+'\')">'+esc(c.jm)+'</button></td>'+
+      '<td>'+c.pokusy.map(function(o,i){return (i+1)+'. '+(o.h?o.b+'/'+o.m:'<span class="chyba">nedohráno '+o.k.length+' úk.</span>');}).join('<br>')+'</td>'+
+      '<td><b>'+c.body+' / '+c.max+'</b>'+(c.dopl.length?'<br><span class="male">doplněno z dalšího pokusu: '+c.dopl.length+'</span>':'')+(c.chybi.length?'<br><span class="male">chybí: '+c.chybi.length+'</span>':'')+'</td>'+
+      '<td>'+(p1.h?esc(p1.o)+', '+p1.z+' %':'<span class="male">nedohráno</span>')+'</td>'+
+      '<td>'+c.chyby.map(function(R){return '<span class="tag">'+esc(NAZVY_R[R]||R)+'</span>';}).join(' ')+'</td>'+
+      '<td><button title="Přejmenovat (sloučit s jiným jménem)" onclick="prejmenuj(\''+c.klic.replace(/'/g,"\\'")+'\')">✏️</button><button class="nebezpeci" title="Smazat výsledky tohoto dítěte" onclick="smazDite(\''+c.klic.replace(/'/g,"\\'")+'\')">🗑</button></td></tr>';
+  });
+  el('prehled').innerHTML=h+'</tbody></table></div>';
+  // třída
+  var t=PORADI_R.map(function(R){var n=0,sp=0;D.forEach(function(c){var a=c.od[R];if(a&&a.ok!==2){n++;if(a.ok===0)sp++;}});return {R:R,n:n,sp:sp};}).filter(function(x){return x.n;});
+  t.sort(function(a,b){return b.sp/b.n-a.sp/a.n;});
+  el('trida').innerHTML='<table><thead><tr><th>Úkol</th><th>Chyba</th><th></th><th>Správná odpověď</th></tr></thead><tbody>'+t.map(function(x){
+    return '<tr><td>'+esc(NAZVY_R[x.R]||x.R)+'</td><td>'+x.sp+' z '+x.n+'</td><td><span class="bar" style="width:'+Math.round(x.sp/x.n*120)+'px"></span></td><td class="male">'+(x.sp?spravna(x.R):'')+'</td></tr>';}).join('')+'</tbody></table>';
+  if(vybrany)detail(vybrany,true);
+}
+function sc(R){for(var k in SCENY){if(SCENY[k].R===R&&!SCENY[k].vedlejsi)return SCENY[k];}for(var k2 in SCENY){if(SCENY[k2].R===R)return SCENY[k2];}return null;}
+function spravna(R){var s=sc(R);return s?spravnaOdpoved(s):'';}
+function bezTagu(h){var d=document.createElement('div');d.innerHTML=h;return d.textContent.replace(/\s+/g,' ').trim();}
+function detail(k,tichy){
+  vybrany=k; var c=deti().find(function(x){return x.klic===k;}); if(!c){el('detailKarta').classList.add('skryte');return;}
+  if(!tichy){prekresli();el('detailKarta').scrollIntoView({behavior:'smooth',block:'start'});return;}
+  var star=c.pokusy.some(function(o){return o.v!==VERZE;});
+  var h='<h3 style="margin-top:0">'+esc(c.jm)+'</h3><p class="male">Pokusy: '+c.pokusy.map(function(o,i){return (i+1)+'. '+datum(o.t)+(o.h?' – '+o.b+'/'+o.m+', '+esc(o.o)+', zdraví '+o.z+' %, míst '+o.n:' – nedohráno');}).join(' · ')+'</p>'+
+    (star?'<p class="varovani">⚠ Část výsledků je ze starší verze hry – texty odpovědí nemusí přesně sedět, body a chyby ano.</p>':'')+
+    '<table class="detail"><thead><tr><th>Úkol</th><th></th><th>Odpověď dítěte</th><th>Správně</th></tr></thead><tbody>';
+  PORADI_R.forEach(function(R){var a=c.od[R];
+    h+='<tr><td>'+esc(NAZVY_R[R]||R)+(a&&a.pokus>1?' <span class="male">('+a.pokus+'. pokus)</span>':'')+'</td><td class="znak">'+(!a?'○':a.ok===1?'<span class="ok">✓</span>':a.ok===0?'<span class="chyba">✗</span>':'✎')+'</td><td>'+(a?esc(volbaText(a.t,a.sep)):'<span class="male">nehráno</span>')+'</td><td class="male">'+(a&&a.ok===0?spravna(R):'')+'</td></tr>';});
+  h+='</tbody></table><h3>Podklad pro slovní hodnocení</h3><pre class="podklad" id="podklad">'+esc(podklad(c))+'</pre><button onclick="kopiruj(el(\'podklad\').textContent,this)">📋 Zkopírovat podklad</button>';
+  el('detail').innerHTML=h; el('detailKarta').classList.remove('skryte');
+}
+function podklad(c){
+  var dobre=[],spatne=[];
+  PORADI_R.forEach(function(R){var a=c.od[R];if(!a||a.ok===2)return;(a.ok===1?dobre:spatne).push(R);});
+  var popis=c.od.R5t?volbaText(c.od.R5t.t,c.od.R5t.sep):'';
+  return c.jm+' – Záchranářská výprava\n'+
+    'Výsledek: '+c.body+' z '+c.max+' správně napoprvé'+(c.pokusy[0].h?'; '+c.pokusy[0].o+', zdraví skupiny '+c.pokusy[0].z+' %':'')+(c.pokusy.length>1?'; další pokus: '+c.pokusy.slice(1).map(function(o){return o.h?o.b+'/'+o.m:'nedohráno';}).join(', '):'')+'\n\n'+
+    'Zvládá: '+(dobre.length?dobre.map(function(R){return NAZVY_R[R]||R;}).join(', '):'–')+'\n\n'+
+    'Na co se zaměřit:\n'+(spatne.length?spatne.map(function(R){var a=c.od[R];return '• '+(NAZVY_R[R]||R)+' – odpověď: „'+volbaText(a.t,a.sep)+'“; správně: '+bezTagu(spravna(R));}).join('\n'):'• nic – všechno správně')+
+    (popis?'\n\nVlastní popis (stres): „'+popis+'“':'')+
+    (c.chybi.length?'\n\nNehráno: '+c.chybi.map(function(R){return NAZVY_R[R]||R;}).join(', '):'');
+}
+function prejmenuj(k){
+  var c=deti().find(function(x){return x.klic===k;}); var n=prompt('Nové jméno (stejné jméno jako u jiného dítěte = sloučení pokusů):',c.jm);
+  if(!n||!n.trim())return; var d=data(); d.forEach(function(o){if(klicJm(o.j)===k)o.j=n.trim();}); ulozData(d); vybrany=klicJm(n); prekresli();
+}
+function smazDite(k){var c=deti().find(function(x){return x.klic===k;});if(!confirm('Smazat všechny výsledky: '+c.jm+'?'))return;ulozData(data().filter(function(o){return klicJm(o.j)!==k;}));if(vybrany===k)vybrany=null;prekresli();}
+function smazatVse(){if(!data().length)return;if(!confirm('Opravdu smazat všechny výsledky z tohoto prohlížeče? Máte stažené tabulky?'))return;ls(KLIC_P,null);vybrany=null;prekresli();stav('Data smazána.',true);}
+
+/* ---------- export ---------- */
+function radkySouhrn(){
+  var hl=['Jméno','Správně (1. pokus + doplněno)','Počítaných úkolů','Odznak (1. pokus)','Zdraví % (1. pokus)','Dohráno','Počet pokusů','Doplněno z dalšího pokusu','Chyby'].concat(PORADI_R.map(function(R){return NAZVY_R[R]||R;}));
+  return [hl].concat(deti().map(function(c){var p=c.pokusy[0];
+    return [c.jm,c.body,c.max,p.h?p.o:'',p.h?p.z:'',p.h?'ano':'ne',c.pokusy.length,c.dopl.map(function(R){return NAZVY_R[R];}).join(', '),c.chyby.map(function(R){return NAZVY_R[R];}).join(', ')]
+      .concat(PORADI_R.map(function(R){var a=c.od[R];return !a?'':a.ok===1?'✓':a.ok===0?'✗':'✎';}));}));
+}
+function radkyOdpovedi(){
+  var r=[['Jméno','Pokus','Čas pokusu','Úkol','Odpověď','Výsledek','Počítá se do hodnocení','Správná odpověď']];
+  data().slice().sort(function(a,b){return a.j.localeCompare(b.j,'cs')||(a.t<b.t?-1:1);}).forEach(function(o){
+    var c=deti().find(function(x){return x.klic===klicJm(o.j);}), i=c.pokusy.findIndex(function(y){return y.t===o.t;})+1;
+    PORADI_R.forEach(function(R){var x=o.k.find(function(y){return y[0]===R;});if(!x)return;var a=c.od[R];
+      r.push([c.jm,i,datum(o.t),NAZVY_R[R]||R,volbaText(x[3],x[2]),x[1]===1?'správně':x[1]===0?'chyba':'bez bodů',a&&a.pokus===i?'ano':'ne',x[1]===0?bezTagu(spravna(R)):'']);});
+  });
+  return r;
+}
+function csv(r){return '\ufeff'+r.map(function(x){return x.map(function(v){v=String(v);return /[;"\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}).join(';');}).join('\r\n');}
+function stahniCSV(co){
+  if(!data().length){stav('Zatím nejsou žádné výsledky.',false);return;}
+  var b=new Blob([csv(co==='souhrn'?radkySouhrn():radkyOdpovedi())],{type:'text/csv;charset=utf-8'}), a=document.createElement('a');
+  a.href=URL.createObjectURL(b); a.download='zachranarska-vyprava-'+co+'-'+new Date().toISOString().slice(0,10)+'.csv'; document.body.appendChild(a); a.click(); a.remove();
+}
+function kopirujTSV(btn){kopiruj(radkySouhrn().map(function(x){return x.map(function(v){return String(v).replace(/[\t\n]/g,' ');}).join('\t');}).join('\n'),btn);}
+
+/* ---------- start ---------- */
+(function(){
+  var u=adresaHry(), qr=qrcode(0,'M'); qr.addData(u); qr.make();
+  el('qrHra').innerHTML=qr.createSvgTag({cellSize:4,margin:3,scalable:true})+'<p>'+esc(u)+'</p>';
+  el('odkazHra').href=u; el('odkazHra').textContent=u;
+  if(/[#&]r=/.test(location.hash)){var h=location.hash; history.replaceState(null,'',location.pathname+location.search); zpracuj(h).then(function(r){stav((r.ok?'✔ ':'✗ ')+r.msg,r.ok);});}
+  window.addEventListener('hashchange',function(){if(/[#&]r=/.test(location.hash)){var h=location.hash;history.replaceState(null,'',location.pathname+location.search);zpracuj(h).then(function(r){stav((r.ok?'✔ ':'✗ ')+r.msg,r.ok);});}});
+  prekresli();
+})();
+</script>
+</body>
+</html>
