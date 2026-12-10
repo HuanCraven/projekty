@@ -3,7 +3,7 @@
 """Vygeneruje projekty.html – jednostránkový katalog témat s vloženými daty."""
 import json, re
 
-VERSION = "2026.12.10-01"  # při každém buildu zvyš (RRRR.MM.DD-NN)
+VERSION = "2026.12.10-02"  # při každém buildu zvyš (RRRR.MM.DD-NN)
 # Záložka Hlasování na živém webu. False = web je jen katalog k inspiraci
 # (Supabase projekt je od podzimu 2026 pozastavený; hlasování na 2. pololetí
 # se přestavuje na Google Tabulku). True = původní hlasování přes Supabase.
@@ -91,6 +91,8 @@ HTML = """<!DOCTYPE html>
   @media(max-width:600px){ .dl{display:none;} .kr{display:inline;} .topnav{gap:6px; padding:8px 6px 6px;} .topnav .seg .chip{padding:6px 9px; font-size:.78rem;} }
   .sclabel{font-size:.76rem; color:var(--muted); align-self:center; margin-right:2px;}
   .chip.cislo{min-width:2.1rem; text-align:center; font-weight:700;}
+  .toolrow{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:4px 14px;}
+  .polmini{padding-right:12px; border-right:1px solid var(--line);} .polmini .chip.active{background:#1f4e5f; color:#fff;}
   .toolbar{position:sticky; top:0; z-index:20; background:#fff; border-bottom:1px solid var(--line); box-shadow:0 3px 12px rgba(0,0,0,.07); padding:8px 12px 8px; display:flex; flex-direction:column; gap:6px;}
   #count{font-size:.76rem;}
   .seg{display:flex; justify-content:center;}
@@ -295,7 +297,14 @@ HTML = """<!DOCTYPE html>
   </div></div>
 </nav>
 <div class="toolbar" id="toolbar">
+  <div class="toolrow">
+  <div class="chips filtry polmini" id="polChips2" title="Pololetí">
+    <span class="sclabel">Pololetí:</span>
+    <span class="chip active" data-pol="1">1.</span>
+    <span class="chip" data-pol="2">2.</span>
+  </div>
   <div class="chips filtry" id="scChips">
+  </div>
   </div>
   <div class="chips filtry" id="trChips">
     <span class="sclabel kr">Trojročí:</span>
@@ -480,7 +489,7 @@ function hay(t){return norm([t.nazev,t.anotace,t.otazka||"",t.vedouci.join(" "),
 function nastavPololeti(p){
   fPOL = p; fSC = "vse";
   try { localStorage.setItem("pololeti", String(p)); } catch(e) {}
-  [...document.getElementById("polChips").children].forEach(ch=>ch.classList.toggle("active", ch.dataset.pol===String(p)));
+  ["polChips","polChips2"].forEach(id=>[...document.getElementById(id).querySelectorAll("[data-pol]")].forEach(ch=>ch.classList.toggle("active", ch.dataset.pol===String(p))));
   document.getElementById("hdrSub").textContent = POL[p].pod;
   document.getElementById("scChips").innerHTML = `<span class="sclabel">ScioCíl:</span><span class="chip active" data-sc="vse">Vše</span>` +
     POL[p].sc.map(k=>`<span class="chip cislo" data-sc="${k}" title="${SCN[k]}" aria-label="${SCN[k]}">${k.slice(2)}</span>`).join("");
@@ -1112,11 +1121,11 @@ async function toggleNavrh(){
   box.innerHTML=html;
 }
 
-document.getElementById("polChips").addEventListener("click",e=>{
+["polChips","polChips2"].forEach(id=>document.getElementById(id).addEventListener("click",e=>{
   const c=e.target.closest("[data-pol]"); if(!c) return;
   nastavPololeti(parseInt(c.dataset.pol));
   if(view==="hlas" && fPOL===2){ view="temata"; [...document.getElementById("viewChips").children].forEach(ch=>ch.classList.toggle("active",ch.dataset.view==="temata")); }
-  render();});
+  render();}));
 document.getElementById("scChips").addEventListener("click",e=>{
   const c=e.target.closest("[data-sc]"); if(!c) return;
   fSC=c.dataset.sc;
