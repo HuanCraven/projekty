@@ -377,3 +377,10 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - Verze 2026.12.09-09: odstraněna poznámka pod „Co by se dalo sledovat (návrh)“ (rozhodnutí Matěje);
   stylistická redakce textů 2. pololetí agentem-redaktorem (40 polí, jen jazyk; kontrola, že se nezměnila čísla,
   kódy, předpony trojročí ani počty položek). Lidská kontrola stylistiky Matějem ještě čeká.
+
+## Recept na radost rozšířen (10. 12. 2026, verze 2026.12.10-01)
+
+- Rozhodnuto (Matěj): varianty A (radost z dávání, 6.2.2.2 jako druhý stěžejní balíček) + B (dobročinný jarmark
+  nebo kavárna jen jako možnost; škola je dělá). Vedlejší + 6.3.1.2, 8.2.2.1. Nové aktivity, vodítka, 4 řádky RVP,
+  zdroje Aknin 2012, Dunn 2008, Aknin 2020. Kontrola nezávislým agentem, jeho opravy převzaty (pravidla pro tajného
+  kamaráda a jarmark, přesnější popis výzkumů, vodítka podle u1/u2). Neověřeno: právní požadavky na prodej jídla.

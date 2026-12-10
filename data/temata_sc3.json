@@ -480,29 +480,35 @@
   "skupina": "SC3",
   "nazev": "Recept na radost",
   "vedouci": [
-   "3.2.1.2 Přináším si do života radost"
+   "3.2.1.2 Přináším si do života radost",
+   "6.2.2.2 Dělám jiným radost"
   ],
   "vedlejsi": [
    "3.2.1.1 Vědomě pracuji s tím, jak nahlížím na situace",
    "4.2.3.1 Ocením se a vydechnu si",
    "4.1.1.4 Hýbu se",
-   "5.2.2.2 Buduji kvalitní přátelství"
+   "5.2.2.2 Buduji kvalitní přátelství",
+   "6.3.1.2 Pomáhám zlepšovat svět",
+   "8.2.2.1 Hospodařím s penězi"
   ],
   "urovne": "1,2",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Co mi dělá radost a jak si ji přinést i do obyčejného dne? Budeme zkoumat, co nás nabíjí, učit se všímat si dobrých věcí a dělat radost druhým.",
+  "anotace": "Co mi dělá radost a jak si ji přinést i do obyčejného dne? Budeme zkoumat, co nás nabíjí, a učit se všímat si dobrých věcí. Zjistíme také, proč dělá radost i dávání, a sami to vyzkoušíme, třeba na dobročinném jarmarku nebo v kavárně, jejichž výtěžek darujeme.",
   "aktivity": [
-   "Deník tří dobrých věcí za den (týden nebo dva) a čeho jsem si všiml",
+   "Deník tří dobrých věcí: týden nebo dva si každý den zapíšu (nebo nakreslím) tři věci, které se povedly, a proč se povedly",
    "Mapa radosti: činnosti, místa, lidé, kteří mě nabíjejí",
-   "Radostná výzva pro někoho jiného (navazuje na 6.2.2.2 Dělám jiným radost)",
-   "Jak se dívat na nepovedený den: hledáme, co se přesto povedlo",
+   "Jak se dívat na nepovedený den: smutek a zlost jsou v pořádku, a když chceme, hledáme i to, co se přesto povedlo",
    "Společná akce radosti pro školu (překvapení, vzkazy, hudba o přestávce)",
    "Dopis vděčnosti: napíšu někomu, komu chci poděkovat, a předám mu ho osobně",
-   "Co dělá radost tělu: pohyb, pobyt venku, spánek. Malý pokus na sobě a záznam nálady"
+   "Co dělá radost tělu: pohyb, pobyt venku, spánek. Malé pozorování na sobě a záznam nálady (spánek neměníme, jen si ho zapíšeme)",
+   "Pokus „pro mě, nebo pro druhého“: jednou si drobnost nechám, jednou ji daruji a pokaždé si zapíšu náladu. Pak porovnáme s výzkumem, ve kterém se batolata víc radovala z dávání než z dostávání",
+   "Tajný kamarád: týden potajmu dělám radost jednomu spolužákovi a na konci se prozradíme",
+   "Dárek z toho, co umím: písnička, kresba, oprava nebo výpomoc pro někoho konkrétního",
+   "Možnost: dobročinný jarmark nebo kavárna. Děti vyrobí věci na prodej nebo připraví občerstvení, stanoví ceny, spočítají náklady a výtěžek, navrhnou, komu a jak by se dalo pomoci, vyberou organizaci a výtěžek jí osobně předají"
   ],
-  "dif1": "Radost přes hru, kresbu a pohyb, deník v obrázcích.",
-  "dif2": "Deník, hledání toho, co mě nabíjí, akce pro druhé.",
+  "dif1": "Radost zkoumáme hrou, kresbou a pohybem, deník kreslíme. Laskavost nebo dárek pro někoho blízkého, u jarmarku počítání mincí a prodej.",
+  "dif2": "Psaný deník; hledáme, co nás nabíjí; odhadujeme, co potěší konkrétního člověka. U jarmarku rozpočet, ceny, výtěžek a výběr organizace.",
   "dif3": "—",
   "inspirace": [
    {
@@ -512,14 +518,28 @@
    {
     "t": "Mongrain, Anselmo-Matthews (2012): replikace studie Seligmana a kol. (2005)",
     "u": "https://pubmed.ncbi.nlm.nih.gov/24469930/"
+   },
+   {
+    "t": "Aknin, Hamlin, Dunn (2012): Giving Leads to Happiness in Young Children, PLOS ONE",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3375233"
+   },
+   {
+    "t": "Dunn, Aknin, Norton (2008): Spending Money on Others Promotes Happiness, Science (shrnutí Stanford GSB)",
+    "u": "https://www.gsb.stanford.edu/insights/spending-happiness"
+   },
+   {
+    "t": "Aknin a kol. (2020): registrovaná replikace studie o utrácení pro druhé, J Pers Soc Psychol",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/32250135/"
    }
   ],
   "loni": "",
-  "pozn": "Deník tří dobrých věcí vychází ze cvičení Seligmana a kol. (2005). Replikace ukazuje, že účinek může být skromnější, než se původně uvádělo. Je to příjemný zvyk, ne terapie.",
-  "otazka": "Co mi dělá radost a jak si ji přinést do obyčejného dne?",
+  "pozn": "Deník tří dobrých věcí vychází ze cvičení Seligmana a kol. (2005). Replikace ukázala, že štěstí podobně zvedá i obyčejné vzpomínání na dobré věci a že účinek na depresi je skromnější, než se původně uvádělo. Je to příjemný zvyk, ne terapie. Deník je soukromý, nahlas se čte jen to, co dítě chce sdílet. Pokus s dáváním je dobrovolný a výsledek „mně víc radosti udělalo nechat si to“ je v pořádku. U pamlsků pozor na alergie, lze použít samolepky nebo drobnosti. Ve výzkumu dávala batolata (20 dětí) pamlsky loutce a jejich radost hodnotili dospělí z videa. Náš pokus je ukázka, ne opakování výzkumu. U dospělých replikace účinek dávání potvrzují, ale bývá menší (Aknin a kol. 2020). Tajný kamarád: dvojice losuje nebo určí průvodce tak, aby každé dítě někoho mělo; radost bez peněz a kupovaných dárků a bez vtípků na účet druhého; průvodce sleduje, aby nikdo nezůstal bez radosti. Jarmark nebo kavárna: odsouhlasí vedení školy; s horkou vodou pracuje dospělý; u jídla označit alergeny; peníze vybírají děti pod dohledem; organizaci vybírají z předem prověřeného výběru; kupujícím říct, komu výtěžek půjde; osobní předání domluvit s organizací a rodiči. Lze napojit na jarmarky a kavárny, které škola už dělá.",
+  "otazka": "Co mi dělá radost a proč radost přináší i dávání?",
   "pokrok": [
    "1. tr.: Vyjmenuje víc věcí, které mu dělají radost, a s podporou si na jednu najde čas.",
-   "2. tr.: Uvede i činnosti, které dělají radost jiným lidem. Sám si jednu radostnou činnost zařadí do týdne a řekne, co mu přinesla."
+   "2. tr.: Uvede i činnosti, které dělají radost jiným lidem. Sám si jednu radostnou činnost zařadí do týdne a řekne, co ho na ní baví samo o sobě, ne kvůli odměně nebo pochvale.",
+   "1. tr.: Vybere laskavost, dárek nebo společný čas pro někoho blízkého a řekne, čím by mohl potěšit právě jeho, i když jeho samotného by těšilo něco jiného.",
+   "2. tr.: Odhadne, co potěší konkrétního člověka, využije k tomu, co sám umí nebo má, a vysvětlí, proč si myslí, že to potěší právě jeho."
   ]
  },
  {
