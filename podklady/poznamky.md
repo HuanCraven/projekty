@@ -396,3 +396,9 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 ## 2026.12.11-02: Tělo v proměně – jádrem je cyklus
 - Matěj: název zůstává, téma je zaměřené hlavně na cyklus a menstruaci, kluci se v něm mají orientovat. Přepracováno: anotace, otázka, aktivity (model cyklu, prožívání a role kluků, menstruační potřeby s pokusem a výpočtem, kratší blok o dospívání kluků), pokrok.
 - Druhá kontrola agentem: doplněno dospívání holek mimo cyklus, role kluků u potřeb, pravidla k tamponům (jen princip), výhrady k pokusu, nikdy se neptat kdo už menstruuje, vedlejší cíl 5.1.1.1, kódy RVP označené jako částečné.
+
+## 2026.12.11-03: Vyrovnání obsahu tenkých témat
+- Matěj zvolil „doplnit tenká“: 22 témat 2. pololetí s aktivitami pod ~60 slov dostala 2–3 aktivity, vedlejší balíčky a ověřené inspirace (skript tools/obohat_tenka_2026-12-11.py).
+- Nezávislá kontrola agentem: sloučené duplicity (144, 146), aktivity přizpůsobené délce projektu (4 dny), bezpečnost (110 fotky, 136 vymyšlený případ, 133 nenatáčet, 161 bez skutečných peněz), vyřazené neopřené balíčky (139 6.2.2.1, 148 2.1.2.1), opravené mrtvé odkazy (ČAK, Nápady pro Šestku, NTM, ČSOS, Kunsthalle; odstraněny CO2 liga a Praha 3 PDF).
+- 117: „Souboj zobáků“ přepsán na „Zobáky a potrava“ (hra Clipbirds, nikdo nevypadává, stane se zapisovatelem).
+- Zbývá: 6 témat s 5 aktivitami nad 60 slov (106, 107, 109, 112, 160, 129); slabší inspirace u 110, 132, 148, 154; GHMP nabídka je pro 1. pololetí 2026/27.

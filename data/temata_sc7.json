@@ -62,7 +62,9 @@
   ],
   "vedlejsi": [
    "7.3.1.2 Spolupracuji v týmu",
-   "7.3.2.4 Uzavírám a vyhodnocuji projekt"
+   "7.3.2.4 Uzavírám a vyhodnocuji projekt",
+   "8.2.3.4 Dopravuji se",
+   "8.2.6.4 Poskytuji první pomoc"
   ],
   "urovne": "2",
   "sezona": "J (Mariánskohorské boudy)",
@@ -73,7 +75,9 @@
    "Plán: trasa, rozpočet, rozdělení rolí, krizový plán",
    "Výprava s prací v terénu a rozhovorem s odborníkem",
    "Řešení překážek na cestě a denní porada týmu",
-   "Výsledný produkt pro veřejnost (průvodce místem, výstava) a vyhodnocení"
+   "Výsledný produkt pro veřejnost (průvodce místem, výstava) a vyhodnocení",
+   "Orientace v terénu: mapa a buzola, orientační hra v okolí školy jako příprava",
+   "Bezpečnost výpravy: první pomoc, lékárnička a co dělat, když se někdo ztratí"
   ],
   "dif1": "—",
   "dif2": "Řízení rolí s podporou průvodce, denní porady, jednoduchý produkt.",
@@ -86,6 +90,10 @@
    {
     "t": "terénní práce a odborníci",
     "u": "https://static1.squarespace.com/static/560f2752e4b0521c79338465/t/5f831066473a9f011db4ffc1/1602424940340/ELED-StructureElementsOfExpedition-0815.pdf"
+   },
+   {
+    "t": "Český svaz orientačních sportů: orientační běh pro školy",
+    "u": "https://www.ceskyorientak.cz/skoly/"
    }
   ],
   "loni": "",
@@ -109,7 +117,9 @@
   ],
   "vedlejsi": [
    "7.3.2.1 Tvořím, testuji a upravuji nápady",
-   "7.3.2.4 Uzavírám a vyhodnocuji projekt"
+   "7.3.2.4 Uzavírám a vyhodnocuji projekt",
+   "8.2.2.1 Hospodařím s penězi",
+   "7.3.1.1 Inspiruji a získávám podporu"
   ],
   "urovne": "1,2,3",
   "sezona": "—",
@@ -117,22 +127,23 @@
   "anotace": "Co by se ve škole dalo zlepšit? Najdeme nápady, spočítáme, kolik by stály, uspořádáme kampaň a hlasování a vítězný nápad opravdu uskutečníme.",
   "aktivity": [
    "Hledání příležitostí: co ve škole chybí nebo nefunguje (dotazník, procházka)",
-   "Návrhy s rozpočtem a ověření s vedením, jestli se dají uskutečnit",
+   "Návrhy s rozpočtem a rozhovor s vedením a školníkem: kolik co stojí, kdo musí souhlasit a jestli se dá nápad uskutečnit",
    "Kampaň a hlasování (propojení s 45 Kampaň)",
    "Realizace vítězného návrhu",
-   "Vyhodnocení: co se povedlo, co ne, co bychom dělali jinak"
+   "Vyhodnocení: co se povedlo, co ne, co bychom dělali jinak",
+   "Prototyp a zkouška: vyzkoušet nápad v malém během projektu, než ho uskutečníme naplno"
   ],
   "dif1": "Malé zlepšení třídy nebo chodby, hlasování nad obrázky.",
   "dif2": "Návrhy s jednoduchým rozpočtem, hlasování, realizace.",
   "dif3": "Participativní rozpočet celé školy, jednání s vedením, řízení realizace.",
   "inspirace": [
    {
-    "t": "Praha 3",
-    "u": "https://www.praha3.cz/aktualne-z-trojky/zpravy/case:detailPdf/itemId:1178312/cgId:15623"
-   },
-   {
     "t": "praha1.cz",
     "u": "https://www.praha1.cz/?p=200064"
+   },
+   {
+    "t": "Školní Pébéčko: participativní rozpočet pro ZŠ a SŠ (brožura)",
+    "u": "https://uploads-ssl.webflow.com/5a61da42ae3f8f00019b46bd/61d5820b29349000c2d92ae8_S%CC%8Ckolni%CC%81%20Pe%CC%81be%CC%81c%CC%8Cko%20broz%CC%8Cura%20pro%20mail_digital.pdf"
    }
   ],
   "loni": "",
@@ -200,7 +211,9 @@
    "7.2.1.3 Promlouvám k ostatním skrze umění"
   ],
   "vedlejsi": [
-   "7.3.2.1 Tvořím, testuji a upravuji nápady"
+   "7.3.2.1 Tvořím, testuji a upravuji nápady",
+   "1.1.2.9 Učím se skrze umění",
+   "7.2.1.1 Pracuji s pozorností, veřejnou debatou a vlivem médií"
   ],
   "urovne": "1,2,3",
   "sezona": "L (street art venku)",
@@ -209,21 +222,22 @@
   "aktivity": [
    "Díla, která něco změnila: příklady a rozhovor",
    "Návštěva galerie nebo pomníků (GHMP veřejná plastika, Kunsthalle Praha)",
-   "Vlastní dílo s jedním sdělením: plakát, komiks, street art, performance",
+   "Vlastní dílo s jedním sdělením: skupiny vyberou problém ve škole nebo v okolí a zvolí techniku (plakát, komiks, street art křídou nebo jinými odstranitelnými materiály se souhlasem vlastníka plochy, performance)",
    "Výstava nebo akce ve veřejném prostoru (se souhlasem)",
-   "Rozhovor s diváky: co v nich dílo vyvolalo"
+   "Rozhovor s diváky: co v nich dílo vyvolalo",
+   "Plakáty, které měnily dějiny: rozbor plakátů ze sametové revoluce nebo z kampaní za práva"
   ],
   "dif1": "Společné velké dílo, kresba a malba, jedno jednoduché sdělení.",
   "dif2": "Vlastní dílo ve skupině, výstava, rozhovor s diváky.",
   "dif3": "Umění a společnost, debata „je umění nezbytné pro změnu?“, street art nebo performance.",
   "inspirace": [
    {
-    "t": "Kunsthalle Praha, programy pro školy",
-    "u": "https://kunsthallepraha.org/en/for-schools"
-   },
-   {
     "t": "GHMP, program k veřejné plastice",
     "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
+   },
+   {
+    "t": "Kunsthalle Praha: programy pro školy",
+    "u": "https://www.kunsthallepraha.org/cs/skoly"
    }
   ],
   "loni": "",
@@ -270,6 +284,10 @@
    {
     "t": "Education Endowment Foundation: vrstevnické doučování (peer tutoring)",
     "u": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/peer-tutoring"
+   },
+   {
+    "t": "JSNS (Člověk v tísni): Kdo jiný?, týmové projekty žáků",
+    "u": "https://www.jsns.cz/projekty/kdo-jiny"
    }
   ],
   "loni": "",
@@ -292,7 +310,8 @@
    "7.2.2.1 Prosazuji svůj záměr tam, kde se rozhoduje"
   ],
   "vedlejsi": [
-   "7.2.2.2 Využívám stávající pravidla k prosazování společenských změn"
+   "7.2.2.2 Využívám stávající pravidla k prosazování společenských změn",
+   "5.3.1.1 Umím mluvit"
   ],
   "urovne": "2,3",
   "sezona": "—",
@@ -303,15 +322,17 @@
    "Návrhy z participativního rozpočtu Prahy 6 v okolí školy: rozbor a výběr",
    "Vlastní návrh nebo petice: jak se píše a komu se dává",
    "Prezentace návrhu zastupiteli nebo úředníkovi",
-   "Vyhodnocení: co jsme se naučili o rozhodování ve městě"
+   "Vyhodnocení: co jsme se naučili o rozhodování ve městě",
+   "Simulace zastupitelstva: děti projednají a odhlasují vymyšlený návrh podle jednacího řádu",
+   "Kdo o čem v Praze rozhoduje: škola, městská část, magistrát, stát (třídění příkladů)"
   ],
   "dif1": "—",
   "dif2": "Návštěva radnice, výběr návrhu, jednoduchá petice ve škole.",
   "dif3": "Vlastní návrh do participativního rozpočtu (s dospělým), jednání s úřadem.",
   "inspirace": [
    {
-    "t": "Nápad pro Šestku",
-    "u": "https://www.komarekfoundation.org/en/news/support-the-transformation-of-the-space-in-front-of-na-okraji-kindegarden-in-the-napad-pro-sestku-vote"
+    "t": "Nápady pro Šestku: participativní rozpočet Prahy 6",
+    "u": "https://www.napadprosestku.cz/"
    }
   ],
   "loni": "",
@@ -358,6 +379,10 @@
    {
     "t": "ČŠI: participace žáků ve škole",
     "u": "https://www.csicr.cz/html/TZ_participace_zaku/resources/_pdfs_/a7e5307b3457d670083ee779dcb54818_19.pdf"
+   },
+   {
+    "t": "CEDU – Centrum pro demokratické učení",
+    "u": "https://www.cedu.cz"
    }
   ],
   "loni": "",
@@ -380,7 +405,9 @@
    "7.2.3.1 Měním chování pomocí úprav podmínek"
   ],
   "vedlejsi": [
-   "7.3.2.1 Tvořím, testuji a upravuji nápady"
+   "7.3.2.1 Tvořím, testuji a upravuji nápady",
+   "8.2.1.5 Zpracovávám data",
+   "2.2.3.1 Odolám manipulaci"
   ],
   "urovne": "2,3",
   "sezona": "—",
@@ -391,7 +418,9 @@
    "Kde nás postrkují v obchodě a na webu (i proti našemu zájmu)",
    "Návrh šťouchnutí ve škole (třídění odpadu, úklid, zhasínání)",
    "Měření před a po",
-   "Etika: kdy je postrkování v pořádku a kdy je to manipulace"
+   "Etika: kdy je postrkování v pořádku a kdy je to manipulace",
+   "Výchozí volba: pokus se dvěma uspořádáními (např. ovoce na začátku řady) po domluvě s jídelnou",
+   "Plakát, nebo šťouchnutí? Porovnat výzvu a úpravu prostředí na stejném problému"
   ],
   "dif1": "—",
   "dif2": "Příklady, návrh a měření jednoduchého šťouchnutí.",
@@ -543,7 +572,8 @@
    "Realizace slavnosti a řešení nečekaných situací",
    "Vyhodnocení slavnosti a celého pololetí",
    "Co se může pokazit: déšť, nemoc, zpoždění. Ke každému riziku záložní plán",
-   "Rozpočet a vyúčtování: tabulka příjmů a výdajů před akcí a po ní"
+   "Rozpočet a vyúčtování: tabulka příjmů a výdajů před akcí a po ní",
+   "Stanoviště pro mladší: každá skupina připraví jedno stanoviště s hrou nebo dílnou a vyzkouší ho předem"
   ],
   "dif1": "—",
   "dif2": "Organizace s podporou průvodce, jednoduchý plán a úkoly.",
@@ -574,7 +604,9 @@
   "vedlejsi": [
    "7.3.1.1 Inspiruji a získávám podporu",
    "7.1.1.4 Zvažuji, co mi aktivita přinese a vezme",
-   "7.2.3.2 Měním svět technologiemi a objevy"
+   "7.2.3.2 Měním svět technologiemi a objevy",
+   "8.3.3.3 Podnikám",
+   "8.2.2.1 Hospodařím s penězi"
   ],
   "urovne": "3",
   "sezona": "—",
@@ -585,7 +617,10 @@
    "Nápad a prototyp (MVP)",
    "Test na prvních zákaznících a úprava",
    "Setkání s podnikateli: jak začínali, co je to stálo",
-   "Prezentace nápadu porotě (pitch)"
+   "Prezentace nápadu porotě (pitch)",
+   "Kolik to stojí: náklady, cena a zisk prototypu v jednoduché tabulce",
+   "Když se nedaří: příběhy firem, které musely nápad změnit, a co z toho plyne",
+   "Mini-trh: předobjednávky bez peněz nebo prodej za školní měnu a vyhodnocení zájmu (skutečné peníze jen podle pravidel školy)"
   ],
   "dif1": "—",
   "dif2": "—",
@@ -594,6 +629,10 @@
    {
     "t": "Novinky.cz",
     "u": "https://www.novinky.cz/clanek/veda-skoly-skoly-se-mohou-hlasit-do-programu-ktere-pomahaji-studentum-se-vstupem-na-trh-prace-40007284"
+   },
+   {
+    "t": "UPOL: programy podnikavosti pro základní školy (Junior Achievement – Abeceda podnikání a další)",
+    "u": "https://centruminovacipdf.upol.cz/podnikavost/materialy/zakladni_skoly.pdf"
    }
   ],
   "loni": "",

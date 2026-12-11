@@ -56,7 +56,9 @@
    "6.3.2.1 Chráním přírodu a planetu"
   ],
   "vedlejsi": [
-   "6.3.1.2 Pomáhám zlepšovat svět"
+   "6.3.1.2 Pomáhám zlepšovat svět",
+   "8.2.1.5 Zpracovávám data",
+   "7.2.3.1 Měním chování pomocí úprav podmínek"
   ],
   "urovne": "1,2,3",
   "sezona": "J (Den Země)",
@@ -67,7 +69,9 @@
    "Podle analýzy vybrat jedno téma do hloubky a naplánovat činnosti",
    "Akce ke Dni Země pro školu nebo okolí",
    "Klimatické dezinformace: jak poznat nepravdivé tvrzení o klimatu",
-   "Eko-ateliér na zámku Troja (GHMP): tvorba z přírodních materiálů a recyklace (sezónu 2027 ověřit)"
+   "Eko-ateliér na zámku Troja (GHMP): tvorba z přírodních materiálů a recyklace (sezónu 2027 ověřit)",
+   "Měření ve škole: během projektu sledovat spotřebu elektřiny nebo vyhozené jídlo (vážení zbytků po domluvě s jídelnou, bez evidence, kdo co nesnědl), vyzkoušet jednu úpravu prostředí (štítky u vypínačů, popsané koše) a výsledky zakreslit do grafu",
+   "Rozhovor se školníkem nebo vedoucí jídelny: co škola už dělá a kde by se dalo ušetřit"
   ],
   "dif1": "Příroda kolem školy, třídění odpadu, péče o rostliny a zvířata.",
   "dif2": "Analýza školy, jedna akce, jednoduchá měření (kolik odpadu za týden).",
@@ -84,10 +88,6 @@
    {
     "t": "Atlas klimatické změny, Fakta o klimatu",
     "u": "https://epale.ec.europa.eu/cs/resource-centre/content/atlas-klimaticke-zmeny-zmeny-v-atmosfere-rizika-oteplovani"
-   },
-   {
-    "t": "Veronica",
-    "u": "https://nova.veronica.cz/wp-content/uploads/2025/12/Sbornik-aktivit-CO2-ligy.pdf"
    }
   ],
   "loni": "",
@@ -110,7 +110,9 @@
    "6.2.2.1 Pomáhám jiným"
   ],
   "vedlejsi": [
-   "6.3.1.1 Hledám, kde je třeba přispět"
+   "6.3.1.1 Hledám, kde je třeba přispět",
+   "5.1.1.1 Vnímám a přijímám druhé",
+   "6.2.2.2 Dělám jiným radost"
   ],
   "urovne": "1,2,3",
   "sezona": "—",
@@ -121,7 +123,9 @@
    "Návštěva organizace a rozhovor s pracovníky nebo dobrovolníky",
    "Zjistit skutečnou potřebu (zeptat se, ne odhadovat)",
    "Dobrovolnická akce podle zjištěné potřeby",
-   "Reflexe: co jsem se naučil o druhých a o sobě"
+   "Reflexe: co jsem se naučil o druhých a o sobě",
+   "Den v životě sociálního pracovníka nebo dobrovolníka: návštěva nebo rozhovor (u 3. trojročí i stínování na jedno dopoledne po domluvě)",
+   "Sbírka nebo výroba podle zjištěné potřeby organizace (navazuje na dobrovolnickou akci)"
   ],
   "dif1": "Pomoc v blízkém okolí (škola, mladší děti, zvířata), sbírka.",
   "dif2": "Návštěva organizace, akce podle potřeby, reflexe.",
@@ -130,6 +134,10 @@
    {
     "t": "European Volunteer Centre, manuál service learningu (česky)",
     "u": "https://europeanvolunteercentre.org/_files/ugd/7b7efb_98f7fd6f08674960b7d99f3eda696774.pdf"
+   },
+   {
+    "t": "HESTIA: dobrovolnictví a programy pro mladé",
+    "u": "https://www.hest.cz"
    }
   ],
   "loni": "",
@@ -154,7 +162,9 @@
   "vedlejsi": [
    "6.1.1.1 Držím se základů morálky",
    "7.2.1.3 Promlouvám k ostatním skrze umění",
-   "6.2.2.2 Dělám jiným radost"
+   "6.2.2.2 Dělám jiným radost",
+   "1.1.2.9 Učím se skrze umění",
+   "5.3.1.3 Vyjadřuji se písemně"
   ],
   "urovne": "1",
   "sezona": "J (15. 4.–13. 5.)",
@@ -165,7 +175,9 @@
    "Kruh „co je dobro a co zlo“: příklady ze školy a z pohádek",
    "Skutečný příběh člověka, který se zastal druhého",
    "Vlastní příběh s větvením: v klíčových místech čtenář volí a každá volba vede k jinému konci",
-   "Čtení příběhů mladším nebo rodičům (6.2.2.2 Dělám jiným radost)"
+   "Čtení příběhů mladším nebo rodičům (6.2.2.2 Dělám jiným radost)",
+   "Dramatizace jedné kapitoly: děti zahrají scénu a publikum hlasuje, jak má příběh pokračovat",
+   "Vlastní knížka: příběh s větvením ilustrujeme a svážeme"
   ],
   "dif1": "Společné čtení, kreslení, psaní ve skupinách s pomocí dospělého, dramatizace příběhu.",
   "dif2": "—",
@@ -174,6 +186,10 @@
    {
     "t": "Goodreads, anotace knihy",
     "u": "https://www.goodreads.com/book/show/27799100"
+   },
+   {
+    "t": "Twine: nástroj na psaní příběhů s větvením (pro průvodce, anglicky)",
+    "u": "https://twinery.org"
    }
   ],
   "loni": "",
@@ -195,7 +211,9 @@
    "6.2.3.1 Zastanu se druhého"
   ],
   "vedlejsi": [
-   "6.1.1.3 Jednám v souladu se svým svědomím"
+   "6.1.1.3 Jednám v souladu se svým svědomím",
+   "4.2.2.4 Sdílím a říkám si o pomoc",
+   "5.3.2.2 Komunikuji asertivně"
   ],
   "urovne": "2,3",
   "sezona": "—",
@@ -206,7 +224,9 @@
    "Divadlo fórum o šikaně: scéna skončí špatně, diváci vstupují a hledají řešení",
    "Program „Hurá, chyba“ podle Heroic Imagination Project (metodika DOX)",
    "Příběhy lidí, kteří se zastali druhých (spolužák, svědek, hrdina dějin)",
-   "Pravidla třídy: co udělám, když vidím, že někomu ubližují"
+   "Pravidla třídy: co udělám, když vidím, že někomu ubližují",
+   "Pět způsobů, jak zasáhnout bezpečně: ozvat se, odvést pozornost, zavolat dospělého, zapamatovat si, co se stalo (nenatáčet ani nefotit), a podpořit toho, komu ubližovali",
+   "Na koho se obrátit: mapa důvěryhodných dospělých ve škole a Linka bezpečí"
   ],
   "dif1": "—",
   "dif2": "Hraní situací, příběhy, pravidla třídy.",
@@ -219,6 +239,10 @@
    {
     "t": "DOX, Heroic Imagination Project (metodika ke stažení)",
     "u": "https://www.dox.cz/en/programmes-for-teachers"
+   },
+   {
+    "t": "Linka bezpečí: pomoc pro děti a materiály pro školy",
+    "u": "https://www.linkabezpeci.cz"
    }
   ],
   "loni": "",
@@ -290,7 +314,9 @@
    "6.1.1.5 Přijímám odpovědnost za své jednání"
   ],
   "vedlejsi": [
-   "6.1.1.3 Jednám v souladu se svým svědomím"
+   "6.1.1.3 Jednám v souladu se svým svědomím",
+   "4.2.3.3 Přijímám neúspěch a nepřízeň osudu",
+   "5.1.1.7 Řeším konflikty"
   ],
   "urovne": "1,2",
   "sezona": "—",
@@ -301,7 +327,9 @@
    "Co je dobrá omluva: rozbor omluv (od dětí, od firem, od politiků)",
    "Program „Hurá, chyba“ (DOX): chyba jako příležitost",
    "Hraní scének: jak se omluvit a jak omluvu přijmout",
-   "Náprava v praxi: každý udělá jednu malou nápravu"
+   "Náprava v praxi: každý udělá jednu malou nápravu",
+   "Chyby, které pomohly: objevy, které vznikly omylem, a chyby, které někdo musel napravit",
+   "Deník chyb: každý den projektu si zapsat jednu chybu a co mě naučila (jen pro sebe, sdílení dobrovolné)"
   ],
   "dif1": "Scénky a příběhy, slova omluvy, kreslení nápravy.",
   "dif2": "Kruh, rozbor omluv, náprava v praxi.",
@@ -310,6 +338,10 @@
    {
     "t": "DOX, materiály pro učitele",
     "u": "https://www.dox.cz/en/programmes-for-teachers"
+   },
+   {
+    "t": "Restorative Justice Council: co je restorativní přístup (anglicky)",
+    "u": "https://restorativejustice.org.uk/what-restorative-justice"
    }
   ],
   "loni": "",
@@ -332,7 +364,9 @@
    "6.1.1.4 Zvažuji, co je legální a legitimní"
   ],
   "vedlejsi": [
-   "6.3.2.4 Hájím rovná práva všech"
+   "6.3.2.4 Hájím rovná práva všech",
+   "8.2.7.1 Jsem právně gramotný",
+   "2.1.1.2 Posuzuji logiku a podloženost tvrzení"
   ],
   "urovne": "3",
   "sezona": "—",
@@ -343,15 +377,21 @@
    "Občanská neposlušnost: příběhy lidí, kteří porušili zákon kvůli spravedlnosti, a debata",
    "Listina základních práv a svobod: co chrání a jak",
    "Host: advokát (projekt Advokáti do škol České advokátní komory)",
-   "Odpovědnost za vlastní jednání: od kdy a za co odpovídám"
+   "Odpovědnost za vlastní jednání: od kdy a za co odpovídám",
+   "Simulovaný soud: vymyšlený případ s vymyšlenými jmény (žádné skutečné situace ze třídy) s rolemi soudce, státního zástupce, obhajoby a svědků",
+   "Ústavní soud: jak se lze ústavní stížností bránit, když jsou porušena práva z Listiny, a jeden skutečný případ, o kterém soud rozhodoval"
   ],
   "dif1": "—",
   "dif2": "—",
   "dif3": "Práce s textem Listiny, debata, rozhovor s advokátem, vlastní argumentace.",
   "inspirace": [
    {
-    "t": "Advokáti do škol (ČAK)",
-    "u": "https://www.cak.cz/assets/advokati_do_skol_2020_va4-kniha_ii_final_1.pdf"
+    "t": "Ústavní soud ČR",
+    "u": "https://www.usoud.cz"
+   },
+   {
+    "t": "Česká advokátní komora: Advokáti do škol",
+    "u": "https://www.cak.cz/advokati-do-skol"
    }
   ],
   "loni": "",
@@ -373,7 +413,9 @@
    "6.3.1.3 Stavím se společenskému zlu"
   ],
   "vedlejsi": [
-   "6.3.2.2 Chráním liberální demokracii"
+   "6.3.2.2 Chráním liberální demokracii",
+   "3.3.1.1 Vztahuji se ke kulturním kořenům",
+   "5.1.1.3 Přizpůsobím se nebo odolám sociálnímu tlaku"
   ],
   "urovne": "2,3",
   "sezona": "—",
@@ -384,7 +426,9 @@
    "Paměť národa: příběhy lidí, kteří se postavili",
    "Pomník Jana Husa a Pomník Jana Palacha (GHMP, program k veřejné plastice)",
    "Museum Kampa: umění vzniklé v těžkých dobách (programy pro školy ověřit)",
-   "Co bych dělal já: debata o odvaze a strachu"
+   "Co bych dělal já: debata o odvaze a strachu",
+   "Kameny zmizelých v okolí školy: kdo tu bydlel a co se mu stalo (vycházka a krátký text ke každému kameni, citlivě a přiměřeně věku)",
+   "Deník z doby okupace: čtení vybraných úryvků z Deníku mého bratra Petra Ginze a rozhovor o tom, jak se žilo dětem"
   ],
   "dif1": "—",
   "dif2": "Příběhy, návštěva pomníků, připravený rozhovor s pamětníkem.",
@@ -401,6 +445,18 @@
    {
     "t": "Museum Kampa",
     "u": "https://prague.eu/en/objevujte/museum-kampa/"
+   },
+   {
+    "t": "Paměť národa: vzdělávací materiály",
+    "u": "https://www.pametnaroda.cz/cs/vzdelavani"
+   },
+   {
+    "t": "Příběhy našich sousedů: rozhovory s pamětníky (určeno pro 8. a 9. třídu)",
+    "u": "https://www.pribehynasichsousedu.cz"
+   },
+   {
+    "t": "Wikipedie: Kameny zmizelých v Břevnově, Bubenči a Dejvicích (seznam)",
+    "u": "https://en.wikipedia.org/wiki/Stolpersteine_in_Prague-B%C5%99evnov,_Bubene%C4%8D_and_Dejvice"
    }
   ],
   "loni": "",
@@ -472,7 +528,8 @@
    "6.3.2.4 Hájím rovná práva všech"
   ],
   "vedlejsi": [
-   "6.2.3.1 Zastanu se druhého"
+   "6.2.3.1 Zastanu se druhého",
+   "5.1.1.1 Vnímám a přijímám druhé"
   ],
   "urovne": "2,3",
   "sezona": "—",
@@ -480,10 +537,12 @@
   "anotace": "Mají všichni stejná práva? Poznáme příběhy lidí, kteří o rovná práva bojovali, a budeme hledat, kde je nerovnost kolem nás. Můžeme zjistit, jak se po škole pohybuje člověk na vozíku, a navrhnout zlepšení.",
   "aktivity": [
    "Příběhy lidí, kteří bojovali za rovná práva",
-   "Průzkum přístupnosti školy (vozíček, kočárek, nevidomý) a návrh zlepšení",
+   "Průzkum přístupnosti školy (vozík, kočárek, nevidomý) a návrh zlepšení",
    "Mapa společenských stereotypů (DOX): předsudky a nálepky",
    "Hra „krok vpřed“: jak různé výchozí podmínky ovlivňují příležitosti",
-   "Kampaň nebo výstava pro školu"
+   "Kampaň nebo výstava pro školu",
+   "Práva dětí: která práva mají děti podle Úmluvy o právech dítěte a kde ve světě se nedodržují",
+   "Host: člověk s postižením nebo z organizace, která hájí rovná práva"
   ],
   "dif1": "—",
   "dif2": "Příběhy, průzkum přístupnosti, nálepky a předsudky.",
@@ -492,6 +551,10 @@
    {
     "t": "DOX, Mapa společenských stereotypů",
     "u": "https://www.dox.cz/en/programmes-for-teachers"
+   },
+   {
+    "t": "Amnesty International ČR: vzdělávání o lidských právech",
+    "u": "https://www.amnesty.cz/vzdelavani"
    }
   ],
   "loni": "",

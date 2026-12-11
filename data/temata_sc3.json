@@ -351,7 +351,9 @@
   ],
   "vedlejsi": [
    "3.3.2.2 Přijímám sebe sama",
-   "3.3.2.3 Buduji sebedůvěru"
+   "3.3.2.3 Buduji sebedůvěru",
+   "3.2.1.3 Vyjadřuji, co se ve mně děje",
+   "1.1.2.9 Učím se skrze umění"
   ],
   "urovne": "1,2,3",
   "sezona": "—",
@@ -362,15 +364,17 @@
    "Fotografický autoportrét: světlo, úhel, prostředí, co o mně fotka říká",
    "Koláž „kdo jsem“: zájmy, místa, lidé, věci, na kterých mi záleží",
    "Autoportrét v galerii: jak se zobrazovali umělci (návštěva galerie)",
-   "Výstava autoportrétů s krátkým textem, který napíše autor"
+   "Výstava autoportrétů s krátkým textem, který napíše autor (jen ve škole, fotky ne na web, každý souhlasí s vystavením)",
+   "Autoportrét bez tváře: zátiší z věcí, které mě vystihují, nakreslené nebo nafocené",
+   "Já dřív a teď: porovnat vlastní kresbu nebo fotku z dřívějška s dneškem a popsat, co se změnilo a co zůstalo (nepovinné, dítě si samo vybere, co ukáže)"
   ],
   "dif1": "Kresba a koláž, co mám rád, co umím, jednoduché popisky.",
   "dif2": "Více technik, srovnání sebe a pohledu druhých, krátký text o sobě.",
   "dif3": "Fotografie a digitální úprava, téma identity a toho, jak se prezentuju na sítích.",
   "inspirace": [
    {
-    "t": "GHMP Bílkova vila, program pro školy",
-    "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
+    "t": "SNG: metodický list Portrét a autoportrét ve výtvarném umění (slovensky, pro 2. stupeň)",
+    "u": "https://webumenia.sk/storage/uploads/Edu.SNG/Metodicke%20listy/metodicky_list_SNG_portret.pdf"
    }
   ],
   "loni": "",

@@ -72,11 +72,11 @@
   "anotace": "Proč jsou živé organismy takové, jaké jsou? Proč máme oči, proč se bojíme, proč si jsou sourozenci podobní? Poznáme evoluci a dědičnost a zjistíme, jak k tomu vědci došli.",
   "aktivity": [
    "Časová osa vývoje života natažená v měřítku přes chodbu",
-   "Přírodní výběr hrou: „ptáci“ sbírají barevné „brouky“ na různém podkladu",
+   "Maskování: „ptáci“ sbírají barevné „brouky“ na různém podkladu a sledujeme, kteří přežijí",
    "Dědičnost: které znaky máme po rodičích (jazyk do ruličky, ušní lalůčky) a proč to není tak jednoduché",
    "Návštěva přírodovědného muzea nebo zoo s pracovním úkolem",
    "Jak to víme: fosilie, DNA, pozorování a příběh jednoho objevu",
-   "Souboj zobáků: děti „krmí“ ptáky různými nástroji (kolíček, lžíce, pinzeta) a sledují, kdo přežije, když se změní potrava",
+   "Zobáky a potrava: děti jako „ptáci“ sbírají fazole nebo rýži kolíčkem, lžící či pinzetou. Kdo za minutu nasbírá aspoň 10 kusů, má v dalším kole „mládě“; kdo ne, stává se zapisovatelem dat. Po změně potravy sledujeme, kterých zobáků přibývá",
    "Jak vypadá buňka: pozorování mikroskopem (slupka cibule) a kresba"
   ],
   "dif1": "—",
@@ -160,7 +160,9 @@
    "2.3.3.1 Svět v různých měřítkách"
   ],
   "vedlejsi": [
-   "2.3.3.6 Jak funguje věda"
+   "2.3.3.6 Jak funguje věda",
+   "8.2.1.3 Pracuji s jednotkami",
+   "1.1.2.7 Učím se vědeckými metodami"
   ],
   "urovne": "1,2,3",
   "sezona": "—",
@@ -171,7 +173,9 @@
    "Mikroskop: buňky cibule, slina, voda z louže",
    "Měřítko v ruce: model sluneční soustavy nebo atomu v měřítku na hřišti",
    "Jak vidíme, co nevidíme: lupa, mikroskop, dalekohled, rentgen",
-   "Kniha nebo plakát „od nejmenšího po největší“"
+   "Kniha nebo plakát „od nejmenšího po největší“",
+   "Odhad měřítek: seřadit karty (virus, mravenec, člověk, Země, galaxie) podle velikosti, s průvodcem ověřit v The Scale of the Universe a najít, kde jsme se nejvíc spletli",
+   "Mikroskop z mobilu: kapka vody na objektivu poslouží jako lupa; nafotíme ve škole drobnosti, které okem nevidíme (předem vyzkoušet, nefunguje na každém telefonu)"
   ],
   "dif1": "Lupa a mikroskop, řazení věcí od malých po velké, hra s měřítkem.",
   "dif2": "Mikroskopování, model v měřítku, jednoduché mocniny deseti.",
@@ -184,6 +188,10 @@
    {
     "t": "AGI, Make Your Own Powers of Ten",
     "u": "https://lessonplanet.com/teachers/american-geosciences-institute-earth-science-week-make-your-own-powers-of-ten"
+   },
+   {
+    "t": "The Scale of the Universe 2 (interaktivní měřítko od kvarku po vesmír)",
+    "u": "https://htwins.net/scale2/"
    }
   ],
   "loni": "",
@@ -256,7 +264,9 @@
   ],
   "vedlejsi": [
    "2.3.2.1 Rozhlížím se po tom, co lidské poznání a konání nabízí",
-   "7.2.3.2 Měním svět technologiemi a objevy"
+   "7.2.3.2 Měním svět technologiemi a objevy",
+   "1.2.2.5 Dávám si věci do souvislostí",
+   "2.3.3.6 Jak funguje věda"
   ],
   "urovne": "1,2,3",
   "sezona": "—",
@@ -267,7 +277,10 @@
    "Dílna středověkého malíře (NG, Klášter sv. Anežky): jak se dělaly barvy a obrazy",
    "Jak se předává vědění: hra na tichou poštu × zápis × tisk",
    "Vynálezce v nás: navrhnout zlepšení obyčejné věci",
-   "Knihovna, archiv, muzeum: návštěva a otázka „jak se tu vědění uchovává“"
+   "Knihovna, archiv, muzeum: návštěva a otázka „jak se tu vědění uchovává“",
+   "Strom předchůdců: vybrat jednu dnešní věc (telefon, kolo, lék) a dohledat, na jakých objevech stojí",
+   "Ztracené vědění: co lidé uměli a co se dlouho nedařilo vysvětlit nebo zopakovat (např. odolnost římského betonu, pro 2. a 3. trojročí)",
+   "Časová schránka: co chceme předat dalším ročníkům a jak to uložit, aby se to dalo přečíst i za dvacet let"
   ],
   "dif1": "Příběhy vynálezů, stavění jednoduchých strojů, časová osa v obrázcích.",
   "dif2": "Časová osa, návštěvy, vlastní vynález.",
@@ -276,6 +289,10 @@
    {
     "t": "NG, program Dílna středověkého malíře",
     "u": "https://goout.net/pl/bilety/skoly-dilna-stredovekeho-malire/udkmb/"
+   },
+   {
+    "t": "Národní technické muzeum: aktivity a vzdělávání",
+    "u": "https://www.ntm.cz/aktivity-a-vzdelavani"
    }
   ],
   "loni": "",
@@ -543,7 +560,9 @@
   "vedlejsi": [
    "2.1.1.2 Posuzuji logiku a podloženost tvrzení",
    "2.2.3.1 Odolám manipulaci",
-   "6.3.2.2 Chráním liberální demokracii"
+   "6.3.2.2 Chráním liberální demokracii",
+   "2.1.2.2 Posuzuji důvěryhodnost zdrojů informací",
+   "7.2.1.1 Pracuji s pozorností, veřejnou debatou a vlivem médií"
   ],
   "urovne": "2,3",
   "sezona": "—",
@@ -554,7 +573,9 @@
    "Newspeak: jak se slova mění, aby zakryla skutečnost",
    "Cenzorská dílna: přepsat zprávu propagandisticky a zpět",
    "Psaní: komentář nebo esej s argumentací proti propagandě",
-   "Samizdatový sborník: texty, ilustrace, vlastní „tajné“ vydání"
+   "Samizdatový sborník: texty, ilustrace, vlastní „tajné“ vydání",
+   "Propaganda dnes: stejnými otázkami (kdo mluví, komu, jakou emoci vyvolává, co zamlčí) rozebrat reklamy a příspěvky ze sítí",
+   "Zakázané knihy: proč režim zakazoval konkrétní autory a jak lidé knihy přesto šířili (samizdat, exil)"
   ],
   "dif1": "—",
   "dif2": "Rozbor plakátů, jednoduchý přepis zprávy, sborník.",
@@ -571,6 +592,10 @@
    {
     "t": "Propaganda v kostce",
     "u": "https://jsns.cz/nove/lekce/propaganda_v_popularni_hudbe/aktivita_propaganda-v-popularni-hudbe_03_propaganda-v-kostce.pdf"
+   },
+   {
+    "t": "Libri prohibiti: knihovna samizdatové a exilové literatury",
+    "u": "https://www.libpro.cz"
    }
   ],
   "loni": "",
@@ -592,7 +617,9 @@
   ],
   "vedlejsi": [
    "2.1.2.1 Mám přehled o zdrojích informací",
-   "2.1.1.1 Rozlišuji druhy tvrzení"
+   "2.1.1.1 Rozlišuji druhy tvrzení",
+   "2.1.2.2 Posuzuji důvěryhodnost zdrojů informací",
+   "8.2.4.1 Využívám digitální technologie"
   ],
   "urovne": "1,2",
   "sezona": "—",
@@ -603,7 +630,9 @@
    "Fakt, názor, nebo reklama? Třídění výroků z časopisů a internetu",
    "Upravená fotka: jak se dá obrázek změnit a jak to poznat",
    "Kde se berou zprávy: návštěva redakce nebo rozhovor s novinářem",
-   "Vlastní dětské noviny, kde ke každé zprávě patří zdroj"
+   "Vlastní dětské noviny, kde ke každé zprávě patří zdroj",
+   "Odkud je ten obrázek: zpětné vyhledávání obrázku a hledání původního zdroje (ukázka s průvodcem)",
+   "Dvě pravdy a jedna lež: tým dostane tři zprávy, jedna je vymyšlená, a hledá důkazy, která to je"
   ],
   "dif1": "Hra na detektivy, třídění pravda × výmysl, obrázky a krátké texty.",
   "dif2": "Fakt × názor × reklama, ověřování ve dvou zdrojích, vlastní noviny.",
@@ -612,6 +641,14 @@
    {
     "t": "DOX, Data detox a další materiály pro učitele",
     "u": "https://www.dox.cz/en/programmes-for-teachers"
+   },
+   {
+    "t": "Zvol si info: workshopy a materiály k mediální gramotnosti",
+    "u": "https://zvolsi.info/"
+   },
+   {
+    "t": "News Literacy Project: Checkology (lekce ověřování zpráv, anglicky)",
+    "u": "https://get.checkology.org"
    }
   ],
   "loni": "",
