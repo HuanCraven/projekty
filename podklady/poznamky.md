@@ -392,3 +392,7 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - Doplněné znalosti CJS-CJS-005-ZV5-031 a MAT-MAT-004-ZV5-009; inspirace Better Health Channel, healthdirect, WHO růstové grafy, Standardy WHO/BZgA.
 - Název tématu zatím beze změny (rozhoduje Matěj).
 - Nezávislá kontrola agentem 11. 12.: opraveno tvrzení o výšce (holky kolem 11 let v průměru jen o kousek vyšší, WHO), odstraněn stereotyp svaly × postava, doplněné zdroje pro holky, opravené odkazy (healthdirect, WHO, česká verze Standardů, popisek lekce Konsent).
+
+## 2026.12.11-02: Tělo v proměně – jádrem je cyklus
+- Matěj: název zůstává, téma je zaměřené hlavně na cyklus a menstruaci, kluci se v něm mají orientovat. Přepracováno: anotace, otázka, aktivity (model cyklu, prožívání a role kluků, menstruační potřeby s pokusem a výpočtem, kratší blok o dospívání kluků), pokrok.
+- Druhá kontrola agentem: doplněno dospívání holek mimo cyklus, role kluků u potřeb, pravidla k tamponům (jen princip), výhrady k pokusu, nikdy se neptat kdo už menstruuje, vedlejší cíl 5.1.1.1, kódy RVP označené jako částečné.
