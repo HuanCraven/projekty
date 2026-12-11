@@ -560,16 +560,20 @@
   "urovne": "2",
   "sezona": "J (březen/duben)",
   "puvod": "K (Honza, Bára)",
-  "anotace": "Co se děje s tělem v dospívání? Budeme mluvit o růstu, hormonech i menstruaci a o tom, jak o sebe pečovat. Chceme se naučit mluvit o svém těle bez studu a přijímat jeho proměny. Otázky můžeš psát i anonymně.",
+  "anotace": "Projekt je pro holky i kluky a obojí v něm má stejný prostor. Proč se mění hlas, odkud se berou pupínky a proč někdo vyroste o deset centimetrů za rok a někdo jiný až později? Zjistíme, jak hormony mění tělo kluků i holek: růstový skok, hlas, ochlupení, pot a pupínky, prsa, menstruace, erekce a noční výrony. Naučíme se o sebe pečovat a mluvit o těle bez studu a bez posměchu. Otázky můžeš psát i anonymně.",
   "aktivity": [
-   "Diskusní aktivity na začátku (souhlasím × nesouhlasím), aby se ukázalo, co děti vědí a co je zajímá",
-   "Jak funguje tělo v dospívání: hormony, růst, menstruační cyklus, péče o sebe",
-   "Host: porodní asistentka nebo lékařka. Otázky jí děti napíšou předem a anonymně",
-   "Průzkum ve škole: jak škola plní, co ukládá vyhláška, a návrh zlepšení pro vedení školy",
-   "Moje tělo, moje pravidla: sebepřijetí, srovnávání se s ostatními a s tím, co vidím na sítích"
+   "Úvodní hra Pravda, nebo mýtus? o dospívání kluků i holek: hlasuje se kartičkami naslepo nebo na lístky, jen u obecných tvrzení. Ukáže, co děti vědí a co je zajímá",
+   "Jak funguje tělo v dospívání u kluků i holek: správné názvy pohlavních orgánů, hormony (hlavně testosteron a estrogen, spouští je mozek), první znaky (růst prsou, růst varlat), růstový skok, mutace hlasu, ochlupení, pot a akné, menstruace, erekce a noční výrony (poluce); proč to souvisí se schopností mít jednou děti a proč přichází v různém věku",
+   "Co se mění uvnitř: nálady, stud, potřeba soukromí, první zamilovanost; co s tím, když je toho moc",
+   "Růstový skok v datech: z růstových grafů WHO děti vyčtou, kdy rychle rostou holky a kdy kluci a proč jsou holky kolem 11 let v průměru o kousek vyšší. Pracujeme jen s grafy, nikdy s výškou či váhou dětí ze třídy",
+   "Péče o sebe v praxi: hygiena po sportu, deodorant, péče o pleť, holení, menstruační potřeby a jak je používat, spánek a jídlo při růstu; skupiny připraví krátký „návod pro mladší“",
+   "Host: lékař/lékařka nebo porodní asistentka, ideálně muž i žena. Otázky jim děti napíšou předem a anonymně",
+   "Na co by se kluci chtěli zeptat holek a naopak: skupiny anonymně sepíšou otázky, průvodce je předem projde, vytřídí posměšné a osobní a odpoví na ně",
+   "Průzkum ve škole: co potřebují holky (menstruační potřeby podle vyhlášky) i kluci (sprchy, soukromí v šatnách, deodorant po tělocviku); děti připraví návrh zlepšení pro vedení školy. Žádné otázky na vlastní tělo nebo menstruaci, dívčí toalety mapují holky nebo průvodkyně",
+   "Moje tělo je v pořádku: těla se liší a ideály krásy se mění v čase i mezi kulturami; ideály ze sítí (výška, svaly, hubenost, pleť, ochlupení) a jak tlačí na kluky i holky; moje hranice a na koho se obrátit, když mě něco trápí"
   ],
   "dif1": "—",
-  "dif2": "Rozhodnout, zda budou skupiny smíšené, nebo oddělené. Věcný jazyk, prostor pro anonymní otázky, spolupráce s rodiči (informovat je předem).",
+  "dif2": "Rozhodnout, zda budou skupiny smíšené, nebo oddělené; osvědčuje se společný výklad a zvlášť čas na otázky. Pokud to jde, ať projekt vede průvodce i průvodkyně. Věcný jazyk, prostor pro anonymní otázky (anonymní lístky píšou všichni, případně je průvodce přepíše, aby nešlo poznat písmo), spolupráce s rodiči (informovat je předem).",
   "dif3": "—",
   "inspirace": [
    {
@@ -577,18 +581,42 @@
     "u": "https://mzd.gov.cz/tiskove-centrum-mz/novela-vyhlasky-ministerstva-zdravotnictvi-zajisti-menstruacni-potreby-pro-divky-ve-skolach/"
    },
    {
-    "t": "Šance dětem: Žádná tabu před tabulí",
+    "t": "Konsent: lekce Menstruace (pro 6.–9. tř., vybírat), přes Šance dětem",
     "u": "https://sancedetem.cz/sites/default/files/2025-07/Menstruace_Konsent_Zadna-tabu-pred-tabuli-.pdf"
+   },
+   {
+    "t": "Better Health Channel (Victoria): Is my body normal? Boys",
+    "u": "https://www.betterhealth.vic.gov.au/health/healthyliving/Is-my-body-normal-Boys"
+   },
+   {
+    "t": "healthdirect (Austrálie): Puberty for boys",
+    "u": "https://www.healthdirect.gov.au/life-stages/teenagers-health/puberty-for-boys"
+   },
+   {
+    "t": "Better Health Channel (Victoria): Is my body normal? Girls",
+    "u": "https://www.betterhealth.vic.gov.au/health/healthyliving/Is-my-body-normal-Girls"
+   },
+   {
+    "t": "healthdirect (Austrálie): Puberty for girls",
+    "u": "https://www.healthdirect.gov.au/puberty-for-girls"
+   },
+   {
+    "t": "WHO: růstové grafy 5–19 let, výška podle věku (medián se ve skoku vyhlazuje, roční přírůstek v grafu je menší než u jednotlivce)",
+    "u": "https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age"
+   },
+   {
+    "t": "WHO Evropa a BZgA (BIÖG): Standardy sexuální výchovy v Evropě (česky), matice 9–12 let",
+    "u": "https://whocc.bioeg.de/fileadmin/user_upload/Dokumente/BZgA_Standards_Czech.pdf"
    }
   ],
   "loni": "",
-  "pozn": "Od 1. 1. 2026 musí mít školní toalety pro dívky starší 9 let menstruační potřeby. Děti můžou zmapovat, jak to funguje u nás. Rozhodnout, zda budou skupiny smíšené, nebo oddělené; rodiče informovat předem.",
-  "otazka": "Co se děje s mým tělem v dospívání?",
+  "pozn": "Projekt je pro kluky i holky; kluci o dospívání ve škole často slyší méně, proto mají v aktivitách stejný prostor. Od 1. 1. 2026 musí mít školní toalety, které užívají žákyně starší 9 let, menstruační potřeby; děti můžou zmapovat, jak to funguje u nás, a doplnit, co ve škole potřebují kluci. Odkazy v inspiraci jsou podklady pro průvodce, ne pro děti (obsahují i témata pro starší). Rodiče informovat předem.",
+  "otazka": "Co se děje s tělem kluků a holek v dospívání?",
   "pokrok": [
-   "2. tr.: Vysvětlí, co přináší dospívání, a popíše základy reprodukce.",
-   "Na obecných příkladech, ne na sobě, rozliší, co člověk na sobě může ovlivnit (péče, chování) a co ne (výška, tempo dospívání)."
+   "2. tr.: Vysvětlí, co přináší dospívání klukům i holkám, a popíše, jak souvisí se schopností mít jednou děti.",
+   "2. tr.: Na obecných příkladech, ne na sobě, rozliší, co člověk na sobě může ovlivnit (péče, chování) a co ne (výška, tempo dospívání)."
   ],
-  "reflexe": "Anonymní lístečky: na konci napíše jednu věc, kterou teď ví, a jednu otázku, která mu zůstala. Co na sobě přijímá snadno a co obtížněji, si může zapsat jen pro sebe."
+  "reflexe": "Anonymní lístečky: na konci každý napíše jednu věc, kterou se dozvěděl/a, a jednu otázku, která mu/jí zůstala. Co na sobě přijímá snadno a co obtížněji, si může zapsat jen pro sebe; tenhle lístek se neodevzdává."
  },
  {
   "id": 160,

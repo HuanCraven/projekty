@@ -386,3 +386,9 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
   kamaráda a jarmark, přesnější popis výzkumů, vodítka podle u1/u2). Neověřeno: právní požadavky na prodej jídla.
 - Verze 2026.12.10-02: přepínač pololetí přidán i do přilepené lišty s filtry („Pololetí: 1. 2.“ před ScioCíli),
   protože horní řádek s pololetím po posunutí stránky ujede (požadavek Matěje). Oba přepínače se synchronizují.
+
+## 2026.12.11-01: Tělo v proměně pro kluky i holky
+- Na pokyn Matěje: anotace výslovně uvádí, že projekt je pro obě pohlaví; aktivity doplněné o dospívání kluků (mutace hlasu, ochlupení, erekce, noční výrony, holení), u holek prsa a menstruační hygiena, správné názvy, duševní změny, hranice a na koho se obrátit, bezpečnost anonymních otázek, růstový skok z grafů WHO, péči o sebe, vzájemné anonymní otázky kluci × holky, průzkum potřeb kluků ve škole.
+- Doplněné znalosti CJS-CJS-005-ZV5-031 a MAT-MAT-004-ZV5-009; inspirace Better Health Channel, healthdirect, WHO růstové grafy, Standardy WHO/BZgA.
+- Název tématu zatím beze změny (rozhoduje Matěj).
+- Nezávislá kontrola agentem 11. 12.: opraveno tvrzení o výšce (holky kolem 11 let v průměru jen o kousek vyšší, WHO), odstraněn stereotyp svaly × postava, doplněné zdroje pro holky, opravené odkazy (healthdirect, WHO, česká verze Standardů, popisek lekce Konsent).
