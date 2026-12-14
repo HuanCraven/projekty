@@ -470,3 +470,13 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 
 ## 2026.12.14-10
 - 14: bez upozornění na dotaz, kdo menstruuje (Matěj: kolegové to vědí). Jarmarky a veřejné sbírky neřešíme, škola je dělá dlouhodobě.
+
+## 2026.12.14-11: jádro tématu, volnost pro průvodce, méně vodítek (Matěj)
+- Každé téma má 4–5 aktivit jako „Jádro tématu (doporučení)“ a zbytek jako „Další nápady – podle času a zájmu dětí“ (pole `jadro` = počet prvních aktivit; zobrazuje build_web.py).
+- Aktivity zkrácené na nápad, bez předepsaného postupu, minutáže a samozřejmých bezpečnostních rad; poznámky pro průvodce kratší. Zůstávají obsahová fakta a neintuitivní upozornění.
+- Vodítka pokroku: nejvýš jedno na trojročí, vždy označené (109 místo 144).
+- „Ověřit nabídku“ u inspirací se nepíše – jsou to nápady, průvodci si je prověří sami.
+- 36: odstraněna aktivita Simulovaný soud (rozpor s poznámkou, simulace soudu byla v 1. pololetí).
+- Nezávislá kontrola: jádro sladěné s anotacemi (u ~20 témat), vrácená obsahová fakta (např. 5, 14, 24, 33, 39, 45).
+- Pravidla pro úpravy témat doplněna: (14) anotace musí mít oporu v jádru; (15) katalog doporučuje, nepředepisuje – průvodce má volnost.
+- Délka témat: medián 177 slov, rozsah 117–337 (dřív 144–642 bez poznámek).

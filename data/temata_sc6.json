@@ -19,14 +19,13 @@
   "puvod": "K (Patrik)",
   "anotace": "Prostor kolem nás patří všem – ale kdo se o něj stará? Zmapujeme okolí školy: co je rozbité, zanedbané nebo by mohlo být lepší. Zjistíme, kdo za co odpovídá, nahlásíme závady úřadu a budeme sledovat, co se stane. Naplánujeme vlastní malou úpravu se souhlasem vlastníka, uděláme ji a zamyslíme se, co z toho vydrží. Možná uspořádáme i opravnu pro sousedy.",
   "aktivity": [
-   "Procházka a mapa okolí školy: co je rozbité, špinavé nebo zanedbané a co je naopak hezké; fotky míst a značky do mapy",
-   "Čí to je a kdo to opraví: vlastník a správce (městská část, magistrát, technická správa, majitel domu); rozhovor nebo dopis úředníkovi, který se stará o veřejný prostor",
-   "Nahlásit závadu: společně podat podnět pod jménem třídy a průvodce (ne dětí) přes aplikaci nebo e-mail úřadu a sledovat, jestli a kdy se vyřeší (výsledek dopsat i po projektu); podněty bývají veřejné, proto na fotkách nejsou lidé ani SPZ",
-   "Plán vlastní úpravy: vybrat jedno místo, zjistit, co smíme (souhlas vlastníka), rozpočet, materiál, role a časový plán",
-   "Úprava v praxi: úklid, výsadba, vyčištění nebo nátěr vodou ředitelnou barvou se souhlasem vlastníka (např. v rámci jarní akce Ukliďme Česko)",
-   "Repair Café pro sousedy: děti s dospělými opravují věci, které lidé přinesou (s partnerem, který opravny pořádá)",
-   "Proč se věci ničí a proč na tom záleží: teorie rozbitých oken a co o ní víme (pokusy ji podporují i zpochybňují); debata, jak udržet, co jsme opravili",
-   "Reflexe: co jsme změnili, kdo nám pomohl, co úřad udělal a co ne, a co bychom příště dělali jinak"
+   "Procházka a mapa okolí školy: co je zanedbané a co hezké",
+   "Čí to je a kdo to opraví: vlastník, správce, úředník",
+   "Nahlásit závadu úřadu pod jménem třídy a průvodce a sledovat, co se stane (podněty bývají veřejné – bez jmen dětí, lidí a SPZ na fotkách)",
+   "Vlastní úprava místa se souhlasem vlastníka: plán a provedení",
+   "Proč se věci ničí: teorie rozbitých oken a co o ní víme",
+   "Repair Café pro sousedy",
+   "Reflexe: co jsme změnili a co úřad udělal"
   ],
   "dif1": "—",
   "dif2": "Mapa okolí, hlášení závady s pomocí dospělého, úklid nebo výsadba, rozhovor s úředníkem.",
@@ -46,14 +45,14 @@
    }
   ],
   "loni": "",
-  "pozn": "Děti nedělají údržbu za školu a nejde ani o kurz řemesla (to je téma Vyrobeno vlastníma rukama z 1. pololetí): samy vybírají, co a proč upraví, a hlavním obsahem je, jak funguje péče o veřejný prostor a kdo o něm rozhoduje. Odvoz pytlů domluvit předem s městskou částí.",
+  "pozn": "Děti nedělají údržbu za školu: samy vybírají, co a proč upraví, a hlavním obsahem je, kdo se o veřejný prostor stará a kdo o něm rozhoduje. Odvoz pytlů je dobré domluvit předem s městskou částí.",
   "otazka": "Komu patří prostor kolem nás a kdo se o něj stará?",
   "pokrok": [
    "2. tr.: Najde v okolí zanedbané místo a se souhlasem vlastníka ho s ostatními zvelebí.",
-   "3. tr.: Zjistí, kdo za místo odpovídá, podá podnět úřadu a vysvětlí, co se s ním stalo.",
-   "3. tr.: Vysvětlí teorii rozbitých oken i to, proč ji někteří vědci zpochybňují."
+   "3. tr.: Zjistí, kdo za místo odpovídá, podá podnět a vysvětlí, co se s ním stalo."
   ],
-  "reflexe": "Fotky před a po a krátký zápis „co jsme udělali, co udělal úřad a jak to vydrží“."
+  "reflexe": "Fotky před a po a krátký zápis „co jsme udělali, co udělal úřad a jak to vydrží“.",
+  "jadro": 4
  },
  {
   "id": 130,
@@ -76,12 +75,12 @@
   "anotace": "Jak naše škola zachází s energií, odpadem a jídlem? Zjistíme to, vybereme, co chceme zlepšit, a změnu opravdu uděláme. Naučíme se také poznat nepravdivé zprávy o klimatu. Projekt končí kolem Dne Země.",
   "aktivity": [
    "Ekotým a analýza školy: odpad, energie, voda, jídlo",
-   "Podle analýzy vybrat jedno téma do hloubky a naplánovat činnosti",
-   "Akce ke Dni Země pro školu nebo okolí",
-   "Klimatické dezinformace: jak poznat nepravdivé tvrzení o klimatu",
-   "Eko-ateliér na zámku Troja (GHMP): tvorba z přírodních materiálů a recyklace (sezónu 2027 ověřit)",
-   "Měření ve škole: během projektu sledovat spotřebu elektřiny nebo vyhozené jídlo (vážení zbytků po domluvě s jídelnou, bez evidence, kdo co nesnědl), vyzkoušet jednu úpravu prostředí (štítky u vypínačů, popsané koše) a výsledky zakreslit do grafu",
-   "Rozhovor se školníkem nebo vedoucí jídelny: co škola už dělá a kde by se dalo ušetřit"
+   "Výběr jednoho tématu a plán",
+   "Měření spotřeby elektřiny nebo vyhozeného jídla před a po jedné úpravě, graf (bez evidence, kdo co nesnědl)",
+   "Klimatické dezinformace: jak poznat nepravdivé tvrzení",
+   "Akce ke Dni Země",
+   "Rozhovor se školníkem nebo vedoucí jídelny",
+   "Eko-ateliér na zámku Troja (GHMP)"
   ],
   "dif1": "Příroda kolem školy, třídění odpadu, péče o rostliny a zvířata.",
   "dif2": "Analýza školy, jedna akce, jednoduchá měření (kolik odpadu za den).",
@@ -104,10 +103,11 @@
   "pozn": "Postup programu Ekoškola (ekotým, analýza, plán, realizace).",
   "otazka": "Jak naše škola zachází s planetou a co můžeme změnit?",
   "pokrok": [
-   "1. tr.: Při změně ve škole netřídí odpad a nešetří vodu jen na pokyn, ale řekne, proč to dělá.",
+   "1. tr.: Řekne, proč třídí odpad nebo šetří vodu, a nedělá to jen proto, že se to má.",
    "2. tr.: Najde ve svém životním stylu jednu příležitost ke zlepšení a uskuteční ji.",
    "3. tr.: Vysvětlí, podle jakých kritérií tým změnu vybral a jak snižuje ekologickou stopu."
-  ]
+  ],
+  "jadro": 5
  },
  {
   "id": 131,
@@ -129,13 +129,13 @@
   "puvod": "K (Eliška), Pz IZS a dárcovství krve",
   "anotace": "Kdo v našem okolí potřebuje pomoc a kdo pomáhá? Poznáme neziskové organizace a dobrovolníky, zeptáme se, co lidé opravdu potřebují, a pak pomůžeme. Na konci se ohlédneme, co jsme se naučili o druhých i o sobě.",
   "aktivity": [
-   "Kdo pomáhá v našem okolí: mapa neziskovek a služeb",
+   "Mapa neziskovek a služeb v okolí",
    "Návštěva organizace a rozhovor s pracovníky nebo dobrovolníky",
-   "Zjistit skutečnou potřebu (zeptat se, ne odhadovat)",
+   "Zjistit skutečnou potřebu: zeptat se, ne odhadovat",
    "Dobrovolnická akce podle zjištěné potřeby",
-   "Reflexe: co jsem se naučil o druhých a o sobě",
-   "Den v životě sociálního pracovníka nebo dobrovolníka: návštěva nebo rozhovor (u 3. trojročí i stínování na jedno dopoledne po domluvě s organizací, bez kontaktu s klienty a jejich údaji)",
-   "Sbírka nebo výroba podle zjištěné potřeby organizace (navazuje na dobrovolnickou akci)"
+   "Den v životě sociálního pracovníka nebo dobrovolníka (ve 3. trojročí i stínování)",
+   "Sbírka nebo výroba podle potřeby organizace",
+   "Reflexe: co jsem se naučil o druhých a o sobě"
   ],
   "dif1": "Pomoc v blízkém okolí (škola, mladší děti, zvířata), sbírka.",
   "dif2": "Návštěva organizace, akce podle potřeby, reflexe.",
@@ -157,7 +157,8 @@
    "1. tr.: Než pomůže, zeptá se, jestli o to druhý stojí, a ví, koho přivolat v nouzi.",
    "2. tr.: Rozliší, jestli druhý potřebuje povzbudit, poradit, nebo prakticky pomoci.",
    "3. tr.: Rozliší, kdy pomoc zvládne sám a kdy je lepší zprostředkovat odbornou pomoc, a vysvětlí proč."
-  ]
+  ],
+  "jadro": 4
  },
  {
   "id": 132,
@@ -181,13 +182,13 @@
   "puvod": "K (Jana, Eva), přepracováno 8. 12.",
   "anotace": "Přečteme si pohádku Mrkev ho vcucla pod zem, která má tři různé konce, a budeme si povídat o tom, co je dobro a co zlo. Pak napíšeme vlastní příběh, ve kterém si čtenář vybírá, jestli se hrdina zlu postaví.",
   "aktivity": [
-   "Čtení knihy Mrkev ho vcucla pod zem a hádanky na konci kapitol",
-   "Kruh „co je dobro a co zlo“: příklady ze školy a z pohádek",
+   "Čtení knihy Mrkev ho vcucla pod zem a hádanky",
+   "Kruh „co je dobro a co zlo“",
+   "Vlastní příběh s větvením",
+   "Dramatizace kapitoly s hlasováním publika",
    "Skutečný příběh člověka, který se zastal druhého",
-   "Vlastní příběh s větvením: v klíčových místech čtenář volí a každá volba vede k jinému konci",
-   "Čtení příběhů mladším nebo rodičům",
-   "Dramatizace jedné kapitoly: děti zahrají scénu a publikum hlasuje, jak má příběh pokračovat",
-   "Vlastní knížka: příběh s větvením ilustrujeme a svážeme"
+   "Vlastní knížka: ilustrace a vazba",
+   "Čtení příběhů mladším nebo rodičům"
   ],
   "dif1": "Společné čtení, kreslení, psaní ve skupinách s pomocí dospělého, dramatizace příběhu.",
   "dif2": "—",
@@ -206,9 +207,9 @@
   "pozn": "Kniha: Petr Stančík, Mrkev ho vcucla pod zem (2013), interaktivní pohádka se třemi konci.",
   "otazka": "Co udělám, když se děje něco zlého?",
   "pokrok": [
-   "Pozná v příběhu i na příkladech ze školy (bez jmen), kdy někdo ubližuje, a řekne, co by mohl udělat.",
-   "Ve vlastním příběhu nebo scénce ukáže, jak se hrdina může zastat: slovně zasáhne, odvede kamaráda pryč nebo přivolá dospělého."
-  ]
+   "1. tr.: Ve vlastním příběhu nebo scénce ukáže, jak se hrdina může zastat druhého (řekne to nahlas, odvede kamaráda, přivolá dospělého)."
+  ],
+  "jadro": 4
  },
  {
   "id": 133,
@@ -230,13 +231,13 @@
   "puvod": "N",
   "anotace": "Proč často nikdo nepomůže, i když se kolem děje něco špatného? Budeme zkoumat odvahu i to, proč lidé jen přihlížejí, a hrát situace, ve kterých se dá zastat druhého. V divadle si bezpečně vyzkoušíme různá řešení.",
   "aktivity": [
-   "Efekt přihlížejícího: proč nikdo nepomůže, když přihlíží hodně lidí",
-   "Divadlo fórum o šikaně: scéna skončí špatně, diváci vstupují a hledají řešení; jen vymyšlené situace, ne skutečné případy ze třídy",
-   "Program „Hurá, chyba“ podle Heroic Imagination Project (metodika DOX)",
-   "Příběhy lidí, kteří se zastali druhých (spolužák, svědek, hrdina dějin)",
+   "Efekt přihlížejícího: proč nikdo nepomůže",
+   "Divadlo fórum o šikaně na vymyšlených situacích",
+   "Pět způsobů, jak zasáhnout bezpečně: ozvat se, odvést pozornost, zavolat dospělého, zapamatovat si, co se stalo (nenatáčet), podpořit toho, komu ubližovali",
+   "Příběhy lidí, kteří se zastali druhých",
+   "Hurá, chyba (DOX, podle Heroic Imagination Project)",
    "Pravidla třídy: co udělám, když vidím, že někomu ubližují",
-   "Pět způsobů, jak zasáhnout bezpečně: ozvat se, odvést pozornost, zavolat dospělého, zapamatovat si, co se stalo (nenatáčet ani nefotit), a podpořit toho, komu ubližovali",
-   "Na koho se obrátit: mapa důvěryhodných dospělých ve škole a Linka bezpečí"
+   "Na koho se obrátit: důvěryhodní dospělí a Linka bezpečí"
   ],
   "dif1": "—",
   "dif2": "Hraní situací, příběhy, pravidla třídy.",
@@ -261,7 +262,8 @@
    "2. tr.: Rozliší fyzické, slovní a skryté ubližování a vybere bezpečný krok, jak se zastat.",
    "3. tr.: Vysvětlí efekt přihlížejícího a konformitu a řekne, kdy by zapojil dospělého nebo odbornou pomoc."
   ],
-  "reflexe": "Po divadle fórum: „Který krok bych si troufl já?“ Odpověď si nechá pro sebe nebo ji řekne průvodci."
+  "reflexe": "Po divadle fórum: „Který krok bych si troufl já?“ Odpověď si nechá pro sebe nebo ji řekne průvodci.",
+  "jadro": 4
  },
  {
   "id": 134,
@@ -284,14 +286,14 @@
   "puvod": "N",
   "anotace": "Co je správné? Budeme se rozhodovat v těžkých situacích, kde není snadné vybrat, a učit se svá rozhodnutí vysvětlit. Nejde o správnou odpověď, ale o to přemýšlet a slyšet důvody druhých.",
   "aktivity": [
-   "Dilemata z dětského světa: skupiny hledají ke každému dvě odpovědi a jejich důvody",
-   "Filozofie pro děti: otázka a společné hledání v kruhu",
-   "Příběh s morálním problémem (pohádka, bajka, film) a co bych udělal já",
-   "Pravidla, na kterých se shodneme: zlaté pravidlo a jeho varianty",
-   "Vlastní dilema, které děti napíšou pro ostatní",
-   "Etika na hřišti: během projektu děti sbírají situace ze školy tak, aby nešlo poznat, o koho jde, a nosí je do kruhu jako otázky",
-   "Rozhodovací kroky: co se děje, koho se to týká, jaké mám možnosti, co by bylo fér pro všechny",
-   "Test publicity a odstupu: bylo by mi příjemné, kdyby se o mém rozhodnutí dozvěděli všichni? Jak se na něj budu dívat za rok? Zkoušíme na dilematech"
+   "Dilemata z dětského světa: dvě odpovědi a jejich důvody",
+   "Filozofický kruh",
+   "Rozhodovací kroky: co se děje, koho se to týká, co by bylo fér",
+   "Vlastní dilema pro ostatní",
+   "Příběh s morálním problémem (pohádka, bajka, film)",
+   "Zlaté pravidlo a jeho varianty",
+   "Etika na hřišti: situace ze školy jako otázky do kruhu, tak aby nešlo poznat, o koho jde",
+   "Test publicity a odstupu"
   ],
   "dif1": "Bajky a pohádky, jednoduchá dilemata, kreslení řešení.",
   "dif2": "Dilemata a jejich zdůvodnění, filozofický kruh.",
@@ -312,7 +314,8 @@
    "1. tr.: U dilematu řekne, jak se cítí ten druhý a co by bylo férové pro všechny.",
    "2. tr.: U dilematu uvede aspoň dva pohledy a důvody pro ně.",
    "3. tr.: Použije test publicity nebo časového odstupu a vysvětlí, podle čeho se rozhodl."
-  ]
+  ],
+  "jadro": 4
  },
  {
   "id": 135,
@@ -334,13 +337,13 @@
   "puvod": "N",
   "anotace": "Každý dělá chyby. Naučíme se chybu přiznat, omluvit se a napravit, co se dá. Zjistíme, proč je omluva těžká, jak vypadá dobrá omluva a jak se dá pokažený vztah opravit.",
   "aktivity": [
-   "Kruh o vymyšlené situaci nebo skutečné, upravené tak, aby nešlo poznat, o koho jde: co se stalo, kdo to odnesl, co to napraví (nikdo nemusí mluvit o vlastní chybě)",
-   "Co je dobrá omluva: rozbor omluv (od dětí, od firem, od politiků)",
-   "Program „Hurá, chyba“ (DOX): chyba jako příležitost",
-   "Hraní scének: jak se omluvit a jak omluvu přijmout",
-   "Náprava v praxi: každý udělá jednu malou nápravu",
-   "Chyby, které pomohly: objevy, které vznikly omylem, a chyby, které někdo musel napravit",
-   "Deník chyb: každý den projektu si zapsat jednu chybu a co mě naučila (jen pro sebe, sdílení dobrovolné)"
+   "Co je dobrá omluva: rozbor omluv",
+   "Scénky: jak se omluvit a jak omluvu přijmout",
+   "Kruh o vymyšlené situaci: co se stalo, kdo to odnesl, co to napraví",
+   "Náprava v praxi",
+   "Hurá, chyba (DOX): chyba jako příležitost",
+   "Chyby, které pomohly: objevy z omylu",
+   "Deník chyb jen pro sebe"
   ],
   "dif1": "Scénky a příběhy, slova omluvy, kreslení nápravy.",
   "dif2": "Kruh, rozbor omluv, náprava v praxi.",
@@ -359,11 +362,11 @@
   "otazka": "Jak chybu přiznat, omluvit se a napravit?",
   "pokrok": [
    "1. tr.: Ve scénce vysvětlí, co se stalo, nevymlouvá se na druhé a nabídne nápravu.",
-   "2. tr.: Ve scénce pozná výmluvu typu „vždyť se nic nestalo“ a omluví se bez ní.",
-   "Navrhne a udělá konkrétní nápravu, ne jen slova."
+   "2. tr.: Ve scénce se omluví bez výmluvy typu „vždyť se nic nestalo“ a navrhne konkrétní nápravu."
   ],
   "reflexe": "Soukromý zápis: „Kdy se mi omluva povedla a co mi ji usnadnilo.“",
-  "pozn": "Vodítka pokroku se pozorují ve scénkách, ne na skutečném osobním selhání."
+  "pozn": "Vodítka pokroku se pozorují ve scénkách, ne na skutečném osobním selhání.",
+  "jadro": 4
  },
  {
   "id": 136,
@@ -385,13 +388,12 @@
   "puvod": "K (Eliška)",
   "anotace": "Je všechno, co je podle zákona, také spravedlivé? Budeme zkoumat rozdíl mezi zákonem a spravedlností a poznáme příběhy lidí, kteří kvůli spravedlnosti porušili zákon. Zjistíme, co nám zaručuje Listina základních práv a svobod, a přijde za námi advokát.",
   "aktivity": [
-   "Dilemata legální × legitimní (nespravedlivý zákon)",
-   "Občanská neposlušnost: příběhy lidí, kteří porušili zákon kvůli spravedlnosti, a debata",
-   "Listina základních práv a svobod: co chrání a jak",
-   "Host: advokát (projekt Advokáti do škol České advokátní komory)",
-   "Odpovědnost za vlastní jednání: od kdy a za co odpovídám",
-   "Simulovaný soud: vymyšlený případ s vymyšlenými jmény (žádné skutečné situace ze třídy) s rolemi soudce, státního zástupce, obhajoby a svědků",
-   "Ústavní soud: jak se lze ústavní stížností bránit, když jsou porušena práva z Listiny, a jeden skutečný případ, o kterém soud rozhodoval"
+   "Dilemata legální × legitimní",
+   "Občanská neposlušnost: příběhy a debata",
+   "Listina základních práv a svobod: co chrání",
+   "Host: advokát (Advokáti do škol)",
+   "Odpovědnost za vlastní jednání: od kdy a za co",
+   "Ústavní soud: jak se bránit ústavní stížností a jeden skutečný případ"
   ],
   "dif1": "—",
   "dif2": "—",
@@ -410,9 +412,9 @@
   "pozn": "Bez simulace soudu – ta byla v 1. pololetí v tématu Právo pro život.",
   "otazka": "Kdy se to, co je legální, liší od toho, co je spravedlivé?",
   "pokrok": [
-   "Rozliší na příkladech právo, morálku a spravedlnost.",
-   "U dilematu z příběhů občanské neposlušnosti najde legální cestu, jak jednat podle svědomí."
-  ]
+   "3. tr.: Rozliší na příkladech právo, morálku a spravedlnost a u dilematu najde legální cestu, jak jednat podle svědomí."
+  ],
+  "jadro": 4
  },
  {
   "id": 137,
@@ -434,13 +436,13 @@
   "puvod": "P Diktatury a diktátoři, Dějiny 20. stol.",
   "anotace": "Jak se lidé stavěli diktaturám a proč většina mlčela? Poznáme příběhy lidí, kteří se ve 20. století postavili zlu, uděláme rozhovor s pamětníkem a budeme přemýšlet, co bychom dělali my.",
   "aktivity": [
-   "Rozhovor s pamětníkem a jeho zpracování do krátké reportáže (inspirace: Příběhy našich sousedů)",
+   "Rozhovor s pamětníkem a krátká reportáž (Příběhy našich sousedů)",
    "Paměť národa: příběhy lidí, kteří se postavili",
-   "Pomník Jana Husa a Pomník Jana Palacha (GHMP, program k veřejné plastice)",
-   "Museum Kampa: umění vzniklé v těžkých dobách (programy pro školy ověřit)",
+   "Kameny zmizelých v okolí školy",
    "Co bych dělal já: debata o odvaze a strachu",
-   "Kameny zmizelých v okolí školy: kdo tu bydlel a co se mu stalo (vycházka a krátký text ke každému kameni)",
-   "Deník z doby okupace: čtení vybraných úryvků z Deníku mého bratra Petra Ginze a rozhovor o tom, jak se žilo dětem"
+   "Pomníky Jana Husa a Jana Palacha (GHMP)",
+   "Museum Kampa: umění z těžkých dob",
+   "Deník Petra Ginze: jak se žilo dětem za okupace"
   ],
   "dif1": "—",
   "dif2": "Příběhy, návštěva pomníků, připravený rozhovor s pamětníkem.",
@@ -477,7 +479,8 @@
   "pokrok": [
    "2. tr.: Z příběhu pamětníka vysvětlí, proč se lidé ke zlu přidávají nebo mlčí.",
    "3. tr.: Posoudí rizika různých způsobů odporu a řekne, kde je jeho vlastní hranice, nebo si ji zapíše pro sebe."
-  ]
+  ],
+  "jadro": 4
  },
  {
   "id": 138,
@@ -500,14 +503,14 @@
   "puvod": "N",
   "anotace": "Demokracie není samozřejmost a musí se hlídat. Zjistíme, co dělá volby svobodnými, jak se dá demokracie oslabit a co může udělat obyčejný člověk. Vyzkoušíme si volby ve třídě s pravidly i bez nich. Na chvíli si vyzkoušíme, jaké je žít v zemi bez demokracie, a zjistíme, co nám chybělo.",
   "aktivity": [
-   "Volby ve třídě: jednou s porušenými pravidly, jednou podle pravidel. V čem je rozdíl?",
-   "Co dělá demokracii demokracií: svobodné volby, nezávislé soudy, svobodná média",
-   "Debata s místním zastupitelem",
+   "Volby ve třídě: jednou s porušenými pravidly, jednou podle pravidel",
+   "Co dělá demokracii demokracií: volby, soudy, média",
+   "Hra na diktaturu a hned rozbor: co chybělo a proč se lidé přizpůsobili (pro mladší mírná verze „nespravedlivá pravidla“)",
    "Jak se demokracie oslabuje: příklady z historie",
-   "Plakát nebo video „jak hlídat demokracii“",
-   "Studentské volby nanečisto podle vzoru JSNS (pro mladší zjednodušené)",
-   "Jedna země, kde demokracie oslábla: co se změnilo pro obyčejné lidi (3. trojročí)",
-   "Hra na diktaturu (20–30 minut, pro 2. a 3. trojročí; v 1. trojročí jen mírná verze „nespravedlivá pravidla“ na 15 minut): průvodce jako vládce zavede nesmyslná pravidla, zakázaná slova a „správné“ plakáty; pak hned rozbor – jaké to bylo, co chybělo (svobodné volby, nezávislé soudy, svobodná média) a proč se lidé přizpůsobili"
+   "Debata s místním zastupitelem",
+   "Studentské volby nanečisto podle vzoru JSNS",
+   "Jedna země, kde demokracie oslábla (3. trojročí)",
+   "Plakát nebo video „jak hlídat demokracii“"
   ],
   "dif1": "Hlasování ve třídě, pravidla a férovost.",
   "dif2": "Volby ve třídě, debata se zastupitelem.",
@@ -527,13 +530,14 @@
    }
   ],
   "loni": "",
-  "pozn": "Studentské volby JSNS jsou určené pro žáky od 15 let. Pro nás jsou inspirací, ne hotovým programem. Hra na diktaturu: pevný konec, který se neprodlužuje; žádná vazba na hodnocení, žádné donášení a odměny za ně, nedělit děti podle skutečných znaků; vládcem je průvodce, ne dítě; hra nevychází za dveře třídy a končí viditelným výstupem z role; žádné skutečné totalitní symboly ani pozdravy; kdo nechce, je pozorovatel. Pozor na děti s vlastní zkušeností s režimem nebo válkou. Varováním je pokus Třetí vlna (1967) se studenty střední školy, který se podle pozdějšího popisu učitele vymkl kontrole, když ho prodloužil, vázal na známky a nechal studenty donášet.",
+  "pozn": "Studentské volby JSNS jsou pro žáky od 15 let, tady jen jako vzor. Hra na diktaturu: varováním je pokus Třetí vlna (1967), který se vymkl kontrole, když ho učitel prodloužil, vázal na známky a nechal studenty donášet. Proto pevný konec, vládcem je průvodce, ne dítě, děti se nedělí podle skutečných znaků, žádná vazba na hodnocení ani donášení, žádné skutečné symboly a viditelný výstup z role. Pozor na děti s vlastní zkušeností s režimem nebo válkou.",
   "otazka": "Co dělá demokracii demokracií a jak se dá oslabit?",
   "pokrok": [
-   "Po volbách ve třídě vysvětlí, čím byly volby svobodné a co jejich svobodnost porušilo.",
-   "3. tr.: Pojmenuje znaky demokratického právního státu a pozná situaci, kdy se pravidla ohýbají.",
-   "2. tr.: Po hře na diktaturu popíše, co mu v ní chybělo, a přiřadí to k pilířům demokracie (volby, soudy, média)."
-  ]
+   "1. tr.: Po volbách ve třídě řekne, co bylo férové a co ne.",
+   "2. tr.: Po hře na diktaturu popíše, co mu v ní chybělo, a přiřadí to k pilířům demokracie.",
+   "3. tr.: Pojmenuje znaky demokratického právního státu a pozná situaci, kdy se pravidla ohýbají."
+  ],
+  "jadro": 4
  },
  {
   "id": 139,
@@ -557,14 +561,14 @@
   "anotace": "Mají všichni stejná práva? Poznáme příběhy lidí, kteří o rovná práva bojovali, a budeme hledat, kde je nerovnost kolem nás. Můžeme zjistit, jak se po škole pohybuje člověk na vozíku, a navrhnout zlepšení. Podíváme se i do světa: kde lidé žijí ve svobodě a kde ne, jak se to pozná a jak se tam žije dětem i dospělým.",
   "aktivity": [
    "Příběhy lidí, kteří bojovali za rovná práva",
-   "Průzkum přístupnosti školy (vozík, kočárek, nevidomý) a návrh zlepšení",
-   "Mapa společenských stereotypů (DOX): předsudky a nálepky",
-   "Hra „krok vpřed“: jak různé výchozí podmínky ovlivňují příležitosti",
-   "Kampaň nebo výstava pro školu",
-   "Práva dětí: která práva mají děti podle Úmluvy o právech dítěte a kde ve světě se nedodržují",
-   "Host: člověk s postižením nebo z organizace, která hájí rovná práva",
-   "Demokracie na mapě světa: podle Freedom House zjistíme, které země jsou svobodné, částečně svobodné a nesvobodné, a porovnáme to s daty na Our World in Data; u každého hodnocení uvádíme, kdo ho dělá a z kterého roku. Budeme hledat, co mají společného země se stejným hodnocením – souvislosti, ne příčiny, i s protipříklady (bohaté nesvobodné země, chudší demokracie) – základy politické geografie",
-   "Jak se žije v zemi bez svobody: skupiny si vyberou jednu zemi ze seznamu, který průvodce připraví předem (země, na kterých se indexy shodují), a srovnají s Českem, co tam smějí a nesmějí děti a dospělí (škola, internet, víra, cestování, noviny); podle stejného indexu prozkoumají i hodnocení Česka včetně slabin. Nesvobodná země neznamená špatní lidé – hodnotíme režim, ne obyvatele"
+   "Hra „krok vpřed“: výchozí podmínky a příležitosti",
+   "Průzkum přístupnosti školy a návrh zlepšení",
+   "Demokracie na mapě světa: Freedom House a Our World in Data (kdo hodnotí a z kterého roku), souvislosti i protipříklady, hodnocení Česka včetně slabin – základy politické geografie",
+   "Jak se žije v zemi bez svobody: srovnání jedné země s Českem; země z předem připraveného seznamu, kde se indexy shodují (hodnotíme režim, ne obyvatele)",
+   "Mapa společenských stereotypů (DOX)",
+   "Práva dětí podle Úmluvy o právech dítěte",
+   "Host z organizace, která hájí rovná práva",
+   "Kampaň nebo výstava pro školu"
   ],
   "dif1": "—",
   "dif2": "Příběhy, průzkum přístupnosti, nálepky a předsudky.",
@@ -590,12 +594,12 @@
   "loni": "",
   "otazka": "Proč nemají všichni stejné šance a co se s tím dá dělat?",
   "pokrok": [
-   "2. tr.: Na roli ze hry „krok vpřed“ pojmenuje, jaké výhody mají někteří lidé oproti jiným. Vlastní výhody si může zapsat jen pro sebe.",
-   "3. tr.: Navrhne a zdůvodní konkrétní zlepšení (např. přístupnost školy) a rozliší jednorázovou pomoc od řešení, které odstraňuje příčinu.",
+   "2. tr.: Na roli ze hry „krok vpřed“ pojmenuje, jaké výhody mají někteří lidé oproti jiným.",
    "3. tr.: Na mapě ukáže rozdíly ve svobodách mezi zeměmi a na příkladu jedné země vysvětlí, jak se nesvoboda projevuje v životě lidí."
   ],
   "reflexe": "Po průzkumu přístupnosti: jak by se po škole pohyboval člověk na vozíku a co mě na tom překvapilo.",
-  "pozn": "Indexy demokracie se liší metodou (Freedom House, V-Dem, Democracy Index Economist Intelligence Unit) a některé země hodnotí rozdílně: je dobré to s dětmi zmínit. Pokud jsou ve třídě děti z některé ze zkoumaných zemí, předem citlivě mluvit s rodiči (ne s dítětem před třídou), nedělat z dítěte mluvčího jeho země a jeho zemi vybírat jen se souhlasem rodiny; plakáty o konkrétních režimech nezveřejňovat na webu (mohlo by to ohrozit příbuzné dítěte v té zemi)."
+  "pozn": "Indexy demokracie se liší metodou (Freedom House, V-Dem, EIU) a některé země hodnotí různě. Pokud jsou ve třídě děti ze zkoumaných zemí, je dobré nejdřív mluvit s rodiči a nedělat z dítěte mluvčího jeho země a jeho zemi vybírat jen se souhlasem rodiny; plakáty o konkrétních režimech nezveřejňovat na webu (mohlo by to ohrozit příbuzné dítěte v té zemi).",
+  "jadro": 5
  },
  {
   "id": 140,
@@ -618,13 +622,13 @@
   "puvod": "N",
   "anotace": "Kdo mění svět k lepšímu? Poznáme příběhy zlepšovatelů od známých osobností po lidi z naší čtvrti, zmapujeme spolky a neziskovky v okolí a uděláme rozhovor s někým, kdo v nich působí: jak začal a co mu pomohlo. Pak si podle vzoru Kdo jiný? naplánujeme vlastní malé zlepšení, uděláme ho a ověříme, jestli opravdu pomohlo. Na konci vystavíme galerii zlepšovatelů.",
   "aktivity": [
-   "Příběhy zlepšovatelů: od známých osobností po lidi z ulice",
-   "Rozhovor se zlepšovatelem z okolí (neziskovka, sousedská iniciativa)",
-   "Jak začít: co bylo prvním krokem a co pomohlo",
+   "Příběhy zlepšovatelů od známých osobností po lidi z ulice",
+   "Mapa spolků a neziskovek v naší čtvrti",
+   "Rozhovor se zlepšovatelem z okolí",
+   "Malý týmový projekt podle vzoru Kdo jiný?",
+   "Jak začít: první krok a co pomohlo",
    "Vlastní malé zlepšení ve škole nebo doma",
-   "Galerie zlepšovatelů: výstava portrétů a příběhů",
-   "Malý týmový projekt podle metodiky Kdo jiný?: problém v okolí, plán, akce, zhodnocení",
-   "Kdo už v naší čtvrti něco zlepšuje: mapa spolků a neziskovek a co potřebují"
+   "Galerie zlepšovatelů"
   ],
   "dif1": "Příběhy, kreslení, malý dobrý skutek.",
   "dif2": "Rozhovor, vlastní zlepšení, výstava.",
@@ -642,10 +646,11 @@
   "loni": "",
   "otazka": "Kdo mění svět k lepšímu a jak začít?",
   "pokrok": [
-   "1. tr.: Řekne, jak může pomoci svým časem nebo darováním věcí, a s třídou vybere a udělá dobrý skutek.",
-   "Vybere si zlepšení, které zvládne, a ověří, jestli pomohlo.",
+   "1. tr.: Řekne, jak může pomoci svým časem nebo darováním věcí, a s třídou udělá dobrý skutek.",
+   "2. tr.: Vybere si zlepšení, které zvládne, a ověří, jestli pomohlo.",
    "3. tr.: Zdůvodní, proč je zvolená pomoc efektivní a nenadělá víc škody než užitku."
-  ]
+  ],
+  "jadro": 4
  },
  {
   "id": 141,
@@ -668,13 +673,13 @@
   "puvod": "N",
   "anotace": "Kdo se postará o ty, kdo se o sebe postarat nemohou: o zvířata v útulku, osamělé lidi, přírodu v parku? Budeme hledat, kde je v okolí potřeba pomoci, a jednu opravdovou pomoc uděláme.",
   "aktivity": [
-   "Mapa potřeb v okolí školy: park, útulek, domov pro seniory (mapujeme místa a organizace, ne konkrétní sousedy)",
+   "Mapa potřeb v okolí školy: park, útulek, domov pro seniory (místa a organizace, ne konkrétní sousedé)",
    "Návštěva útulku nebo domova pro seniory",
-   "Sbírka nebo výroba něčeho užitečného (pelíšky, přáníčka)",
+   "Sbírka nebo výroba něčeho užitečného",
+   "Čtení a zpívání pro seniory (inspirace Mezi námi)",
    "Úklid parku a péče o zvířata v okolí",
-   "Vyprávění rodičům o tom, co jsme udělali a proč",
-   "Čtení a zpívání pro seniory: děti připraví krátké vystoupení (inspirace programy Mezi námi)",
-   "Péče o zvíře: krmítko nebo školní zvíře a pozorovací deník"
+   "Péče o zvíře: krmítko nebo školní zvíře a deník",
+   "Vyprávění rodičům o tom, co jsme udělali"
   ],
   "dif1": "Konkrétní pomoc s dospělým, kreslení mapy, péče o zvíře nebo rostlinu.",
   "dif2": "—",
@@ -692,9 +697,9 @@
   "loni": "",
   "otazka": "Kdo se o sebe nepostará a jak mu můžeme pomoci?",
   "pokrok": [
-   "Najde v okolí, kdo nebo co potřebuje pomoc, a řekne proč.",
-   "Než pomůže, zeptá se nebo zjistí, co je opravdu potřeba."
+   "1. tr.: Najde v okolí, kdo potřebuje pomoc, a než pomůže, zjistí, co je opravdu potřeba."
   ],
-  "reflexe": "Vyprávění rodičům: co jsme udělali, pro koho a jak jsme poznali, že to pomohlo."
+  "reflexe": "Vyprávění rodičům: co jsme udělali, pro koho a jak jsme poznali, že to pomohlo.",
+  "jadro": 4
  }
 ]

@@ -3,7 +3,7 @@
 """Vygeneruje projekty.html – jednostránkový katalog témat s vloženými daty."""
 import json, re
 
-VERSION = "2026.12.14-10"  # při každém buildu zvyš (RRRR.MM.DD-NN)
+VERSION = "2026.12.14-11"  # při každém buildu zvyš (RRRR.MM.DD-NN)
 # Záložka Hlasování na živém webu. False = web je jen katalog k inspiraci
 # (Supabase projekt je od podzimu 2026 pozastavený; hlasování na 2. pololetí
 # se přestavuje na Google Tabulku). True = původní hlasování přes Supabase.
@@ -164,6 +164,7 @@ HTML = """<!DOCTYPE html>
   .kdb .urov{margin-bottom:6px;}
   .otazka{margin:8px 0 12px; padding:8px 12px; border-left:3px solid var(--accent); background:var(--card,#fafafa); font-size:.95rem;}
   .reflexe{margin:6px 0; font-size:.9rem;}
+  .jadrolbl{margin:6px 0 2px; font-size:.88rem;}
   .kdb .podklady{margin:8px 0 4px; font-size:.85rem;} .kdb .podklady a{color:var(--accent,inherit);} .kdb .podezrely{color:#9a3412; font-size:.8rem;} body.dark .kdb .podezrely{color:#fdba74;} .kdb .podklady ul{margin:4px 0 0 18px; padding:0;}
   .kdb .weblink{display:inline-block; margin:2px 0 8px; font-size:.82rem; color:var(--accent,inherit);}
   .kdb .weblink small{color:var(--muted);}
@@ -633,7 +634,9 @@ function openD(id){
   h+=sec("Stěžejní "+kn,t.vedouci.map(k=>kamHtml(k,true)).join(""),true);
   h+=sec("Vedlejší "+kn,t.vedlejsi.map(k=>kamHtml(k,false)).join(""));
   if(t.pokrok&&t.pokrok.length) h+=sec("Co by se dalo sledovat (návrh)",`<ul>${t.pokrok.map(a=>`<li>${a}</li>`).join("")}</ul>${t.reflexe?`<p class="reflexe"><b>Reflexe:</b> ${t.reflexe}</p>`:""}`);
-  h+=sec("Náměty aktivit",`<ul>${t.aktivity.map(a=>`<li>${a}</li>`).join("")}</ul>`);
+  if(t.jadro){const j=t.aktivity.slice(0,t.jadro), v=t.aktivity.slice(t.jadro);
+    h+=sec("Náměty aktivit",`<p class="jadrolbl"><b>Jádro tématu</b> (doporučení)</p><ul>${j.map(a=>`<li>${a}</li>`).join("")}</ul>${v.length?`<p class="jadrolbl"><b>Další nápady</b> – podle času a zájmu dětí</p><ul>${v.map(a=>`<li>${a}</li>`).join("")}</ul>`:""}`);}
+  else h+=sec("Náměty aktivit",`<ul>${t.aktivity.map(a=>`<li>${a}</li>`).join("")}</ul>`);
   if(t.znalosti&&t.znalosti.length) h+=sec("Tvrdé znalosti — příklady učiva",`<ul>${t.znalosti.map(z=>`<li>${z}</li>`).join("")}</ul>`);
   if(t.didaktika&&t.didaktika.length) h+=sec("Z didaktiky ScioCíle",`<ul>${t.didaktika.map(d=>`<li>${d}</li>`).join("")}</ul>`);
   let dif=`<div class="difbox">`;

@@ -22,17 +22,17 @@
   "puvod": "K (Štěpán), P Pout (harmonogram, mindset šťastného poutníka)",
   "anotace": "Naplánujeme si pouť úplně sami: trasu, peníze, nocleh i kdo co dělá. Pak ji ujdeme a na konci zhodnotíme, co se povedlo. Na cestě je čas přemýšlet o tom, co je pro nás důležité.",
   "aktivity": [
-   "Plán pouti: trasa, rozpočet, ubytování, jídlo, role v týmu",
-   "Příprava těla a výbavy: tréninkové výšlapy, co si zabalit",
-   "Pouť (výjezd na konci května, termín ověřit)",
-   "Deník poutníka: co mě na cestě překvapilo, co mi dalo smysl",
-   "Závěrečné vyhodnocení: plán × skutečnost, co bychom příště změnili",
-   "Poutní cesty v Česku: porovnáme svatojakubské trasy, Via Sacra a místní poutní místa a vybereme cíl",
-   "Rozpočet a jídelníček na cestu: náklady na osobu a nákupní seznam"
+   "Poutní cesty v Česku a výběr cíle",
+   "Plán pouti: trasa, rozpočet, nocleh, role",
+   "Rozpočet a jídelníček na cestu",
+   "Příprava těla a výbavy",
+   "Pouť jako samostatný výjezd",
+   "Deník poutníka",
+   "Vyhodnocení: plán × skutečnost"
   ],
   "dif1": "—",
   "dif2": "—",
-  "dif3": "Děti řídí plánování samy, průvodce jen hlídá bezpečnost. Vedení týmu a motivace ostatních.",
+  "dif3": "Děti řídí plánování samy, vedou tým a motivují ostatní.",
   "inspirace": [
    {
     "t": "Prague.eu: Svatojakubské trasy",
@@ -46,10 +46,10 @@
   "loni": "",
   "otazka": "Jak naplánovat cestu, kterou ujdeme sami?",
   "pokrok": [
-   "Sestaví plán s trasou, rozpočtem a rolemi a odhadne potřebné zdroje.",
-   "Doplní plán o priority a milníky (co musí být hotové kdy) a u varianty trasy posoudí, zda se vyplatí a jaká má rizika."
+   "3. tr.: Sestaví plán s trasou, rozpočtem, rolemi a milníky a u varianty trasy posoudí, zda se vyplatí a jaká má rizika."
   ],
-  "pozn": "Náklady pouti nesmí nikoho vyřadit: předem se domluvit se školou, jak podpořit rodiny, kterým by se cesta nevešla do rozpočtu. Projektové dny slouží k přípravě, samotná pouť je samostatný výjezd."
+  "pozn": "Náklady by neměly nikoho vyřadit – je dobré se předem domluvit se školou, jak podpořit rodiny. Projektové dny jsou příprava, pouť je samostatný výjezd.",
+  "jadro": 4
  },
  {
   "id": 143,
@@ -72,13 +72,12 @@
   "puvod": "K (Pavel), P Expedice jaro 2026",
   "anotace": "Vydáme se na výpravu, kterou řídíme sami. Naučíme se orientovat s mapou a buzolou, promyslíme bezpečnost a připravíme krizový plán a rozdělíme si role i rozpočet. Na cestě budeme zkoumat přírodu, historii i lidi, každý den si na poradě řekneme, co šlo a co ne, a překážky se budeme snažit řešit sami. Z výpravy vznikne brožura o místě pro ostatní.",
   "aktivity": [
-   "Hlavní otázka výpravy a dílčí zkoumání (příroda, historie, lidé)",
-   "Plán: trasa, rozpočet, rozdělení rolí, krizový plán",
-   "Výprava s prací v terénu a rozhovorem s odborníkem",
-   "Řešení překážek na cestě a denní porada týmu",
-   "Výsledný produkt pro veřejnost (průvodce místem, výstava) a vyhodnocení",
-   "Orientace v terénu: mapa a buzola, orientační hra v okolí školy jako příprava",
-   "Bezpečnost výpravy: první pomoc, lékárnička a co dělat, když se někdo ztratí"
+   "Hlavní otázka výpravy a dílčí zkoumání",
+   "Plán: trasa, rozpočet, role, krizový plán",
+   "Orientace s mapou a buzolou",
+   "Výprava s prací v terénu a denní porada týmu",
+   "Brožura o místě pro ostatní a vyhodnocení",
+   "Bezpečnost výpravy a první pomoc"
   ],
   "dif1": "—",
   "dif2": "Řízení rolí s podporou průvodce, denní porady, jednoduchý produkt.",
@@ -101,10 +100,10 @@
   "pozn": "Od Expedice z 1. pololetí se liší tím, že výpravu řídí děti. Jarním cílem jsou zatím Mariánskohorské boudy.",
   "otazka": "Jak řídit výpravu, když se něco pokazí?",
   "pokrok": [
-   "Hlídá, jak daleko je tým s plánem, a při nečekané situaci navrhne úpravu.",
-   "Předem promyslí, co se může pokazit, a má záložní řešení."
+   "2. tr.: Předem promyslí, co se může pokazit, hlídá plán a při nečekané situaci navrhne úpravu."
   ],
-  "reflexe": "Denní porada: jedna věc, co šla dobře, jedna překážka a co s ní uděláme zítra."
+  "reflexe": "Denní porada: jedna věc, co šla dobře, jedna překážka a co s ní uděláme zítra.",
+  "jadro": 5
  },
  {
   "id": 144,
@@ -127,12 +126,12 @@
   "puvod": "N",
   "anotace": "Co by se ve škole dalo zlepšit? Dotazníkem a procházkou najdeme, co chybí nebo nefunguje, a vymyslíme nápady. S vedením a školníkem zjistíme, kolik by stály a kdo musí souhlasit, nápad vyzkoušíme v malém, uspořádáme kampaň a hlasování a vítězný nápad opravdu uskutečníme, pokud to vedení a rozpočet dovolí. Na konci zhodnotíme, co se povedlo a co bychom dělali jinak.",
   "aktivity": [
-   "Hledání příležitostí: co ve škole chybí nebo nefunguje (dotazník, procházka)",
-   "Návrhy s rozpočtem a rozhovor s vedením a školníkem: kolik co stojí, kdo musí souhlasit a jestli se dá nápad uskutečnit",
-   "Kampaň a hlasování (propojení s 45 Kampaň)",
-   "Realizace vítězného návrhu",
-   "Vyhodnocení: co se povedlo, co ne, co bychom dělali jinak",
-   "Prototyp a zkouška: vyzkoušet nápad v malém během projektu, než ho uskutečníme naplno"
+   "Hledání příležitostí: co ve škole chybí nebo nefunguje",
+   "Návrhy s rozpočtem a rozhovor s vedením a školníkem",
+   "Vyzkoušet nápad v malém",
+   "Kampaň a hlasování",
+   "Realizace vítězného návrhu, pokud to vedení a rozpočet dovolí",
+   "Vyhodnocení: co se povedlo a co bychom dělali jinak"
   ],
   "dif1": "Malé zlepšení třídy nebo chodby, hlasování nad obrázky.",
   "dif2": "Návrhy s jednoduchým rozpočtem, hlasování, realizace.",
@@ -153,8 +152,9 @@
   "pokrok": [
    "1. tr.: Najde a popíše jednoduchý problém ve škole a s pomocí rozliší, co může ovlivnit.",
    "2. tr.: Zjistí od spolužáků, co potřebují, a pojmenuje, čeho chce dosáhnout.",
-   "3. tr.: Při zjišťování potřeb počítá se zkreslením odpovědí a vybere příležitost podle svých silných stránek a limitů."
-  ]
+   "3. tr.: Při zjišťování potřeb počítá se zkreslením odpovědí a vybere příležitost podle svých silných stránek."
+  ],
+  "jadro": 5
  },
  {
   "id": 145,
@@ -178,15 +178,13 @@
   "anotace": "Jak přesvědčit ostatní? Připravíme kampaň za skutečnou věc a zjistíme, co přitahuje pozornost a co lidi opravdu přesvědčí. Na konci změříme, jestli kampaň zabrala.",
   "aktivity": [
    "Rozbor kampaní: co zabralo a proč",
-   "Cíl a cílová skupina: koho a k čemu chceme přesvědčit",
-   "Tvorba plakátů, videí a sloganů, příprava akce",
-   "Spuštění kampaně ve škole nebo okolí",
-   "Měření: změnilo se něco? Co bychom udělali jinak?",
-   "Kde končí kampaň a začíná manipulace (navazuje na témata Mozek nás klame (16) a Propaganda a cenzura (56))",
-   "Test na malé skupině: dvě verze plakátu a která zabere víc",
-   "Kdo naše sdělení uvidí: jak algoritmy sítí rozhodují o dosahu příspěvku (na ukázkách, bez vlastních účtů dětí)",
-   "Kampaně z posledních voleb (3. trojročí): rozbor plakátů, hesel a videí z komunálních voleb 2026 v Praze nebo Praze 6; vybíráme podle pevného pravidla (všechny strany, které se dostaly do zastupitelstva, nebo los) a u všech klademe stejné otázky: komu je určená, jakou emoci vyvolává, co slibuje a co v ní chybí, abychom se mohli rozhodnout. Strany nehodnotíme. Ve 2. trojročí jen rozbor formy (barvy, hesla, obrázky)",
-   "Kampaň jako řemeslo – host z praxe: volební manažer, grafik nebo specialista na politický marketing či politik, který mluví o tom, jak se kampaň plánuje (cíl, cílové skupiny, rozpočet, testování sdělení, chyby a poučení), ne o programu své strany; mimo předvolební období, ideálně hosté z různých stran nebo někdo, kdo právě nekandiduje"
+   "Cíl a cílová skupina",
+   "Tvorba plakátů a videí a test dvou verzí",
+   "Spuštění kampaně a měření, jestli zabrala",
+   "Kde končí kampaň a začíná manipulace",
+   "Jak algoritmy sítí rozhodují o dosahu",
+   "Kampaně z komunálních voleb 2026 (3. trojročí): všechny strany v zastupitelstvu (nebo los) a u všech stejné otázky, strany nehodnotíme",
+   "Host z praxe: kampaň jako řemeslo, ne program strany"
   ],
   "dif1": "—",
   "dif2": "Plakát a akce, jednoduché měření.",
@@ -215,7 +213,8 @@
    "2. tr.: Připraví sdělení pro konkrétní cílovou skupinu a opře ho o věcné argumenty.",
    "3. tr.: Zvolí formu a kanál podle publika a vysvětlí, podle jakých signálů sítě obecně řadí příspěvky (reakce, sdílení, doba sledování)."
   ],
-  "pozn": "Školský zákon (§ 32) zakazuje ve škole činnost politických stran a jejich propagaci; dodržování hlídá ředitel školy. Kampaně všech stran rozebírat stejně, bez hodnocení, host nesmí agitovat ani rozdávat volební materiály. Kampaň se probírá jako řemeslo (jak se dělá a proč funguje), ne jako politický obsah: host i děti mluví o postupech, ne o tom, koho volit."
+  "pozn": "Školský zákon (§ 32) zakazuje ve škole činnost a propagaci politických stran. Host neagituje ani nerozdává materiály, ideálně mimo předvolební období. Kampaň se probírá jako řemeslo – jak se dělá a proč funguje, ne koho volit.",
+  "jadro": 4
  },
  {
   "id": 146,
@@ -237,12 +236,12 @@
   "puvod": "K (něco kreativního pro 3. troj.), P Komiks, Design, Fotografie",
   "anotace": "Umění může měnit svět: upozornit na problém, dodat odvahu, spojit lidi. Poznáme díla, která něco změnila. Pak vytvoříme vlastní dílo s jedním sdělením, třeba výstavu nebo street art.",
   "aktivity": [
-   "Díla, která něco změnila: příklady a rozhovor",
-   "Návštěva galerie nebo pomníků (GHMP veřejná plastika, Kunsthalle Praha)",
-   "Vlastní dílo s jedním sdělením: skupiny vyberou problém ve škole nebo v okolí a zvolí techniku (plakát, komiks, performance, street art jen odstranitelnými materiály a se souhlasem vlastníka plochy – jinak jde o sprejerství)",
-   "Výstava nebo akce ve veřejném prostoru",
+   "Díla, která něco změnila",
+   "Návštěva galerie nebo veřejné plastiky",
+   "Vlastní dílo s jedním sdělením (street art jen odstranitelně a se souhlasem vlastníka plochy)",
+   "Výstava nebo akce",
    "Rozhovor s diváky: co v nich dílo vyvolalo",
-   "Plakáty, které měnily dějiny: rozbor plakátů ze sametové revoluce nebo z kampaní za práva"
+   "Plakáty, které měnily dějiny"
   ],
   "dif1": "Společné velké dílo, kresba a malba, jedno jednoduché sdělení.",
   "dif2": "Vlastní dílo ve skupině, výstava, rozhovor s diváky.",
@@ -261,9 +260,11 @@
   "pozn": "Může převzít galerijní část z tématu 2.",
   "otazka": "Jak může umění změnit to, jak se lidé dívají na svět?",
   "pokrok": [
-   "Vybere téma, zpracuje ho uměleckou formou a představí ho ostatním.",
+   "1. tr.: Ve společném díle vyjádří jedno sdělení a řekne, co znamená.",
+   "2. tr.: Vybere téma, zpracuje ho uměleckou formou a představí ho ostatním.",
    "3. tr.: Vysvětlí, jakými prostředky dílo působí na diváky, a ověří to v rozhovoru s nimi."
-  ]
+  ],
+  "jadro": 4
  },
  {
   "id": 147,
@@ -286,15 +287,13 @@
   "puvod": "N",
   "anotace": "Kdo něco ví, může to naučit druhé. Pro mladší nebo pro rodiče připravíme akci či hodinu o něčem, co jsme zjistili. Naučíme se přitom vysvětlovat a zaujmout.",
   "aktivity": [
-   "Výběr tématu a publika: komu a co chceme předat",
-   "Jak učit: aktivity, pomůcky, otázky",
-   "Příprava a vyzkoušení na spolužácích",
-   "Osvětová akce nebo hodina pro mladší či rodiče",
-   "Zpětná vazba od publika a reflexe",
-   "Učení ve dvojicích: starší dítě doučuje mladší a obě si vedou krátký záznam",
-   "Trénink lektora: jak vysvětlit, jak se ptát a co dělat, když to nejde",
-   "Učíme v týmech po třech: každý tým připraví jedno stanoviště na 10 minut a publikum (domluvená mladší třída, v 1. trojročí třeba školka) mezi stanovišti rotuje jako na veletrhu; každý člen týmu má vlastní část, kterou vysvětluje. Při šesti týmech stačí 4–5 kol, aby se vešla do bloku",
-   "Jak poznáme, že se to povedlo: karta sebehodnocení s větami z pokroku podle trojročí, zpětná vazba od publika smajlíkem nebo razítkem na stanovišti (starší publikum může psát jeden lístek na konci) a průvodce, který podle předem daného rozpisu v každém kole obejde 2–3 týmy"
+   "Výběr tématu a publika",
+   "Jak učit: aktivity, pomůcky, otázky a trénink lektora",
+   "Vyzkoušení na spolužácích",
+   "Učíme na stanovištích: publikum (např. mladší třída) rotuje mezi týmy",
+   "Učení ve dvojicích: starší doučuje mladší",
+   "Jak poznáme, že se to povedlo: sebehodnocení a zpětná vazba publika",
+   "Osvětová akce pro rodiče"
   ],
   "dif1": "Ukázat mladším nebo rodičům, co umíme (hra, písnička, výrobek).",
   "dif2": "Hodina pro mladší, příprava pomůcek.",
@@ -310,13 +309,14 @@
    }
   ],
   "loni": "",
-  "pozn": "Podle přehledu EEF přináší vrstevnické doučování v průměru zhruba půl roku pokroku navíc. Nejlépe funguje při procvičování a když se doučující děti předem připraví. Jak to zvládnout s 18 dětmi: ne jedna hodina pro všechny, ale 6 týmů po třech a 6 stanovišť, mezi kterými publikum rotuje. Průvodce nestihne vidět celý výstup každého dítěte, ale podle rozpisu uvidí každý tým aspoň dvakrát a karty sebehodnocení a zpětnou vazbu publika má od všech. Publikum je potřeba domluvit předem; rodiče přes den většinou nemohou.",
+  "pozn": "Vrstevnické doučování přináší podle přehledu EEF v průměru zhruba půl roku pokroku navíc, nejlépe při procvičování a s předem připravenými doučujícími. Se stanovišti a rotujícím publikem se zapojí celá skupina najednou; publikum je dobré domluvit předem.",
   "otazka": "Jak naučit druhé něco, co sám vím?",
   "pokrok": [
    "1. tr.: S pomocí dospělého vysvětlí spolužákovi na příkladu nebo obrázku, co umí, a ověří si, že porozuměl.",
    "2. tr.: Vysvětlí téma tak, aby mu porozuměl i ten, kdo o něm nic neví, a nezkreslí ho.",
    "3. tr.: Naplánuje krátkou lekci s cílem a postupem a nechá publiku prostor pro vlastní úsudek."
-  ]
+  ],
+  "jadro": 4
  },
  {
   "id": 148,
@@ -338,16 +338,15 @@
   "puvod": "P Mezinárodní organizace",
   "anotace": "Kde se rozhoduje o tom, co se děje kolem nás? Navštívíme radnici, poznáme petice a participativní rozpočet Prahy 6 a zkusíme prosadit vlastní nápad pro naše okolí.",
   "aktivity": [
+   "Kdo o čem v Praze rozhoduje: škola, městská část, magistrát, stát",
    "Návštěva radnice nebo zasedání zastupitelstva",
-   "Návrhy z participativního rozpočtu Prahy 6 v okolí školy: rozbor a výběr",
-   "Vlastní návrh nebo petice: jak se píše a komu se dává",
-   "Prezentace návrhu zastupiteli nebo úředníkovi",
-   "Vyhodnocení: co jsme se naučili o rozhodování ve městě",
-   "Simulace zastupitelstva: děti projednají a odhlasují vymyšlený návrh podle jednacího řádu",
-   "Kdo o čem v Praze rozhoduje: škola, městská část, magistrát, stát (třídění příkladů)",
-   "Kluci z Prahy (Janek Rubeš a Honza Mikulka): videa o tom, co v Praze nefunguje a jak se to dá změnit; rozbor jednoho videa – v čem je problém, kdo za něj odpovídá a co se pak stalo. Videa vybírá průvodce předem (bývají v nich vulgarismy a konfrontace); probereme i to, že autoři natáčejí lidi bez jejich souhlasu – to nenapodobujeme",
-   "Město pro lidi: ukázky z filmu The Human Scale o architektovi Janu Gehlovi a počítání lidí na ulici jeho metodou (kolik jich jde, sedí, stojí, kolik místa zabírají auta); jen čárkovací arch, kolemjdoucí nefotíme ani netočíme",
-   "Vizuální smog a kdo o něm rozhoduje: pravidla Kultivované Prahy pro reklamy a cedule. Kdo se stará o pořádek, osvětlení a zeleň: pražští zastupitelé v únoru 2026 schválili zřízení ombudsmana pro veřejný prostor"
+   "Participativní rozpočet Prahy 6: návrhy v okolí školy",
+   "Vlastní návrh nebo petice a jeho prezentace",
+   "Simulace zastupitelstva",
+   "Kluci z Prahy: rozbor jednoho videa (vybrat předem, bývají v nich vulgarismy; natáčení lidí bez souhlasu nenapodobujeme)",
+   "Město pro lidi: The Human Scale (Jan Gehl) a počítání lidí na ulici čárkovací metodou (kolemjdoucí nefotíme)",
+   "Vizuální smog a Kultivovaná Praha; zřízení ombudsmana pro veřejný prostor schválené v únoru 2026",
+   "Vyhodnocení: co jsme se naučili o rozhodování ve městě"
   ],
   "dif1": "—",
   "dif2": "Návštěva radnice, výběr návrhu, jednoduchá petice ve škole.",
@@ -380,7 +379,8 @@
   "pokrok": [
    "2. tr.: Zjistí, kdo o věci ve škole nebo v obci rozhoduje, a podle toho zvolí postup.",
    "3. tr.: Dostane vlastní návrh k těm, kdo rozhodují (petice, participativní rozpočet)."
-  ]
+  ],
+  "jadro": 4
  },
  {
   "id": 149,
@@ -403,18 +403,16 @@
   "puvod": "N",
   "anotace": "Pravidla nespadla z nebe. Ztroskotáme na vymyšleném ostrově a budeme muset od nuly vymyslet, jak spolu žít: kdo rozhoduje, jak se dělí jídlo a co dělat, když někdo nepracuje. Každý den přinese novou krizi a pravidla budeme měnit. Budeme hledat kličky, jak pravidla obejít, a přemýšlet, k čemu jsou tresty a odměny. Hned první den z ostrovních pravidel sepíšeme dohodu, která bude platit do konce projektu, a budeme ji každý den zkoušet naostro a vylepšovat.",
   "aktivity": [
+   "Ostrov: třída ztroskotá, smíšené kmeny řeší jídlo, vodu, oheň a kdo rozhoduje",
+   "Krize dne a změny pravidel s vedlejšími účinky (krize hrají postavy z karet, ne skutečné dítě)",
+   "Lovci kliček: jak pravidlo obejít a jak ho přepsat",
+   "Dohoda pro skupinu do konce projektu, denní kontrola a úpravy; na konci vystoupení z rolí",
+   "Odměny a tresty: k čemu slouží a co dáme do dohody",
    "Proč máme pravidla: hra bez pravidel a s pravidly",
-   "Ostrov: třída ztroskotá na vymyšleném ostrově. Smíšené kmeny (mladší i starší, každý má roli: zapisovatel, kreslíř, mluvčí) řeší jídlo, vodu, oheň a to, kdo rozhoduje. První pravidla vznikají z potřeby; ostrovní jídlo je jen hrané",
-   "Dohoda pro náš projekt: na konci prvního dne děti převedou první ostrovní pravidla na dohodu pro skupinu, která platí do konce projektu, a podepíšou ji; každý den ji zkouší naostro",
-   "Krize dne: každý den přijde nová situace (postava z karty nepracuje, bouřka zničí zásoby, připluje nový trosečník, někdo poruší pravidlo) a skupina rozhodne, jestli a jak pravidla změní; sledujeme vedlejší účinky změny. Krize hrají postavy z karet nebo průvodce, ne skutečné dítě",
-   "Skuteční trosečníci: příběh šesti dospívajících kluků z Tongy, kteří v letech 1965–66 přežili 15 měsíců na ostrově ʻAta díky spolupráci (utekli z internátu na cizí lodi, a když se vrátili, čekal je kvůli lodi soud); ve 2. trojročí srovnání s vymyšleným příběhem Pána much (průvodce převypráví bez krutých detailů, nečte se)",
-   "Lovci kliček: hledáme, jak pravidlo obejít, aniž ho porušíme (třeba „nesmíš běhat“ – a co skákání?), a přepíšeme ho tak, aby klička nefungovala. Co dělá pravidlo jasným? Litera pravidla, nebo jeho smysl?",
-   "Odměny a tresty: k čemu slouží trest (odplata, odstrašení, napravení škody a usmíření) a k čemu odměna, a proč odměna může vzít chuť do věci, která nás baví; skupina doplní do dohody, co se stane, když ji někdo poruší (přednost má napravení škody), a co, když se ji daří dodržovat (odměny společné a nehmotné)",
-   "Jak dohoda funguje: každý den krátká kontrola a úprava, na konci vyhodnocení, co fungovalo, co ne a co bychom změnili. Když děti najdou školní pravidlo, které by stálo za změnu, předají podnět školnímu parlamentu",
-   "Vystoupení z rolí: kdo byl na ostrově vůdce nebo „lenoch“, už jím není; dohoda končí s projektem"
+   "Skuteční trosečníci z Tongy (1965–66); ve 2. trojročí srovnání s Pánem much (převyprávět bez krutých detailů)"
   ],
-  "dif1": "Ostrov jako příběh a hra, jednoduchá pravidla zapsaná kresbou, kličky na konkrétních příkladech, napravení škody a odměna místo trestu, dohoda pro skupinu.",
-  "dif2": "Ostrov s krizemi a vedlejšími účinky pravidel, lovci kliček, k čemu slouží trest a odměna, příběh tonžských trosečníků, dohoda na celý projekt a její vyhodnocení.",
+  "dif1": "Ostrov jako příběh a hra, pravidla zapsaná kresbou, kličky na příkladech, napravení škody místo trestu.",
+  "dif2": "Krize a vedlejší účinky pravidel, lovci kliček, trest a odměna, trosečníci z Tongy, dohoda a její vyhodnocení.",
   "dif3": "—",
   "inspirace": [
    {
@@ -437,14 +435,12 @@
   "loni": "",
   "otazka": "Podle čeho poznat dobré pravidlo a co dělat, když ho někdo poruší?",
   "pokrok": [
-   "1. tr.: Řekne, které pravidlo na ostrově mu připadá nespravedlivé, a s pomocí dospělého navrhne nové, jednoduché pravidlo.",
-   "1. tr.: Všimne si, jestli sám dodržuje dohodu, kterou chce po druhých.",
-   "2. tr.: Vysvětlí, co dělá pravidlo jasným, spravedlivým a dodržitelným, a najde v pravidle kličku.",
-   "2. tr.: Vysvětlí, k čemu může sloužit trest (odplata, odstrašení, napravení škody), a navrhne reakci na porušení dohody, která vede k napravení škody.",
-   "Na konci projektu řekne, co dohoda ve skupině změnila a co by na ní upravil."
+   "1. tr.: Řekne, které pravidlo mu připadá nespravedlivé, a navrhne nové, jednoduché.",
+   "2. tr.: Vysvětlí, co dělá pravidlo jasným a spravedlivým, najde v něm kličku a navrhne reakci na porušení, která vede k napravení škody."
   ],
   "reflexe": "Každý den palec nahoru, nebo dolů: Funguje naše dohoda? A dodržuju ji já sám/sama?",
-  "pozn": "Školní pravidla neměníme, to dělá školní parlament; téma pracuje s vymyšleným ostrovem a s dohodou jen pro skupinu na dobu projektu. Pravidla dohody: žádné kolektivní tresty ani veřejné evidování jmen (tabule hanby, body ztracené před všemi); děti nevykonávají sankce na dětech, napravení se domlouvá s průvodcem; pravidlo ani sankce nesmí mířit na konkrétní dítě. Průvodce má právo veta."
+  "pozn": "Školní pravidla mění školní parlament; tady jde o vymyšlený ostrov a dohodu jen pro skupinu na dobu projektu. U dohody platí: žádné kolektivní tresty ani veřejné evidování jmen, sankce nevykonávají děti na dětech a nemíří na konkrétní dítě; průvodce má právo veta.",
+  "jadro": 5
  },
  {
   "id": 150,
@@ -466,13 +462,13 @@
   "puvod": "N",
   "anotace": "Jak změnit chování lidí bez zákazů a příkazů? Poznáme „šťouchnutí“: malé změny prostředí, díky kterým se lidé snadněji rozhodnou dobře. Jedno šťouchnutí navrhneme ve škole a změříme, jestli funguje.",
   "aktivity": [
-   "Příklady postrkování: moucha v pisoáru na Schipholu, víka košů s otvory podle tvaru odpadu",
-   "Kde nás postrkují v obchodě a na webu (i proti našemu zájmu)",
-   "Návrh šťouchnutí ve škole (třídění odpadu, úklid, zhasínání)",
+   "Příklady postrkování (např. moucha v pisoáru na letišti Schiphol)",
+   "Návrh šťouchnutí ve škole",
    "Měření před a po",
    "Etika: kdy je postrkování v pořádku a kdy je to manipulace",
-   "Výchozí volba: pokus se dvěma uspořádáními (např. ovoce na začátku řady) po domluvě s jídelnou",
-   "Plakát, nebo šťouchnutí? Porovnat výzvu a úpravu prostředí na stejném problému"
+   "Kde nás postrkují v obchodě a na webu",
+   "Výchozí volba: pokus s uspořádáním v jídelně",
+   "Plakát, nebo šťouchnutí?"
   ],
   "dif1": "—",
   "dif2": "Příklady, návrh a měření jednoduchého šťouchnutí.",
@@ -496,7 +492,8 @@
   "pokrok": [
    "2. tr.: Pozoruje, jak se lidé skutečně chovají, a navrhne úpravu prostředí místo přemlouvání.",
    "3. tr.: Změří účinek šťouchnutí před ním a po něm a odliší šťouchnutí v zájmu lidí od manipulace."
-  ]
+  ],
+  "jadro": 4
  },
  {
   "id": 152,
@@ -520,15 +517,14 @@
   "puvod": "P Architektura",
   "anotace": "Jak by měla vypadat naše čtvrť za 30 let? Budeme ji zkoumat očima architektů: měřit, kreslit plánky v měřítku, rýsovat a stavět model. Zjistíme, komu by se v takové čtvrti žilo dobře a komu ne.",
   "aktivity": [
-   "Procházka čtvrtí: co se nám líbí a co ne",
+   "Procházka čtvrtí a mapa pocitů",
+   "Měříme a rýsujeme: plánek v měřítku",
+   "Model čtvrti za 30 let",
+   "Dopady: komu by se v takové čtvrti žilo dobře a komu ne",
    "Rozhovor s architektem nebo urbanistou",
-   "Model čtvrti za 30 let (karton, lego, digitálně); ve 2. a 3. trojročí v jednotném měřítku s přepočtem skutečných rozměrů",
-   "Dopady: kdo by v takovém městě žil dobře a komu by vadilo",
-   "Výstava modelů a hlasování rodičů",
-   "Navrhujeme v Minecraftu: veřejné místo podle metody Block by Block (UN-Habitat)",
-   "Mapa pocitů: na mapě čtvrti označíme místa, kde se cítíme dobře a kde ne",
-   "Měříme a rýsujeme: zaměříme kus ulice nebo školního dvora (krokováním, pásmem), nakreslíme plánek v měřítku a narýsujeme půdorys",
-   "Jak pracuje architekt: návštěva CAMP (Karlín, výprava na půl dne) nebo program o architektuře pro školy"
+   "Navrhujeme v Minecraftu (Block by Block)",
+   "Jak pracuje architekt: CAMP nebo program o architektuře",
+   "Výstava modelů a hlasování rodičů"
   ],
   "dif1": "Stavění modelu, kreslení snů o městě.",
   "dif2": "Procházka, model, dopady na lidi.",
@@ -560,12 +556,10 @@
   "otazka": "Jakou čtvrť chceme za 30 let?",
   "pokrok": [
    "1. tr.: Změří krokováním kus dvora a nakreslí jednoduchý plánek.",
-   "Popíše, co se mu ve čtvrti líbí a co ne, a podle toho vytvoří vizi.",
-   "2. tr.: Z mapy pocitů a procházky pojmenuje, čeho se v budoucnosti čtvrti obává a co mu dává naději.",
    "2. tr.: Nakreslí plánek místa v měřítku a podle něj postaví model.",
-   "3. tr.: Pojmenuje, které hodnoty utvářely jeho návrh, a nespokojenost z procházky převede na konkrétní pozitivní vizi.",
-   "3. tr.: Narýsuje půdorys v měřítku a správně přepočítá rozměry mezi plánem a skutečností."
-  ]
+   "3. tr.: Narýsuje půdorys v měřítku, přepočítá rozměry a vysvětlí, které hodnoty utvářely jeho návrh."
+  ],
+  "jadro": 5
  },
  {
   "id": 153,
@@ -588,14 +582,14 @@
   "puvod": "N",
   "anotace": "Jak funguje dobrý tým a jaký je dobrý vedoucí? Venku budeme plnit týmové výzvy, střídat role a sledovat, co týmu pomáhá a co škodí.",
   "aktivity": [
-   "Týmové výzvy venku (lanové aktivity jen s proškoleným instruktorem, hry na spolupráci)",
-   "Role v týmu: kdo vede, kdo hlídá čas, kdo povzbuzuje. V polovině se role vymění",
-   "Pozorovatel: jeden člen týmu sleduje a dává zpětnou vazbu",
+   "Týmové výzvy venku a hry na spolupráci",
+   "Role v týmu a jejich výměna",
+   "Pozorovatel a zpětná vazba",
    "Jaký je dobrý vedoucí: rozhovor s trenérem nebo vedoucím oddílu",
    "Závěrečná velká výzva a ohlédnutí",
-   "Hry ze sbírky Prázdninové školy Lipnice a krátká reflexe po každé hře",
-   "Křivka týmu: kreslíme, kdy se nám dařilo a kdy jsme se hádali, a co nám pomohlo",
-   "Co dělá tým úspěšným: výzkum Googlu u dospělých pracovních týmů ukázal jako nejdůležitější „psychologické bezpečí“ – nikdo se nebojí zeptat nebo přiznat chybu; zkusíme, jestli to platí i u nás, a domluvíme se, jak ho v týmu podpořit"
+   "Hry Prázdninové školy Lipnice",
+   "Křivka týmu: kdy se dařilo a kdy jsme se hádali",
+   "Psychologické bezpečí: podle výzkumu Googlu v dospělých pracovních týmech je nejdůležitější, aby se nikdo nebál zeptat nebo přiznat chybu; platí to i u nás?"
   ],
   "dif1": "Hry na spolupráci, jednoduché role, radost z pohybu.",
   "dif2": "Role a jejich střídání, zpětná vazba.",
@@ -616,7 +610,8 @@
    "1. tr.: Převezme úkol, dotáhne ho a řekne, co umí jiný člen týmu.",
    "2. tr.: Domluví se, kdo co udělá, průběžně to ladí a vyzkouší jinou roli.",
    "3. tr.: Řekne, která role mu vyhovuje a proč, a ohlídá, na co jeho práce navazuje."
-  ]
+  ],
+  "jadro": 5
  },
  {
   "id": 154,
@@ -640,14 +635,13 @@
   "puvod": "N",
   "anotace": "Naplánujeme slavnost na konci školního roku: vybereme z více nápadů program, sestavíme plán s termíny a odpovědnostmi, rozpočet a záložní řešení a všechno vyzkoušíme nanečisto. Projektové dny slouží k přípravě, samotná slavnost proběhne až na konci roku. Během přípravy si sami hlídáme, jestli se držíme plánu, a když něco nefunguje, plán upravíme. Pozor: projekt nekončí projektovými dny. Do slavnosti je potřeba dotáhnout úkoly z plánu i ve volném čase a doma, a na slavnosti samotné jsou organizátoři celou dobu. Vyber si ho, jen když do toho chceš jít.",
   "aktivity": [
-   "Nápad a program slavnosti: sesbíráme víc nápadů a vybereme ten, který přinese nejvíc radosti za rozumnou práci a peníze",
-   "Plán s kroky, termíny, prioritami, milníky a odpovědnostmi: ke každému úkolu si předem stanovíme, podle čeho poznáme, že je hotový (kritéria), a odhadneme, kolik času, věcí a peněz potřebuje",
-   "Kontrolní bod na konci každého projektového dne: podle předem stanovených kritérií zjistíme, co je splněno, co se zpozdilo, co upravíme a kdo za to odpovídá",
-   "Co se může pokazit: déšť, nemoc, zpoždění. U každého rizika odhadneme, jak je pravděpodobné a vážné, a připravíme záložní plán",
-   "Rozpočet: tabulka plánovaných příjmů a výdajů; při kontrolních bodech ji porovnáme se skutečností",
+   "Nápad a program: víc nápadů a výběr toho, který přinese nejvíc za rozumnou práci a peníze",
+   "Plán s termíny, odpovědnostmi, rozpočtem a kritérii hotového úkolu",
+   "Co se může pokazit a záložní plán",
+   "Kontrolní bod na konci dne: co je splněno, co se zpozdilo, co upravíme",
+   "Zkouška nanečisto na spolužácích a opravy",
    "Pozvánky a propagace",
-   "Stanoviště pro mladší děti (po domluvě s jejich průvodci): každá skupina připraví jedno stanoviště s hrou nebo dílnou",
-   "Zkouška nanečisto: v posledním projektovém dni skupiny vyzkouší program a stanoviště na spolužácích; skupina sama porovná výsledek se svými kritérii a plánem a opraví, co nefunguje. Spolužáci jen oceňují, co je bavilo, a popíšou, co se při hře dělo"
+   "Stanoviště pro mladší děti"
   ],
   "dif1": "—",
   "dif2": "Organizace s podporou průvodce, jednoduchý plán a úkoly.",
@@ -668,7 +662,8 @@
    "2. tr.: Vybere z více nápadů ten, který přinese nejvíc za rozumnou práci, sestaví pro svůj úkol jednoduchý plán s kroky a termíny a na kontrolním bodu si všimne, když mu něco trvá déle, než čekal.",
    "3. tr.: Posoudí, zda se zvolené řešení vyplatí, a zváží jeho rizika; doplní plán o priority, milníky a odpovědnosti, odhadne potřebné zdroje a sestaví jednoduchý rozpočet."
   ],
-  "pozn": "Slavnost je projekt dětí, ne služba škole: děti nenahrazují organizační práci dospělých a rozsah volí podle toho, co se na něm naučí. Projektové dny slouží k přípravě; slavnost proběhne na konci roku mimo projektové dny, kdy už je uzavřené vysvědčení, a do hodnocení se nepočítá. Hodnocení proto dělá průvodce průběžně během přípravy (kontrolní body, zkouška nanečisto); jak přesně, je na něm. Úkoly mezi projektovými dny a slavností děti dotahují i doma podle plánu; anotace to říká otevřeně, aby si projekt vybraly děti, které jsou ochotné do toho jít. Po slavnosti může třída udělat nepovinné krátké ohlédnutí (co se povedlo, co příště jinak) a skupina s dospělým vyúčtování. U projektu Kdo jiný? ověřit, zda běží aktuální ročník."
+  "pozn": "Slavnost je projekt dětí, ne služba škole. Proběhne na konci roku mimo projektové dny, kdy už je uzavřené vysvědčení, takže hodnocení je průběžné během přípravy – jak, je na průvodci. Úkoly do slavnosti děti dotahují i doma (anotace to říká otevřeně). Po slavnosti se hodí krátké ohlédnutí a vyúčtování.",
+  "jadro": 5
  },
  {
   "id": 161,
@@ -695,11 +690,11 @@
    "Problém, který stojí za vyřešení: rozhovory s lidmi",
    "Nápad a prototyp (MVP)",
    "Test na prvních zákaznících a úprava",
-   "Setkání s podnikateli: jak začínali, co je to stálo",
+   "Setkání s podnikateli",
    "Prezentace nápadu porotě (pitch)",
-   "Kolik to stojí: náklady, cena a zisk prototypu v jednoduché tabulce",
-   "Když se nedaří: příběhy firem, které musely nápad změnit, a co z toho plyne",
-   "Mini-trh: předobjednávky bez peněz nebo prodej za školní měnu a vyhodnocení zájmu (skutečné peníze jen podle pravidel školy)"
+   "Kolik to stojí: náklady, cena, zisk",
+   "Když se nedaří: firmy, které musely nápad změnit",
+   "Mini-trh: předobjednávky nebo školní měna"
   ],
   "dif1": "—",
   "dif2": "—",
@@ -718,8 +713,8 @@
   "pozn": "Bez jarmarku, ten byl v tématu Startup v 1. pololetí.",
   "otazka": "Jak z nápadu vzniká firma?",
   "pokrok": [
-   "Vyzkouší nápad nanečisto na prvních zákaznících a podle reakcí ho upraví.",
-   "Řekne si o zpětnou vazbu dřív, než je nápad hotový, a vybere vhodný prototyp."
-  ]
+   "3. tr.: Vyzkouší nápad nanečisto na prvních zákaznících, řekne si o zpětnou vazbu a podle reakcí nápad upraví."
+  ],
+  "jadro": 4
  }
 ]
