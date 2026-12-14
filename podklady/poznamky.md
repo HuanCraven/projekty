@@ -420,16 +420,20 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 1. Děti se učí, nepracují pro školu (Dílna pro školu → Komu patří ulice?).
 2. Nekopírovat, co škola už dělá (parlament, jarmarky, kavárny) – simulace, jiné prostředí, nebo jen navázat.
 3. Téma pro všechny děti, jádro slíbené názvem zůstává (Tělo v proměně).
-4. Za zážitkem věda nebo obor (mozek, statistika, dějiny).
+4. Za zážitkem věda nebo obor (mozek, statistika, dějiny). **Obor se počítá, jen když s ním děti samy pracují** (pokus, měření, data, pramen, výroba); zmínka ve větě nebo v poznámce pro průvodce nestačí. Většina témat by to měla splňovat, ne nutně všechna.
 5. Děti řídí: plán, průběžná kontrola, test, hodnocení podle kritérií předem.
 6. Kontakt se skutečným světem; simulace s přechodem naostro.
-7. 6–9 aktivit na 4 dny, 2+ ověřené inspirace.
+7. Jádro 4–5 aktivit + další nápady; 2+ inspirace (průvodci si je prověří sami, „ověřit nabídku“ se nepíše).
 8. Po přepracování zkontrolovat název a hlavní otázku (rozhoduje Matěj).
 9. Formulace, které nejde číst doslova nebo jinak.
-10. Pokrok jako návrh.
+10. Pokrok jako návrh, nejvýš jedno vodítko na trojročí.
 11. Věk vs. abstrakce – upozornit, navrhnout úrovně.
-12. Bezpečnost a soukromí dětí.
+12. Bezpečnost a soukromí dětí – do katalogu jen to, co by zkušený průvodce pravděpodobně přehlédl.
 13. Před nasazením nezávislá kontrola agentem.
+14. Anotace musí mít oporu v jádru a říct dítěti, co zjistí, ne jen co se bude dělat; název nesmí slibovat jiný rozsah.
+15. Katalog doporučuje, nepředepisuje: aktivity jako nápad, bez postupu a minutáže.
+16. Témata se nesmí překrývat postupem: každé má vlastní předmět, aktivity i tvrdé znalosti.
+17. **Po každé vlně úprav obsahový audit všech témat** nezávislým agentem (ne počty slov, ne jen změněná místa) a připomenout ho Matějovi.
 
 ## 2026.12.14-03: Audit 52 témat podle pravidel
 - Matěj: 44 Změňme školu nechat; 24 a 52 nechat oddělené a víc odlišit (24 = předpovědi, ekologie, sociologie; 52 = architektura, matematika, rýsování, nový název „Město budoucnosti: naše čtvrť očima architektů“); 5 bez kognitivního zkreslení (to je v 16); nové názvy 41 „Kdo se postará o ty, kdo to sami nezvládnou? Zvířata a lidé kolem nás“ a 12 „Velké otázky: mýty, víra a svátky“.
