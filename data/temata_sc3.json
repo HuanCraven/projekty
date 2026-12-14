@@ -352,48 +352,48 @@
   ],
   "vedlejsi": [
    "3.1.2.6 Myslím konvergentně",
-   "7.3.2.2 Vybírám řešení a plánuji projekt",
-   "7.3.2.3 Řídím projekt a reaguji na překážky",
-   "7.3.2.4 Uzavírám a vyhodnocuji projekt"
+   "7.3.2.1 Tvořím, testuji a upravuji nápady"
   ],
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Jak vymyslet hodně nápadů, vybrat ten nejlepší a dotáhnout ho do konce? Budeme střídat chvíle, kdy vymýšlíme co nejvíc, s chvílemi, kdy vybíráme a vylepšujeme. Jeden nápad pak naplánujeme krok za krokem a průběžně budeme kontrolovat, jak postupujeme. Prototyp vyzkoušíme s tím, pro koho je, a nakonec ho zhodnotíme podle kritérií, která si stanovíme na začátku.",
+  "anotace": "Dá se tvořivost změřit a natrénovat? Vyzkoušíme si úlohy, kterými psychologové tvořivost měří – třeba kolik použití vymyslíš pro obyčejnou cihlu – a spočítáme, jak jsme na tom na začátku a na konci projektu. Zjistíme, jestli víc nápadů vymyslí skupina, nebo stejný počet lidí, kteří přemýšlejí každý sám, a proč. Vyzkoušíme techniky, které pomáhají přijít na nečekané nápady, a ověříme, jestli tvořivosti pomáhá pauza.",
   "aktivity": [
-   "Rozcvičky tvořivosti a brainstorming s pravidly",
-   "Problém ze školy: co nejvíc řešení a jedno dotáhnout do prototypu",
-   "Plán, kritéria úspěchu předem a denní kontrola postupu",
-   "Test prototypu s tím, pro koho je",
-   "Veletrh nápadů: hodnocení podle vlastních kritérií a porovnání plánu se skutečností",
-   "Surrealisté a nečekaná spojení: výstava a vlastní koláž"
+   "Měříme tvořivost: úloha „k čemu všemu je cihla“ (Guilford) na začátku a s jiným předmětem (třeba plechovka) na konci; počítáme množství a pestrost nápadů, originalitu každý jen u sebe, bez žebříčku",
+   "Skupina, nebo jednotlivci? Pokus: kolik nápadů vymyslí skupina a kolik stejný počet dětí, které přemýšlejí každé samo – jejich nápady sečteme bez opakování (podle Diehla a Stroebeho, 1987); mladší jako hra",
+   "Techniky pro nečekané nápady: náhodné slovo, změna pohledu, spojování nesouvisejícího",
+   "Pomáhá pauza? Pokus: vymyslíme víc nápadů po přestávce nebo procházce?",
+   "Výstava nápadů: co nám pomáhá a co brání tvořit",
+   "Rozcvičky tvořivosti: kresba z jedné čáry, příběh ze tří náhodných slov",
+   "Surrealisté a nečekaná spojení: výstava a vlastní koláž",
+   "Od nápadu k prototypu: jeden nápad rozpracujeme a vyzkoušíme"
   ],
-  "dif1": "Hra s materiálem a příběhem, hodně nápadů bez hodnocení, jednoduchý prototyp z krabic; obrázkový plán „co uděláme nejdřív, potom a nakonec“.",
-  "dif2": "Střídání tvoření a výběru, kritéria, zpětná vazba; plán s úkoly a rolemi, tabule Udělat – Dělám – Hotovo.",
-  "dif3": "Metody práce s nápady, testování prototypu s uživatelem, graf zbývající práce, průběžné úpravy plánu, hodnocení podle kritérií a reflexe vlastního tvůrčího procesu.",
+  "dif1": "Hra s materiálem a příběhem, hodně nápadů bez hodnocení, kreslené nápady a jednoduchý prototyp z krabic.",
+  "dif2": "Úloha s cihlou na začátku a na konci, techniky pro nápady, třídění nápadů a prototyp.",
+  "dif3": "Pokus skupina × jednotlivci a jeho vyhodnocení, měření originality, reflexe vlastního tvůrčího procesu.",
   "inspirace": [
    {
     "t": "NG Veletržní palác, výstava Proti proudu (do 25. 4. 2027)",
     "u": "https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac"
    },
    {
-    "t": "Australian Curriculum: Project management F–6 (výuka řízení projektů na 1. stupni, anglicky)",
-    "u": "https://v8.australiancurriculum.edu.au/media/6832/project-management-f-6.pdf"
+    "t": "Guilford's Alternate Uses – úloha na měření divergentního myšlení (Wikipedie, anglicky)",
+    "u": "https://en.wikipedia.org/wiki/Guilford%27s_Alternate_Uses"
    },
    {
-    "t": "PBLWorks: graf zbývající práce (burndown chart) pro žákovské projekty, pro 3. trojročí, anglicky",
-    "u": "https://www.pblworks.org/blog/spark-project-management-skills-burndown-chart"
+    "t": "Diehl a Stroebe (1987): Productivity loss in brainstorming groups (PDF, anglicky)",
+    "u": "https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/wintersemester2011-12/seminarthemenfelderdersozialpsychologie/08_diehl_stoebe_productivityloss-brainstorming_jpsp1987.pdf"
    }
   ],
   "loni": "",
-  "otazka": "Jak vymyslet hodně nápadů a dotáhnout ten nejlepší do konce?",
+  "otazka": "Dá se tvořivost změřit a natrénovat?",
   "pokrok": [
-   "1. tr.: Řekne nahlas vlastní nápad a s pomocí seřadí kroky plánu.",
-   "2. tr.: K problému vymyslí víc řešení, hodnotí je až po sběru nápadů a porovná plán se skutečností.",
-   "3. tr.: Stanoví kritéria úspěchu předem, průběžně kontroluje postup a podle kritérií zhodnotí výstup."
+   "1. tr.: Vymyslí k věci víc použití a řekne nahlas i neobvyklý nápad.",
+   "2. tr.: Vymýšlí bez hodnocení, nápady pak třídí a z vlastního měření řekne, jestli se zlepšil.",
+   "3. tr.: Použije techniku pro nečekané nápady, vysvětlí výsledek pokusu skupina × jednotlivci a pojmenuje, co jeho tvořivost blokuje."
   ],
-  "reflexe": "Plán × skutečnost: na konci skupina položí původní plán vedle toho, co se opravdu stalo, a každý napíše, co by příště naplánoval jinak.",
-  "pozn": "",
+  "reflexe": "Porovnám své výsledky v úloze na začátku a na konci: v čem jsem se zlepšil a která technika mi pomohla.",
+  "pozn": "V pokusu Diehla a Stroebeho (1987) vymyslely skupiny méně nápadů než stejný počet jednotlivců, jejichž nápady se sečetly; hlavní příčinou bylo, že ve skupině může mluvit jen jeden a ostatní čekají. Plánování a řízení projektu patří do témat SC7.",
   "jadro": 5,
   "cislo_puvodni": 9
  },

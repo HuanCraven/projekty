@@ -688,10 +688,9 @@
  "107": {
   "znalosti": [
    "RVP – Výtvarná a filmová výchova: tvůrčí záměr a jeho realizace [UAK-VFV-001-ZV9-002]",
-   "RVP – Technika: konstrukce a úprava modelu [CSP-TCH-003-ZV9-005]",
-   "RVP – Informatika: rozklad problému na části [INF-INF-002-ZV9-006]",
-   "RVP – Výtvarná a filmová výchova: experimentování s materiály (2. trojročí) [UAK-VFV-001-ZV5-004]",
-   "RVP – Informatika: posloupnost kroků řešení jednoduchého problému (2. trojročí) [INF-INF-002-ZV5-004]"
+   "RVP – Výtvarná a filmová výchova: experimentování s výtvarnými prostředky (2. trojročí) [UAK-VFV-001-ZV5-004]",
+   "RVP – Informatika: záznam dat do tabulky (2. trojročí) [INF-INF-003-ZV5-007]",
+   "RVP – Osobnostní a sociální výchova: sociální interakce ve skupině [CSP-OSV-002-ZV9-007]"
   ],
   "didaktika": []
  },
@@ -902,11 +901,9 @@
  "127": {
   "znalosti": [
    "RVP – Člověk a jeho svět: činnost obecního úřadu v dané lokalitě [CJS-CJS-001-ZV5-007]",
-   "RVP – Udržitelné prostředí: opatření pro udržitelnost ve škole, obci či okolní krajině (2. trojročí) [PTU-000-000-ZV5-002]",
-   "RVP – Výchova k občanství: činnost státní správy a samosprávy při řešení lokálních problémů [CAS-VKO-002-ZV9-009]",
-   "RVP – Výchova k občanství: návrh společensky prospěšné akce [CAS-VKO-002-ZV9-012]",
-   "RVP – Technika: běžné nářadí a nástroje (2. trojročí) [CSP-TCH-002-ZV5-002]",
-   "RVP – Udržitelné prostředí: opatření v místní komunitě, plán, realizace a vyhodnocení (3. trojročí) [PTU-000-000-ZV9-003]"
+   "RVP – Geografie: principy udržitelnosti při jednání v prostoru [GEO-GEO-004-ZV9-018]",
+   "RVP – Informatika: tabulka evidence dat (měření ulice) [INF-INF-003-ZV9-010]",
+   "RVP – Polytechnická výchova a praktické činnosti: běžné nářadí a nástroje (2. trojročí) [CSP-TCH-002-ZV5-002]"
   ],
   "didaktika": []
  },
@@ -922,10 +919,10 @@
  },
  "129": {
   "znalosti": [
-   "RVP – Průřezové téma Společnost pro všechny: potřeby lidí v obtížných situacích a rovné příležitosti [PTS-000-000-ZV9-004]",
-   "RVP – Průřezové téma Společnost pro všechny: jak pomoci lidem v nouzi (2. trojročí) [PTS-000-000-ZV5-004]",
-   "RVP – Výchova k občanství: návrh společensky prospěšné akce [CAS-VKO-002-ZV9-012]",
-   "RVP – Osobnostní a sociální výchova: prosociální chování [CSP-OSV-002-ZV9-009]"
+   "RVP – Společnost pro všechny: potřeby lidí v obtížných životních situacích a rovné příležitosti [PTS-000-000-ZV9-004]",
+   "RVP – Společnost pro všechny: jak pomoci lidem v obtížných podmínkách (2. trojročí) [PTS-000-000-ZV5-004]",
+   "RVP – Osobnostní a sociální výchova: prosociální chování [CSP-OSV-002-ZV9-009]",
+   "RVP – Informatika: práce s evidencí dat (registr služeb) [INF-INF-003-ZV9-011]"
   ],
   "didaktika": []
  },
@@ -1011,18 +1008,18 @@
  "138": {
   "znalosti": [
    "RVP – Výchova k občanství: návrh společensky prospěšné akce a zapojení [CAS-VKO-002-ZV9-012]",
-   "RVP – Průřezové téma Společnost pro všechny: akce pro demokratickou kulturu v komunitě [PTS-000-000-ZV9-006]",
-   "RVP – Výchova k občanství: samospráva a řešení místních problémů [CAS-VKO-002-ZV9-009]",
-   "RVP – Průřezové téma Udržitelné prostředí: opatření pro udržitelnost v obci (2. trojročí) [PTU-000-000-ZV5-002]"
+   "RVP – Dějepis: jak historické poznání pomáhá v současném životě [CAS-DEJ-002-ZV9-018]",
+   "RVP – Geografie: příčiny a důsledky změn míst [GEO-GEO-001-ZV9-003]",
+   "RVP – Společnost pro všechny: přispívání k demokratické kultuře ve třídě a škole (2. trojročí) [PTS-000-000-ZV5-005]"
   ],
   "didaktika": []
  },
  "139": {
   "znalosti": [
-   "RVP – Průřezové téma Společnost pro všechny: jak pomoci lidem v obtížných podmínkách [PTS-000-000-ZV5-004]",
-   "RVP – Člověk a jeho svět: potřeby organismů a jejich životní podmínky [CJS-CJS-004-ZV5-016]",
-   "RVP – Člověk a jeho svět: v čem se shoduje a liší život různých lidí [CJS-CJS-002-ZV5-011]",
-   "RVP – Člověk a jeho svět: etapy lidského života, stáří [CJS-CJS-005-ZV5-024]"
+   "RVP – Člověk a jeho svět: vliv podmínek prostředí na organismy na základě vlastního pokusu [CJS-CJS-004-ZV5-016]",
+   "RVP – Člověk a jeho svět: porovnání organismů podle znaků [CJS-CJS-004-ZV5-017]",
+   "RVP – Člověk a jeho svět: člověk a příroda se navzájem ovlivňují [CJS-CJS-001-ZV5-003]",
+   "RVP – Informatika: data, která pomohou se rozhodnout [INF-INF-001-ZV5-001]"
   ],
   "didaktika": []
  },
@@ -1086,9 +1083,11 @@
  },
  "146": {
   "znalosti": [
-   "RVP – Výchova k občanství: státní správa a samospráva, obecní úřad [CAS-VKO-002-ZV9-009]",
-   "RVP – Člověk a jeho svět: činnost obecního úřadu (2. trojročí) [CJS-CJS-001-ZV5-007]",
-   "RVP – Výchova k občanství: volby a zapojení občanů [CAS-VKO-002-ZV9-006]",
+   "RVP – Výchova k občanství: státní správa a samospráva a řešení lokálních problémů [CAS-VKO-002-ZV9-009]",
+   "RVP – Výchova k občanství: volby a zapojení občanů do rozhodování [CAS-VKO-002-ZV9-006]",
+   "RVP – Výchova k občanství: práce s právními texty (zákon o právu petičním, jednací řád) [CAS-VKO-002-ZV9-007]",
+   "RVP – Člověk a jeho svět: princip hlasování (2. trojročí) [CJS-CJS-001-ZV5-005]",
+   "RVP – Společnost pro všechny: akce podporující demokratickou kulturu v komunitě [PTS-000-000-ZV9-006]",
    "RVP – Matematika: procenta a poměr v rozpočtu obce [MAT-MAT-005-ZV9-016]"
   ],
   "didaktika": []
@@ -1142,10 +1141,10 @@
  },
  "152": {
   "znalosti": [
-   "RVP – Výchova k občanství: tvorba ceny, nabídka a poptávka [CAS-VKO-003-ZV9-015]",
    "RVP – Výchova k občanství: základní ekonomické pojmy [CAS-VKO-003-ZV9-013]",
-   "RVP – Osobnostní a sociální výchova: význam práce pro sebe a společnost [CSP-OSV-003-ZV9-011]",
-   "RVP – Matematika: modelování nákladů a zisku výrazy [MAT-MAT-005-ZV9-017]"
+   "RVP – Matematika: modelování nákladů a zisku výrazy [MAT-MAT-005-ZV9-017]",
+   "RVP – Matematika: rovnice (bod zvratu) [MAT-MAT-005-ZV9-018]",
+   "RVP – Osobnostní a sociální výchova: význam práce pro sebe a společnost [CSP-OSV-003-ZV9-011]"
   ],
   "didaktika": []
  }

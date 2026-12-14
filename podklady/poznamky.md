@@ -498,3 +498,12 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 ## 2026.12.14-15: 50 Tým snů (Matěj: téma zanedbané)
 - Věda o skupinách v jádru: Ringelmannův pokus (tah za lano, závěsná váha), tři způsoby vedení podle Lewina, Lippitta a Whitea, křivka týmu podle Tuckmanových fází. Delší anotace, otázka „Co dělá z party dobrý tým a jak ho vést?“.
 - Nezávislá kontrola: opraveno datování Ringelmanna (pokusy 80. léta 19. st., vydáno 1913), laissez-faire = vedoucí nezasahuje, ne „bez vedení“; praktická poznámka o závěsné váze.
+
+## 2026.12.14-16: řešení překryvů v SC6 a SC7 (Matěj)
+- Pomoc druhým odlišena předmětem, aktivitami i tvrdými znalostmi: 39 = zvířata (1. troj., pět svobod, pozorování ptáků, chování zvířat; název „… Zvířata kolem nás“), 29 = lidé a sociální služby (2.–3. troj., tři skupiny služeb, registr MPSV), 38 = jak vznikají změny (rozbor příběhů, teorie změny, měření před a po; zlepšení mimo školu).
+- 27 = fyzický veřejný prostor (měření podle Jana Gehla, vizuální smog, ombudsman), 46 = rozhodování (zastupitelstvo, simulace, petice podle zákona, participativní rozpočet).
+- 7 = věda o tvořivosti (Guilfordova úloha na začátku a na konci s jiným předmětem, pokus skupina × jednotlivci podle Diehla a Stroebeho, pokus s pauzou); plánování projektu z tématu pryč.
+- 52 = ekonomie podnikání (The Mom Test, náklady, cena, bod zvratu, test zájmu).
+- Tvrdé znalosti mezi 7, 27, 29, 38, 39, 42, 46, 52 se už nekryjí (kromě průřezových u různých trojročí).
+- Nezávislá kontrola zapracována (na jaře bez krmítka, petice a adresy nezletilých, odpověď úřadu po projektu, teorie změny od cíle zpětně).
+- Otevřené: názvy 39 a 29 se pořád podobají („kdo to sami nezvládnou“) – návrh kontroly: 39 „Co zvíře potřebuje? Pomáháme zvířatům kolem nás“, 29 „Sociální služby: kdo pomáhá, když to člověk sám nezvládne“. Rozhodne Matěj.

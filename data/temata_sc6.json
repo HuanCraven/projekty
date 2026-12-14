@@ -11,8 +11,8 @@
   ],
   "vedlejsi": [
    "6.3.2.3 Kultivuji fyzický i digitální prostor a posiluji společenskou důvěru",
-   "7.2.2.1 Prosazuji svůj záměr tam, kde se rozhoduje",
-   "7.3.2.2 Vybírám řešení a plánuji projekt"
+   "7.3.2.2 Vybírám řešení a plánuji projekt",
+   "8.2.1.5 Zpracovávám data"
   ],
   "urovne": "2,3",
   "sezona": "J (nátěry, venku)",
@@ -21,8 +21,12 @@
   "aktivity": [
    "Procházka a mapa okolí školy: co je zanedbané a co hezké",
    "Čí to je a kdo to opraví: vlastník, správce, úředník",
-   "Nahlásit závadu úřadu pod jménem třídy a průvodce a sledovat, co se stane (podněty bývají veřejné – bez jmen dětí, lidí a SPZ na fotkách)",
+   "Měříme veřejný prostor podle metod Jana Gehla: čárkami do tabulky zapisujeme, kolik lidí prochází, sedí, stojí a kolik místa zabírají auta (kolemjdoucí nefotíme)",
+   "Nahlášení závady úřadu pod jménem třídy a průvodce hned první den a sledování, co se stane (podněty bývají veřejné – bez jmen dětí, lidí a SPZ na fotkách)",
    "Vlastní úprava místa se souhlasem vlastníka: plán a provedení",
+   "Město pro lidi: ukázky z filmu The Human Scale o Janu Gehlovi",
+   "Vizuální smog: reklamy a cedule podle pravidel Kultivované Prahy",
+   "Ombudsman pro veřejný prostor: jeho zřízení pražští zastupitelé schválili v únoru 2026 – zjistíme, jestli už funguje",
    "Proč se věci ničí: teorie rozbitých oken a co o ní víme",
    "Repair Café pro sousedy",
    "Reflexe: co jsme změnili a co úřad udělal"
@@ -42,17 +46,33 @@
    {
     "t": "Kritika pokusů k teorii rozbitých oken (Group Processes & Intergroup Relations, 2014, anglicky)",
     "u": "https://dare.uva.nl/id/9893b3c4-27bf-4b3c-9ece-124342815915"
+   },
+   {
+    "t": "The Human Scale (2012): dokument o Janu Gehlovi a městech pro lidi – stránka distributora, česká dostupnost neověřena (anglicky)",
+    "u": "https://bullfrogfilms.com/catalog/husc.html"
+   },
+   {
+    "t": "Manuál pro kultivovanou Prahu: pravidla proti vizuálnímu smogu",
+    "u": "https://kultivovana.praha.eu/"
+   },
+   {
+    "t": "ČT24: Praha zavede ombudsmana pro veřejný prostor",
+    "u": "https://ct24.ceskatelevize.cz/clanek/regiony/hlavni-mesto-praha/praha-zavede-ombudsmana-pro-verejny-prostor-rada-reagovala-na-petici-k-osvetleni-370288"
+   },
+   {
+    "t": "Gehl a Svarre: How to Study Public Life (2013) – metody počítání lidí ve veřejném prostoru",
+    "u": "https://press.princeton.edu/node/68606"
    }
   ],
   "loni": "",
-  "pozn": "Děti nedělají údržbu za školu: samy vybírají, co a proč upraví, a hlavním obsahem je, kdo se o veřejný prostor stará a kdo o něm rozhoduje. Odvoz pytlů je dobré domluvit předem s městskou částí.",
+  "pozn": "Děti nedělají údržbu za školu: samy vybírají, co a proč upraví, a hlavním obsahem je, kdo se o veřejný prostor stará a kdo o něm rozhoduje. Odvoz pytlů je dobré domluvit předem s městskou částí. Úřad na podnět často odpoví až po projektu – je dobré domluvit, kdo odpověď přinese třídě.",
   "otazka": "Komu patří prostor kolem nás a kdo se o něj stará?",
   "pokrok": [
    "2. tr.: Najde v okolí zanedbané místo a se souhlasem vlastníka ho s ostatními zvelebí.",
    "3. tr.: Zjistí, kdo za místo odpovídá, podá podnět a vysvětlí, co se s ním stalo."
   ],
   "reflexe": "Fotky před a po a krátký zápis „co jsme udělali, co udělal úřad a jak to vydrží“.",
-  "jadro": 4,
+  "jadro": 5,
   "cislo_puvodni": 29
  },
  {
@@ -126,22 +146,23 @@
    "5.1.1.1 Vnímám a přijímám druhé",
    "6.2.2.2 Dělám jiným radost"
   ],
-  "urovne": "1,2,3",
+  "urovne": "2,3",
   "sezona": "—",
   "puvod": "K (Eliška), Pz IZS a dárcovství krve",
-  "anotace": "Kdo v našem okolí potřebuje pomoc a kdo pomáhá? Poznáme neziskové organizace a dobrovolníky, zeptáme se, co lidé opravdu potřebují, a pak pomůžeme. Na konci se ohlédneme, co jsme se naučili o druhých i o sobě.",
+  "anotace": "Kdo pomáhá lidem, když to sami nezvládnou – po nemoci, ve stáří, bez domova nebo s postižením? Zjistíme, jak funguje sociální práce: jaké služby v Česku existují, kdo je provozuje a jak se k nim člověk dostane. V registru sociálních služeb najdeme, co je v Praze 6, navštívíme jednu organizaci a zeptáme se, co lidem opravdu pomáhá. Pak s ní uděláme něco, co sama potřebuje, a zjistíme, jestli to pomohlo.",
   "aktivity": [
-   "Mapa neziskovek a služeb v okolí",
-   "Návštěva organizace a rozhovor s pracovníky nebo dobrovolníky",
-   "Zjistit skutečnou potřebu: zeptat se, ne odhadovat",
-   "Dobrovolnická akce podle zjištěné potřeby",
+   "Jak funguje sociální práce: tři skupiny sociálních služeb (sociální poradenství, služby sociální péče, služby sociální prevence) a kdo je platí",
+   "Registr poskytovatelů sociálních služeb: jaké služby jsou v Praze 6, pro koho a kolik jich je (tabulka nebo mapa)",
+   "Návštěva organizace a rozhovor: co pracovníci dělají a co lidem opravdu pomáhá",
+   "Pomoc, která pomáhá: proč se nejdřív ptát a co organizace skutečně potřebuje",
+   "Akce s organizací podle její potřeby a vyhodnocení",
    "Den v životě sociálního pracovníka nebo dobrovolníka (ve 3. trojročí i stínování)",
    "Sbírka nebo výroba podle potřeby organizace",
    "Reflexe: co jsem se naučil o druhých a o sobě"
   ],
-  "dif1": "Pomoc v blízkém okolí (škola, mladší děti, zvířata), sbírka.",
-  "dif2": "Návštěva organizace, akce podle potřeby, reflexe.",
-  "dif3": "Neziskovky a sociální služby do hloubky, návštěva a dobrovolnická práce.",
+  "dif1": "—",
+  "dif2": "Druhy služeb na příkladech, registr s pomocí průvodce, návštěva, akce podle potřeby.",
+  "dif3": "Sociální služby a jejich financování, práce s daty z registru, rozhovor, stínování.",
   "inspirace": [
    {
     "t": "European Volunteer Centre, manuál service learningu (česky)",
@@ -150,17 +171,24 @@
    {
     "t": "HESTIA: dobrovolnictví a programy pro mladé",
     "u": "https://www.hest.cz"
+   },
+   {
+    "t": "MPSV: Registr poskytovatelů sociálních služeb (vyhledávání podle druhu a místa)",
+    "u": "https://mpsv.gov.cz/registr-poskytovatelu-sluzeb"
+   },
+   {
+    "t": "MPSV: druhy sociálních služeb (PDF)",
+    "u": "https://mpsv.gov.cz/cms/documents/ae70fccc-2884-b1af-c0b9-fc49605885f5/druhy_soc_sluzeb.pdf"
    }
   ],
   "loni": "",
-  "pozn": "Postup service learningu: skutečná potřeba, pomoc s lidmi (ne pro ně), reflexe.",
-  "otazka": "Kdo potřebuje pomoc a jak pomoci tak, aby opravdu pomohla?",
+  "pozn": "Postup service learningu: skutečná potřeba, pomoc s lidmi (ne pro ně), reflexe. Klienti služeb nejsou exponáty: bez fotek klientů a předem se zeptat organizace, jestli a jak jim návštěva dětí vyhovuje; stínování jen tam, kde to organizace dovolí.",
+  "otazka": "Kdo pomáhá lidem, kteří to sami nezvládnou, a jak pomoci tak, aby pomoc opravdu pomohla?",
   "pokrok": [
-   "1. tr.: Než pomůže, zeptá se, jestli o to druhý stojí, a ví, koho přivolat v nouzi.",
-   "2. tr.: Rozliší, jestli druhý potřebuje povzbudit, poradit, nebo prakticky pomoci.",
+   "2. tr.: Rozliší, jestli druhý potřebuje povzbudit, poradit, nebo prakticky pomoci, a ví, jaká služba by mu pomohla.",
    "3. tr.: Rozliší, kdy pomoc zvládne sám a kdy je lepší zprostředkovat odbornou pomoc, a vysvětlí proč."
   ],
-  "jadro": 4,
+  "jadro": 5,
   "cislo_puvodni": 31
  },
  {
@@ -634,19 +662,19 @@
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Kdo mění svět k lepšímu? Poznáme příběhy zlepšovatelů od známých osobností po lidi z naší čtvrti, zmapujeme spolky a neziskovky v okolí a uděláme rozhovor s někým, kdo v nich působí: jak začal a co mu pomohlo. Pak si podle vzoru Kdo jiný? naplánujeme vlastní malé zlepšení, uděláme ho a ověříme, jestli opravdu pomohlo. Na konci vystavíme galerii zlepšovatelů.",
+  "anotace": "Jak se stane, že se něco ve světě opravdu změní k lepšímu? Budeme zkoumat příběhy zlepšovatelů – slavných i z naší čtvrti – jako detektivové: co chtěli změnit, co udělali, kdo jim pomohl a proč se to povedlo, nebo nepovedlo. Naučíme se nakreslit „cestu ke změně“, kterou používají neziskové organizace. Pak podle ní naplánujeme vlastní malé zlepšení, uděláme ho a změříme, jestli opravdu něco změnilo.",
   "aktivity": [
-   "Příběhy zlepšovatelů od známých osobností po lidi z ulice",
-   "Mapa spolků a neziskovek v naší čtvrti",
-   "Rozhovor se zlepšovatelem z okolí",
-   "Malý týmový projekt podle vzoru Kdo jiný?",
-   "Jak začít: první krok a co pomohlo",
-   "Vlastní malé zlepšení ve škole nebo doma",
-   "Galerie zlepšovatelů"
+   "Příběhy zlepšovatelů a jejich rozbor: co chtěli změnit, co udělali, kdo pomohl, proč to vyšlo nebo nevyšlo",
+   "Rozhovor se zlepšovatelem z okolí: jak začal a co mu pomohlo",
+   "Cesta ke změně (teorie změny): začneme změnou, kterou chceme vidět, a zpětně hledáme kroky, které k ní vedou – tak to kreslí neziskové organizace",
+   "Vlastní malé zlepšení podle vzoru „Kdo jiný?“ s měřením před a po",
+   "Galerie zlepšovatelů a našich výsledků",
+   "Slavné změny, které se nepovedly, a proč",
+   "Malé zlepšení doma"
   ],
-  "dif1": "Příběhy, kreslení, malý dobrý skutek.",
+  "dif1": "Příběhy zlepšovatelů, kreslená cesta ke změně (co chceme – co uděláme – jak poznáme, že to pomohlo), malé zlepšení ve třídě.",
   "dif2": "Rozhovor, vlastní zlepšení, výstava.",
-  "dif3": "Rozbor toho, díky čemu je změna úspěšná. Vlastní projekt zlepšení.",
+  "dif3": "Teorie změny, rozbor úspěšných i neúspěšných změn, měření dopadu vlastního projektu.",
   "inspirace": [
    {
     "t": "JSNS (Člověk v tísni): Kdo jiný?, týmové projekty žáků",
@@ -655,18 +683,22 @@
    {
     "t": "Active Citizens: metodika aktivního občanství pro 2. stupeň (Člověk v tísni, British Council)",
     "u": "https://www.peopleinneed.net/media/publications/1270/file/active-citizens-final-online-1-.pdf"
+   },
+   {
+    "t": "NCVO: Theory of Change – co je teorie změny a jak ji sestavit (anglicky)",
+    "u": "https://www.ncvo.org.uk/help-and-guidance/strategy-and-impact/strategy-and-business-planning/theory-of-change/"
    }
   ],
   "loni": "",
-  "otazka": "Kdo mění svět k lepšímu a jak začít?",
+  "otazka": "Proč se některé snahy o změnu povedou a jiné ne?",
   "pokrok": [
-   "1. tr.: Řekne, jak může pomoci svým časem nebo darováním věcí, a s třídou udělá dobrý skutek.",
+   "1. tr.: Pozná v příběhu, co chtěl zlepšovatel změnit, co pro to udělal a jestli se to povedlo.",
    "2. tr.: Vybere si zlepšení, které zvládne, a ověří, jestli pomohlo.",
    "3. tr.: Zdůvodní, proč je zvolená pomoc efektivní a nenadělá víc škody než užitku."
   ],
-  "jadro": 4,
+  "jadro": 5,
   "cislo_puvodni": 40,
-  "pozn": ""
+  "pozn": "Vlastní zlepšení mimo školu (čtvrť, rodina, spolek); změny ve škole patří do tématu Změňme školu (42), pomoc lidem a sociální služby do tématu 29."
  },
  {
   "id": 139,
@@ -674,50 +706,58 @@
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
-  "nazev": "Kdo se postará o ty, kdo to sami nezvládnou? Zvířata a lidé kolem nás",
+  "nazev": "Kdo se postará o ty, kdo to sami nezvládnou? Zvířata kolem nás",
   "vedouci": [
    "6.3.1.1 Hledám, kde je třeba přispět"
   ],
   "vedlejsi": [
-   "6.2.2.1 Pomáhám jiným",
-   "6.2.2.2 Dělám jiným radost",
    "8.2.5.2 Pěstuji nebo chovám",
-   "5.1.1.1 Vnímám a přijímám druhé"
+   "6.2.2.1 Pomáhám jiným",
+   "6.2.2.2 Dělám jiným radost"
   ],
   "urovne": "1",
   "sezona": "J",
   "puvod": "N",
-  "anotace": "Kdo se postará o ty, kdo se o sebe postarat nemohou: o zvířata v útulku, osamělé lidi, přírodu v parku? Budeme hledat, kde je v okolí potřeba pomoci, a jednu opravdovou pomoc uděláme.",
+  "anotace": "Zvíře si samo neřekne, co potřebuje. Zjistíme, co potřebuje pes v útulku, pták v zimě nebo morče ve třídě, a naučíme se to poznat z toho, jak se chová. Budeme pozorovat ptáky a počítat, kdo k nám létá, navštívíme útulek a zeptáme se, jak se tam o zvířata starají. Pak pro zvířata v okolí sami něco uděláme a ověříme, jestli to pomohlo.",
   "aktivity": [
-   "Mapa potřeb v okolí školy: park, útulek, domov pro seniory (místa a organizace, ne konkrétní sousedé)",
-   "Návštěva útulku nebo domova pro seniory",
-   "Sbírka nebo výroba něčeho užitečného",
-   "Čtení a zpívání pro seniory (inspirace Mezi námi)",
-   "Úklid parku a péče o zvířata v okolí",
-   "Péče o zvíře: krmítko nebo školní zvíře a deník",
-   "Vyprávění rodičům o tom, co jsme udělali"
+   "Co zvíře potřebuje: pět svobod (jídlo a voda, pohodlí, zdraví, život bez strachu, přirozené chování) na zvířatech, která děti znají",
+   "Pozorování ptáků: hodinu je počítáme jako při Ptačí hodince (ta je v lednu); na jaře už ne u krmítka, ale u pítka, budky nebo v parku",
+   "Jak zvíře mluví tělem: pozorovací arch chování (pes, kočka, morče) u školního zvířete nebo na videu",
+   "Návštěva útulku: podle čeho poznají, že se zvířeti daří, a co potřebují",
+   "Opravdová pomoc podle zjištěné potřeby (sbírka pro útulek, budka nebo pítko) a ověření, jestli pomohla – například pokus, které ze dvou míst pro pítko ptáci navštěvují víc",
+   "Péče o školní zvíře a deník",
+   "Hmyzí hotel nebo divoký kout na školním pozemku",
+   "Vyprávění rodičům o tom, co jsme zjistili a udělali"
   ],
-  "dif1": "Konkrétní pomoc s dospělým, kreslení mapy, péče o zvíře nebo rostlinu.",
+  "dif1": "Pozorování a kreslení, čárky do tabulky u krmítka, péče o zvíře nebo krmítko s dospělým.",
   "dif2": "—",
   "dif3": "—",
   "inspirace": [
    {
-    "t": "Praha 1: mezigenerační setkávání s organizací Mezi námi",
-    "u": "https://www.praha1.cz/v-pstrossove-se-opet-sesly-nejmladsi-a-nejstarsi-generace/"
+    "t": "Ptačí hodinka (Česká společnost ornitologická): jak počítat ptáky u krmítka",
+    "u": "https://ptacihodinka.birdlife.cz"
    },
    {
-    "t": "CNN Prima: projekt Mezi námi – děti a senioři společně tvoří",
-    "u": "https://cnn.iprima.cz/projekt-mezi-nami-deti-a-seniori-spolecne-tvori-a-kresli-srdicka-k-valentynu-19107"
+    "t": "Five Freedoms – pět svobod zvířat (Wikipedie, anglicky)",
+    "u": "https://en.wikipedia.org/wiki/Five_Freedoms"
+   },
+   {
+    "t": "Univerzita v Edinburghu: od pěti svobod k modelu Pěti oblastí (PDF, anglicky)",
+    "u": "https://vet.ed.ac.uk/sites/default/files/2024-09/5%20Domains%20Model.pdf"
+   },
+   {
+    "t": "ČSO: poziční dokument k přikrmování ptáků (PDF)",
+    "u": "https://www.birdlife.cz/wp-content/uploads/2025/08/Pozicni-dokument-CSO-prikrmovani-ptaku.pdf"
    }
   ],
   "loni": "",
-  "otazka": "Kdo se o sebe nepostará a jak mu můžeme pomoci?",
+  "otazka": "Co zvíře potřebuje a jak to poznáme, když nám to neřekne?",
   "pokrok": [
-   "1. tr.: Najde v okolí, kdo potřebuje pomoc, a než pomůže, zjistí, co je opravdu potřeba."
+   "1. tr.: Pojmenuje, co konkrétní zvíře potřebuje, a z jeho chování pozná, jestli se mu daří."
   ],
   "reflexe": "Vyprávění rodičům: co jsme udělali, pro koho a jak jsme poznali, že to pomohlo.",
-  "jadro": 4,
+  "jadro": 5,
   "cislo_puvodni": 41,
-  "pozn": ""
+  "pozn": "Pět svobod vychází z Brambellovy zprávy (1965), jako seznam je formulovala rada FAWC v roce 1979; dnes je doplňuje model Pěti oblastí, který víc počítá i s dobrými zážitky zvířete. Česká společnost ornitologická upozorňuje, že přikrmování v době hnízdění může ptákům škodit – na jaře proto budka nebo pítko, ne krmítko."
  }
 ]

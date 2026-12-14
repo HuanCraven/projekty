@@ -342,21 +342,19 @@
   "urovne": "2,3",
   "sezona": "—",
   "puvod": "P Mezinárodní organizace",
-  "anotace": "Kde se rozhoduje o tom, co se děje kolem nás? Navštívíme radnici, poznáme petice a participativní rozpočet Prahy 6 a zkusíme prosadit vlastní nápad pro naše okolí.",
+  "anotace": "Kde se rozhoduje o tom, co se děje kolem nás? Navštívíme radnici, poznáme petice a participativní rozpočet Prahy 6 a zkusíme prosadit vlastní nápad pro naše okolí. Vyzkoušíme si zasedání zastupitelstva nanečisto a zjistíme, co musí úřad s peticí udělat.",
   "aktivity": [
-   "Kdo o čem v Praze rozhoduje: škola, městská část, magistrát, stát",
+   "Kdo o čem rozhoduje a kdo hlasuje: zastupitelstvo, rada, starosta, magistrát, stát",
    "Návštěva radnice nebo zasedání zastupitelstva",
-   "Participativní rozpočet Prahy 6: návrhy v okolí školy",
-   "Vlastní návrh nebo petice a jeho prezentace",
-   "Simulace zastupitelstva",
-   "Kluci z Prahy: rozbor jednoho videa (vybrat předem, bývají v nich vulgarismy; natáčení lidí bez souhlasu nenapodobujeme)",
-   "Město pro lidi: The Human Scale (Jan Gehl) a počítání lidí na ulici čárkovací metodou (kolemjdoucí nefotíme)",
-   "Vizuální smog a Kultivovaná Praha; zřízení ombudsmana pro veřejný prostor schválené v únoru 2026",
+   "Simulace zastupitelstva: děti projednají a odhlasují vymyšlený návrh podle jednacího řádu",
+   "Participativní rozpočet Prahy 6: návrhy v okolí školy a jaký díl rozpočtu městské části to je",
+   "Vlastní návrh nebo petice podle zákona o právu petičním a prezentace",
+   "Kluci z Prahy: rozbor jednoho videa – kdo o nápravě rozhodl a jak se dá rozhodnutí ovlivnit (videa vybrat předem, bývají v nich vulgarismy)",
    "Vyhodnocení: co jsme se naučili o rozhodování ve městě"
   ],
   "dif1": "—",
   "dif2": "Návštěva radnice, výběr návrhu, jednoduchá petice ve škole.",
-  "dif3": "Vlastní návrh do participativního rozpočtu (s dospělým), jednání s úřadem.",
+  "dif3": "Vlastní návrh do participativního rozpočtu (s dospělým), předložení návrhu komisi nebo zastupitelům.",
   "inspirace": [
    {
     "t": "Nápady pro Šestku: participativní rozpočet Prahy 6",
@@ -367,26 +365,18 @@
     "u": "https://www.youtube.com/@KluciZPrahy"
    },
    {
-    "t": "The Human Scale (2012): dokument o Janu Gehlovi a městech pro lidi – stránka distributora, česká dostupnost neověřena (anglicky)",
-    "u": "https://bullfrogfilms.com/catalog/husc.html"
-   },
-   {
-    "t": "Manuál pro kultivovanou Prahu: pravidla proti vizuálnímu smogu",
-    "u": "https://kultivovana.praha.eu/"
-   },
-   {
-    "t": "ČT24: Praha zavede ombudsmana pro veřejný prostor",
-    "u": "https://ct24.ceskatelevize.cz/clanek/regiony/hlavni-mesto-praha/praha-zavede-ombudsmana-pro-verejny-prostor-rada-reagovala-na-petici-k-osvetleni-370288"
+    "t": "Zákon č. 85/1990 Sb., o právu petičním (ePravo.cz)",
+    "u": "https://www.epravo.cz/top/zakony/sbirka-zakonu/zakon-ze-dne-27-brezna-1990-o-pravu-peticnim-3156.html"
    }
   ],
   "loni": "",
-  "pozn": "Hlasovat v participativním rozpočtu mohou lidé od 15 let; děti návrh připraví a představí. Podávání podnětů na závady je v tématu Komu patří ulice? (27); tady jde o to, kdo o veřejném prostoru rozhoduje a jak ho ovlivnit.",
+  "pozn": "Hlasovat v participativním rozpočtu mohou lidé od 15 let; děti návrh připraví a představí. Péče o veřejný prostor, hlášení závad a měření ulice jsou v tématu Komu patří ulice? (27); tady jde o to, kdo rozhoduje a jak rozhodnutí ovlivnit. Petici úřad musí posoudit a do 30 dnů písemně odpovědět – odpověď tedy přijde až po projektu. Podpisy na petici vyžadují jméno a bydliště a zástupce petičního výboru musí být starší 18 let: školní petice s podpisy dětí jen jako cvičení bez adres, skutečnou podává dospělý.",
   "otazka": "Kde se rozhoduje o tom, co se děje kolem nás?",
   "pokrok": [
    "2. tr.: Zjistí, kdo o věci ve škole nebo v obci rozhoduje, a podle toho zvolí postup.",
    "3. tr.: Dostane vlastní návrh k těm, kdo rozhodují (petice, participativní rozpočet)."
   ],
-  "jadro": 4,
+  "jadro": 5,
   "cislo_puvodni": 48
  },
  {
@@ -716,37 +706,41 @@
   "urovne": "3",
   "sezona": "—",
   "puvod": "K (Pavel; navazuje na nedokončený 32 z 1. pol.)",
-  "anotace": "Jak vzniká firma? Projdeme celou cestu: najdeme problém, vymyslíme řešení, postavíme první verzi a vyzkoušíme ji na prvních zákaznících. Setkáme se s podnikateli a zjistíme, co podnikání dává a co bere.",
+  "anotace": "Jak vzniká firma a jak poznat, jestli by si od tebe někdo něco opravdu koupil? Naučíme se ptát zákazníků tak, aby nám z ohleduplnosti nelhali, a spočítáme, kolik by výrobek stál, za kolik ho prodat a kolik kusů musíme prodat, aby se to vyplatilo. Nápad vyzkoušíme nanečisto na prvních zákaznících a setkáme se s podnikateli, kteří nám řeknou, co podnikání dává a co bere.",
   "aktivity": [
-   "Problém, který stojí za vyřešení: rozhovory s lidmi",
-   "Nápad a prototyp (MVP)",
-   "Test na prvních zákaznících a úprava",
+   "Rozhovory se zákazníky podle knihy The Mom Test: ptát se na jejich život a minulost, ne na názor na náš nápad",
+   "Kolik to stojí: náklady, cena, marže a bod zvratu v tabulce",
+   "Nápad a první verze (prototyp) jako test, ne jako cíl",
+   "Test na prvních zákaznících: předobjednávky nebo školní měna a co z nich plyne",
    "Setkání s podnikateli",
    "Prezentace nápadu porotě (pitch)",
-   "Kolik to stojí: náklady, cena, zisk",
    "Když se nedaří: firmy, které musely nápad změnit",
-   "Mini-trh: předobjednávky nebo školní měna"
+   "Jak se zakládá firma a co podnikatel platí"
   ],
   "dif1": "—",
   "dif2": "—",
-  "dif3": "Celý cyklus problém–prototyp–test, rozpočet, prezentace, reflexe rizik.",
+  "dif3": "Rozhovory se zákazníky, kalkulace a bod zvratu, test zájmu, rozhovor s podnikatelem.",
   "inspirace": [
    {
-    "t": "Novinky.cz",
+    "t": "Novinky.cz: programy pro školy, které pomáhají žákům se vstupem na trh práce",
     "u": "https://www.novinky.cz/clanek/veda-skoly-skoly-se-mohou-hlasit-do-programu-ktere-pomahaji-studentum-se-vstupem-na-trh-prace-40007284"
    },
    {
     "t": "UPOL: programy podnikavosti pro základní školy (Junior Achievement – Abeceda podnikání a další)",
     "u": "https://centruminovacipdf.upol.cz/podnikavost/materialy/zakladni_skoly.pdf"
+   },
+   {
+    "t": "Rob Fitzpatrick: The Mom Test – jak se ptát zákazníků (anotace knihy, anglicky)",
+    "u": "https://www.goodreads.com/book/show/52283963"
    }
   ],
   "loni": "",
   "pozn": "Bez jarmarku, ten byl v tématu Startup v 1. pololetí.",
-  "otazka": "Jak z nápadu vzniká firma?",
+  "otazka": "Jak poznat, jestli by si od nás někdo něco opravdu koupil?",
   "pokrok": [
-   "3. tr.: Vyzkouší nápad nanečisto na prvních zákaznících, řekne si o zpětnou vazbu a podle reakcí nápad upraví."
+   "3. tr.: Vede rozhovor se zákazníkem bez návodných otázek, spočítá bod zvratu a podle zjištění nápad upraví, nebo opustí."
   ],
-  "jadro": 4,
+  "jadro": 5,
   "cislo_puvodni": 61
  }
 ]
