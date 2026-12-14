@@ -185,15 +185,16 @@
   "urovne": "3",
   "sezona": "—",
   "puvod": "K (Eliška), P Programování mysli",
-  "anotace": "Jak naše mysl vnímá, rozhoduje a pamatuje si? A kdy se plete? Vyzkoušíme si na sobě jednoduché psychologické pokusy a navrhneme vlastní malý výzkum na spolužácích. Zjistíme, jak pracují psychologové a co se dá a nedá výzkumem dokázat.",
+  "anotace": "Jak naše mysl vnímá, čemu věnuje pozornost, jak si pamatuje a jak se učí? Vyzkoušíme si na sobě jednoduché psychologické pokusy, zjistíme, co mysli pomáhá (spánek, odpočinek, jídlo) a co jí škodí (únava, hlad, vyrušování), a navrhneme vlastní malý výzkum na spolužácích. Zjistíme, jak pracují psychologové a co se dá a nedá výzkumem dokázat.",
   "aktivity": [
-   "Pokusy na sobě: pozornost (kolik toho přehlédneme), paměť (kolik slov si zapamatuju a proč), rozhodování v časovém tlaku",
+   "Pokusy na sobě: pozornost (kolik toho přehlédneme), paměť (kolik slov si zapamatuju a proč), přepínání mezi úkoly",
    "Jak se dělá psychologický výzkum: otázka, hypotéza, etická pravidla (anonymita, souhlas)",
    "Vlastní malý výzkum na spolužácích a poctivé vyhodnocení, včetně toho, co výzkum dokázat nemůže",
-   "Jak mysl ovlivňují emoce, spánek a hlad: deník a hledání souvislostí",
+   "Jak mysl ovlivňují emoce, spánek a hlad: soukromý deník a hledání souvislostí (sdílí se jen to, co dítě chce)",
    "Prezentace výsledků výzkumu pro ostatní třídy",
    "Přehlédnuté změny: pokusy s nepozorností (co si nevšimneme, když sledujeme něco jiného)",
-   "Jak se učit podle psychologie: týdenní pokus na sobě s opakováním v rozestupech a s vybavováním"
+   "Jak se učit podle psychologie: první den se naučíme sadu slov; část si v dalších dnech vybavujeme zpaměti, část jen znovu čteme. Čtvrtý den porovnáme, co si pamatujeme (vybavování vyhrává až s odstupem, ne hned)",
+   "Spánek a paměť: co se v noci děje s tím, co jsme se přes den naučili, a proč se před testem nevyplácí ponocovat (spánek neměníme, jen o něm mluvíme)"
   ],
   "dif1": "—",
   "dif2": "—",
@@ -202,16 +203,20 @@
    {
     "t": "APA TOPSS: databáze aktivit do hodin psychologie (paměť, pozornost, výzkum)",
     "u": "https://www.apa.org/ed/precollege/topss/lessons/activities"
+   },
+   {
+    "t": "The Learning Scientists: šest strategií učení podle výzkumu (materiály ke stažení, anglicky)",
+    "u": "https://www.learningscientists.org/downloadable-materials"
    }
   ],
   "loni": "",
-  "pozn": "Odlišuje se od tématu Mozek z 1. pololetí, které bylo o učení.",
-  "otazka": "Jak naše mysl vnímá, rozhoduje a kdy se plete?",
+  "pozn": "Odlišuje se od tématu Mozek z 1. pololetí, které bylo o učení. Kognitivní zkreslení a manipulace patří do tématu 16 Mozek nás klame. Výzkum na spolužácích: anonymní, se souhlasem, bez otázek na zdraví a rodinu, data zůstávají ve třídě.",
+  "otazka": "Jak naše mysl vnímá, pamatuje si a učí se?",
   "pokrok": [
-   "Vysvětlí jedno kognitivní zkreslení na vlastním pokusu a přizná situaci, kdy se týká i jeho.",
-   "Na modelové situaci rozpozná motivované uvažování nebo racionalizaci a vysvětlí, jak funguje."
+   "Na vlastním pokusu vysvětlí, jak funguje pozornost nebo paměť a co ji ovlivňuje (spánek, únava, rušení).",
+   "Navrhne malý výzkum na spolužácích s etickými pravidly (anonymita, souhlas) a řekne, co výsledek dokazuje a co ne."
   ],
-  "reflexe": "Ke konci projektu si vybere jeden poznatek o mysli a týden ho zkouší používat při učení. Pak zapíše, jestli to pomohlo."
+  "reflexe": "Druhý den si vybere jeden poznatek o mysli, do konce projektu ho zkouší při učení a poslední den zapíše, jestli pomohl."
  },
  {
   "id": 106,
@@ -273,7 +278,7 @@
    "3. tr.: Vysvětlí, co mu běžná emoce signalizuje a k čemu slouží, a pojmenuje, co ji u něj obvykle spouští.",
    "2. a 3. tr.: Z vlastních dat sestaví graf a popíše, co z něj plyne a co z něj vyvodit nejde."
   ],
-  "reflexe": "Deník emocí s otázkou na konci týdne: „Která strategie mi pomohla a kdy?“ Deník si dítě nechává pro sebe a sdílí jen to, co chce.",
+  "reflexe": "Deník emocí s otázkou na konci projektu: „Která strategie mi pomohla a kdy?“ Deník si dítě nechává pro sebe a sdílí jen to, co chce.",
   "pozn": "Výzkum je anonymní: žádná jména, ručně psané odpovědi jen zaškrtávací (rukopis by prozradil autora), elektronický formulář bez přihlášení a bez sběru e-mailů, žádné otázky na rodinu, zdraví ani konkrétní lidi. Data zůstávají ve třídě; ven jde jen souhrn v grafu. Dotazník vyplňuje vlastní třída, sběr v jiných třídách jen po domluvě s jejich průvodci. Když z anonymních odpovědí vyplyne, že je někomu zle, průvodce to obecně otevře v kruhu a připomene, na koho se obrátit."
  },
  {
@@ -299,7 +304,9 @@
    "Pozorování sebe: kolikrát za den sáhnu po mobilu a co tomu předchází (deník, ne kontrola)",
    "Dopamin jednoduše: proč nás přitahuje „ještě jedno video“",
    "Návrh férové appky na papíře: má stejnou funkci, ale nebere mi čas proti mé vůli. Prezentace a debata",
-   "Data detox (DOX): aktivity z příručky o digitálním životě"
+   "Data detox (DOX): aktivity z příručky o digitálním životě",
+   "Pozornost jako zboží: jak aplikace vydělávají (reklama, data) a proč jsou zdarma",
+   "Pokus: telefon na lavici, nebo v tašce? Vyzkoušíme, jestli nás telefon na dosah ruší (výzkumy se v tom neshodují), a výsledky zakreslíme; kdo telefon nemá, pracuje s modelovou situací"
   ],
   "dif1": "—",
   "dif2": "Rozbor známé hry nebo appky, deník, návrh vlastní férové hry.",
@@ -308,6 +315,10 @@
    {
     "t": "DOX, Data detox a další materiály pro učitele",
     "u": "https://www.dox.cz/en/programmes-for-teachers"
+   },
+   {
+    "t": "E-Bezpečí (Univerzita Palackého): bezpečný internet pro děti, materiály pro školy (hlavně kyberbezpečnost)",
+    "u": "https://www.e-bezpeci.cz"
    }
   ],
   "loni": "",
@@ -315,9 +326,9 @@
   "otazka": "Kdo rozhoduje o mém čase: já, nebo aplikace?",
   "pokrok": [
    "2. tr.: Najde v aplikaci prvky, které ho drží u obrazovky, a vysvětlí, proč na něj fungují.",
-   "3. tr.: Vybere konkrétní strategii proti „ještě jednomu videu“, týden ji zkouší a pak ji vyhodnotí."
+   "3. tr.: Vybere konkrétní strategii proti „ještě jednomu videu“, do konce projektu ji zkouší a pak ji vyhodnotí."
   ],
-  "reflexe": "Před a po: týden sleduje, kolikrát sáhne po mobilu a co tomu předcházelo. Na konci porovná."
+  "reflexe": "Před a po: během projektu sleduje, kolikrát sáhne po mobilu a co tomu předcházelo. Na konci porovná."
  },
  {
   "id": 109,
@@ -482,7 +493,7 @@
   "pol": 2,
   "navrh": true,
   "skupina": "SC3",
-  "nazev": "Velké otázky: mýty, náboženství a víra",
+  "nazev": "Velké otázky: mýty, víra a svátky",
   "vedouci": [
    "3.3.3.4 Utvářím si vztah k duchovním otázkám"
   ],
@@ -554,14 +565,14 @@
   "puvod": "N",
   "anotace": "Co mi dělá radost a jak si ji přinést i do obyčejného dne? Budeme zkoumat, co nás nabíjí, a učit se všímat si dobrých věcí. Zjistíme také, proč dělá radost i dávání, a vyzkoušíme to: jako tajný kamarád, dárkem z toho, co umíme, nebo malým pokusem. Kdo bude chtít, může se zapojit i do dobročinného jarmarku nebo kavárny.",
   "aktivity": [
-   "Deník tří dobrých věcí: týden nebo dva si každý den zapíšu (nebo nakreslím) tři věci, které se povedly, a proč se povedly",
+   "Deník tří dobrých věcí: každý den projektu si zapíšu (nebo nakreslím) tři věci, které se povedly, a proč se povedly",
    "Mapa radosti: činnosti, místa, lidé, kteří mě nabíjejí",
    "Jak se dívat na nepovedený den: smutek a zlost jsou v pořádku, a když chceme, hledáme i to, co se přesto povedlo",
    "Společná akce radosti pro školu (překvapení, vzkazy, hudba o přestávce)",
    "Dopis vděčnosti: napíšu někomu, komu chci poděkovat, a předám mu ho osobně",
    "Co dělá radost tělu: pohyb, pobyt venku, spánek. Malé pozorování na sobě a záznam nálady (spánek neměníme, jen si ho zapíšeme)",
    "Pokus „pro mě, nebo pro druhého“: jednou si drobnost nechám, jednou ji daruji a pokaždé si zapíšu náladu. Pak porovnáme s výzkumem, ve kterém se batolata víc radovala z dávání než z dostávání",
-   "Tajný kamarád: týden potajmu dělám radost jednomu spolužákovi a na konci se prozradíme",
+   "Tajný kamarád: po dobu projektu potajmu dělám radost jednomu spolužákovi a na konci se prozradíme",
    "Dárek z toho, co umím: písnička, kresba, oprava nebo výpomoc pro někoho konkrétního",
    "Možnost: dobročinný jarmark nebo kavárna. Děti vyrobí věci na prodej nebo připraví občerstvení, stanoví ceny, spočítají náklady a výtěžek, navrhnou, komu a jak by se dalo pomoci, vyberou organizaci a výtěžek jí osobně předají"
   ],
@@ -595,7 +606,7 @@
   "otazka": "Co mi dělá radost a proč radost přináší i dávání?",
   "pokrok": [
    "1. tr.: Vyjmenuje víc věcí, které mu dělají radost, a s podporou si na jednu najde čas.",
-   "2. tr.: Uvede i činnosti, které dělají radost jiným lidem. Sám si jednu radostnou činnost zařadí do týdne a řekne, co ho na ní baví samo o sobě, ne kvůli odměně nebo pochvale.",
+   "2. tr.: Uvede i činnosti, které dělají radost jiným lidem. Sám si jednu radostnou činnost zařadí do dne a řekne, co ho na ní baví samo o sobě, ne kvůli odměně nebo pochvale.",
    "1. tr.: Vybere laskavost, dárek nebo společný čas pro někoho blízkého a řekne, čím by mohl potěšit právě jeho, i když jeho samotného by těšilo něco jiného.",
    "2. tr.: Odhadne, co potěší konkrétního člověka, využije k tomu, co sám umí nebo má, a vysvětlí, proč si myslí, že to potěší právě jeho."
   ]

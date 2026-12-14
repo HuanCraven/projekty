@@ -430,3 +430,9 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 11. Věk vs. abstrakce – upozornit, navrhnout úrovně.
 12. Bezpečnost a soukromí dětí.
 13. Před nasazením nezávislá kontrola agentem.
+
+## 2026.12.14-03: Audit 52 témat podle pravidel
+- Matěj: 44 Změňme školu nechat; 24 a 52 nechat oddělené a víc odlišit (24 = předpovědi, ekologie, sociologie; 52 = architektura, matematika, rýsování, nový název „Město budoucnosti: naše čtvrť očima architektů“); 5 bez kognitivního zkreslení (to je v 16); nové názvy 41 „Kdo se postará o ty, kdo to sami nezvládnou? Zvířata a lidé kolem nás“ a 12 „Velké otázky: mýty, víra a svátky“.
+- Opraveno: týdenní aktivity na dobu projektu (Otužování zůstává pětitýdenní), inspirace, soukromí a bezpečnost (22, 24, 33, 34, 35, 41, 53, 54, 42, 105, 117, 126, 131, 145), pokrok s oporou v aktivitách (17, 19, 27, 34, 45, 116, 131, 152, 153), formulace.
+- Nezávislá kontrola zapracována (prohozené balíčky 24/52, spaced repetition rozvržené na 4 dny, telefon na lavici jako otevřená otázka, IPCC, ČSÚ ceny potravin).
+- Otevřené: slabá inspirace u 10, 26, 45, 48; nabídka Kdo jiný? a NM ověřit pro 2026/27.

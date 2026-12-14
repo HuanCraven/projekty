@@ -84,7 +84,7 @@
    "Rozhovor se školníkem nebo vedoucí jídelny: co škola už dělá a kde by se dalo ušetřit"
   ],
   "dif1": "Příroda kolem školy, třídění odpadu, péče o rostliny a zvířata.",
-  "dif2": "Analýza školy, jedna akce, jednoduchá měření (kolik odpadu za týden).",
+  "dif2": "Analýza školy, jedna akce, jednoduchá měření (kolik odpadu za den).",
   "dif3": "Data o klimatu, dezinformace, plán změny s rozpočtem, debata s odborníkem.",
   "inspirace": [
    {
@@ -134,12 +134,12 @@
    "Zjistit skutečnou potřebu (zeptat se, ne odhadovat)",
    "Dobrovolnická akce podle zjištěné potřeby",
    "Reflexe: co jsem se naučil o druhých a o sobě",
-   "Den v životě sociálního pracovníka nebo dobrovolníka: návštěva nebo rozhovor (u 3. trojročí i stínování na jedno dopoledne po domluvě)",
+   "Den v životě sociálního pracovníka nebo dobrovolníka: návštěva nebo rozhovor (u 3. trojročí i stínování na jedno dopoledne po domluvě s organizací, bez kontaktu s klienty a jejich údaji)",
    "Sbírka nebo výroba podle zjištěné potřeby organizace (navazuje na dobrovolnickou akci)"
   ],
   "dif1": "Pomoc v blízkém okolí (škola, mladší děti, zvířata), sbírka.",
   "dif2": "Návštěva organizace, akce podle potřeby, reflexe.",
-  "dif3": "Neziskovky a sociální služby do hloubky, návštěva a dobrovolnická práce (Eliščin obsah).",
+  "dif3": "Neziskovky a sociální služby do hloubky, návštěva a dobrovolnická práce.",
   "inspirace": [
    {
     "t": "European Volunteer Centre, manuál service learningu (česky)",
@@ -156,7 +156,7 @@
   "pokrok": [
    "1. tr.: Než pomůže, zeptá se, jestli o to druhý stojí, a ví, koho přivolat v nouzi.",
    "2. tr.: Rozliší, jestli druhý potřebuje povzbudit, poradit, nebo prakticky pomoci.",
-   "3. tr.: Vysvětlí efekt přihlížejícího a pozná, kdy je lepší zprostředkovat odbornou pomoc."
+   "3. tr.: Rozliší, kdy pomoc zvládne sám a kdy je lepší zprostředkovat odbornou pomoc, a vysvětlí proč."
   ]
  },
  {
@@ -185,7 +185,7 @@
    "Kruh „co je dobro a co zlo“: příklady ze školy a z pohádek",
    "Skutečný příběh člověka, který se zastal druhého",
    "Vlastní příběh s větvením: v klíčových místech čtenář volí a každá volba vede k jinému konci",
-   "Čtení příběhů mladším nebo rodičům (6.2.2.2 Dělám jiným radost)",
+   "Čtení příběhů mladším nebo rodičům",
    "Dramatizace jedné kapitoly: děti zahrají scénu a publikum hlasuje, jak má příběh pokračovat",
    "Vlastní knížka: příběh s větvením ilustrujeme a svážeme"
   ],
@@ -230,8 +230,8 @@
   "puvod": "N",
   "anotace": "Proč často nikdo nepomůže, i když se kolem děje něco špatného? Budeme zkoumat odvahu i to, proč lidé jen přihlížejí, a hrát situace, ve kterých se dá zastat druhého. V divadle si bezpečně vyzkoušíme různá řešení.",
   "aktivity": [
-   "Efekt přihlížejícího: proč nikdo nepomůže, když přihlíží hodně lidí (navazuje na klíč 8.2.6.4)",
-   "Divadlo fórum o šikaně: scéna skončí špatně, diváci vstupují a hledají řešení",
+   "Efekt přihlížejícího: proč nikdo nepomůže, když přihlíží hodně lidí",
+   "Divadlo fórum o šikaně: scéna skončí špatně, diváci vstupují a hledají řešení; jen vymyšlené situace, kdo nechce hrát, může být divák nebo pozorovatel",
    "Program „Hurá, chyba“ podle Heroic Imagination Project (metodika DOX)",
    "Příběhy lidí, kteří se zastali druhých (spolužák, svědek, hrdina dějin)",
    "Pravidla třídy: co udělám, když vidím, že někomu ubližují",
@@ -289,8 +289,9 @@
    "Příběh s morálním problémem (pohádka, bajka, film) a co bych udělal já",
    "Pravidla, na kterých se shodneme: zlaté pravidlo a jeho varianty",
    "Vlastní dilema, které děti napíšou pro ostatní",
-   "Etika na hřišti: děti týden sbírají skutečné situace ze školy a nosí je do kruhu jako otázky",
-   "Rozhodovací kroky: co se děje, koho se to týká, jaké mám možnosti, co by bylo fér pro všechny"
+   "Etika na hřišti: během projektu děti sbírají situace ze školy bez jmen a tak, aby nešlo poznat, o koho jde, a nosí je do kruhu jako otázky",
+   "Rozhodovací kroky: co se děje, koho se to týká, jaké mám možnosti, co by bylo fér pro všechny",
+   "Test publicity a odstupu: bylo by mi příjemné, kdyby se o mém rozhodnutí dozvěděli všichni? Jak se na něj budu dívat za rok? Zkoušíme na dilematech"
   ],
   "dif1": "Bajky a pohádky, jednoduchá dilemata, kreslení řešení.",
   "dif2": "Dilemata a jejich zdůvodnění, filozofický kruh.",
@@ -333,7 +334,7 @@
   "puvod": "N",
   "anotace": "Každý dělá chyby. Naučíme se chybu přiznat, omluvit se a napravit, co se dá. Zjistíme, proč je omluva těžká, jak vypadá dobrá omluva a jak se dá pokažený vztah opravit.",
   "aktivity": [
-   "Kruh o jedné skutečné třídní situaci: co se stalo, kdo to odnesl, co to napraví",
+   "Kruh o vymyšlené situaci nebo skutečné, upravené tak, aby nešlo poznat, o koho jde: co se stalo, kdo to odnesl, co to napraví (nikdo nemusí mluvit o vlastní chybě)",
    "Co je dobrá omluva: rozbor omluv (od dětí, od firem, od politiků)",
    "Program „Hurá, chyba“ (DOX): chyba jako příležitost",
    "Hraní scének: jak se omluvit a jak omluvu přijmout",
@@ -359,9 +360,10 @@
   "pokrok": [
    "1. tr.: Ve scénce vysvětlí, co se stalo, nevymlouvá se na druhé a nabídne nápravu.",
    "2. tr.: Ve scénce pozná výmluvu typu „vždyť se nic nestalo“ a omluví se bez ní.",
-   "Navrhne a udělá konkrétní nápravu, ne jen slova. Vodítka se pozorují ve scénkách, ne na skutečném osobním selhání."
+   "Navrhne a udělá konkrétní nápravu, ne jen slova."
   ],
-  "reflexe": "Soukromý zápis: „Kdy se mi omluva povedla a co mi ji usnadnilo.“"
+  "reflexe": "Soukromý zápis: „Kdy se mi omluva povedla a co mi ji usnadnilo.“",
+  "pozn": "Vodítka pokroku se pozorují ve scénkách, ne na skutečném osobním selhání."
  },
  {
   "id": 136,
@@ -631,7 +633,7 @@
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
-  "nazev": "Kdo se stará o ty, kdo se nepostarají: zvířata a lidé kolem nás",
+  "nazev": "Kdo se postará o ty, kdo to sami nezvládnou? Zvířata a lidé kolem nás",
   "vedouci": [
    "6.3.1.1 Hledám, kde je třeba přispět"
   ],
@@ -646,10 +648,10 @@
   "puvod": "N",
   "anotace": "Kdo se postará o ty, kdo se o sebe postarat nemohou: o zvířata v útulku, osamělé lidi, přírodu v parku? Budeme hledat, kde je v okolí potřeba pomoci, a jednu opravdovou pomoc uděláme.",
   "aktivity": [
-   "Mapa potřeb v okolí školy: park, útulek, osamělí lidé",
-   "Návštěva útulku nebo domova pro seniory",
+   "Mapa potřeb v okolí školy: park, útulek, domov pro seniory (mapujeme místa a organizace, ne konkrétní sousedy)",
+   "Návštěva útulku nebo domova pro seniory (v útulku podle jeho pravidel, se zvířaty jen pod dohledem, pozor na alergie)",
    "Sbírka nebo výroba něčeho užitečného (pelíšky, přáníčka)",
-   "Úklid parku a péče o zvířata v okolí",
+   "Úklid parku v rukavicích (na jehly ani sklo nesahat, zavolat dospělého) a péče o zvířata v okolí (na cizí a divoká zvířata nesahat)",
    "Vyprávění rodičům o tom, co jsme udělali a proč",
    "Čtení a zpívání pro seniory: děti připraví krátké vystoupení (inspirace programy Mezi námi)",
    "Péče o zvíře: krmítko nebo školní zvíře a pozorovací deník"
@@ -661,6 +663,10 @@
    {
     "t": "Praha 1: mezigenerační setkávání s organizací Mezi námi",
     "u": "https://www.praha1.cz/v-pstrossove-se-opet-sesly-nejmladsi-a-nejstarsi-generace/"
+   },
+   {
+    "t": "CNN Prima: projekt Mezi námi – děti a senioři společně tvoří",
+    "u": "https://cnn.iprima.cz/projekt-mezi-nami-deti-a-seniori-spolecne-tvori-a-kresli-srdicka-k-valentynu-19107"
    }
   ],
   "loni": "",

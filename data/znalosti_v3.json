@@ -706,10 +706,13 @@
  "124": {
   "znalosti": [
    "RVP – Průřezové téma Udržitelné prostředí: nepředvídané důsledky lidských zásahů a poučení pro budoucnost [PTU-000-000-ZV9-001]",
-   "RVP – Průřezové téma Udržitelné prostředí: jak by mělo vypadat místo, kde žiju (2. trojročí) [PTU-000-000-ZV5-001]",
    "RVP – Matematika: pravděpodobnost při rozhodování [MAT-MAT-004-ZV9-013]",
    "RVP – Informatika: technologie, které určují trendy [INF-INF-004-ZV9-014]",
-   "ŠVP (Ú2): globální výzvy, přesnost předpovědí, knihy a filmy o budoucnosti; (Ú3) tvorba scénářů, rizika a příležitosti, pravidla dobrých prognóz"
+   "ŠVP (Ú2): globální výzvy, přesnost předpovědí, knihy a filmy o budoucnosti; (Ú3) tvorba scénářů, rizika a příležitosti, pravidla dobrých prognóz",
+   "RVP – Zeměpis: pohyb a struktura obyvatelstva (demografie) [GEO-GEO-002-ZV9-008]",
+   "RVP – Udržitelné prostředí: klima, životní styl a společnost [PTU-000-000-ZV9-002]",
+   "RVP – Člověk a jeho svět: člověk, společnost a příroda se navzájem ovlivňují (2. trojročí) [CJS-CJS-001-ZV5-003]",
+   "RVP – Člověk a jeho svět: jak lidé žili dříve a jak žijí dnes (rozhovor, 2. trojročí) [CJS-CJS-003-ZV5-013]"
   ],
   "didaktika": []
  },
@@ -789,7 +792,7 @@
    "RVP – Osobnostní a sociální výchova: strategie učení a jejich účinnost [CSP-OSV-001-ZV9-005]",
    "RVP – Matematika: zpracování dat z vlastního výzkumu [MAT-MAT-004-ZV9-012]",
    "RVP – Chemie: návrh pokusu a záznam výsledků [CAP-CHE-003-ZV9-011]",
-   "ŠVP (Ú3): neuroplasticita; neurotransmitery (dopamin, serotonin); silné a slabé stránky vlastního myšlení; kognitivní zkreslení"
+   "ŠVP (Ú3): neuroplasticita; neurotransmitery (dopamin, serotonin); paměť, pozornost a spánek"
   ],
   "didaktika": []
  },
@@ -1102,7 +1105,8 @@
    "RVP – Průřezové téma Udržitelné prostředí: jak by mělo v budoucnu vypadat místo, kde žiju [PTU-000-000-ZV5-001]",
    "RVP – Zeměpis: poloha, funkce a rozvoj sídel [GEO-GEO-002-ZV9-009]",
    "RVP – Matematika: měřítko a metrické vlastnosti při stavbě modelu [MAT-MAT-002-ZV9-005]",
-   "RVP – Zeměpis: udržitelnost v konkrétním místě [GEO-GEO-004-ZV9-017]"
+   "RVP – Zeměpis: udržitelnost v konkrétním místě [GEO-GEO-004-ZV9-017]",
+   "RVP – Matematika: konstrukce geometrických útvarů podle zadaných parametrů (2. trojročí) [MAT-MAT-003-ZV5-008]"
   ],
   "didaktika": []
  },

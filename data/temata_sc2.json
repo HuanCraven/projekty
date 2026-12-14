@@ -43,13 +43,14 @@
    }
   ],
   "loni": "",
-  "pozn": "Navazuje na psychologii (5) a připravuje na téma propagandy (56).",
+  "pozn": "Navazuje na téma Jak funguje mysl (5) a připravuje na téma Propaganda a cenzura (56).",
   "otazka": "Proč se můj mozek nechá oklamat a jak se tomu bránit?",
   "pokrok": [
+   "Na vlastním pokusu vysvětlí jedno zkreslení (ukotvení, potvrzovací zkreslení) a přizná situaci, kdy se týká i jeho.",
    "Pojmenuje u konkrétní reklamy, titulku nebo příspěvku manipulativní techniku (strach, naléhavost, „všichni to dělají“) a vysvětlí, na co působí.",
    "Popíše jednu manipulaci, které snadno podléhá, a postup, který při podezření zvolí (odstup, ověření)."
   ],
-  "reflexe": "Deník „kde mě to dostalo“: jednou týdně zapíše situaci, kdy ho něco ovlivnilo, a co by příště udělal jinak. Deník nemusí nikomu ukazovat."
+  "reflexe": "Deník „kde mě to dostalo“: každý den projektu zapíše situaci, kdy ho něco ovlivnilo, a co by příště udělal jinak. Deník nemusí nikomu ukazovat."
  },
  {
   "id": 117,
@@ -73,10 +74,10 @@
   "aktivity": [
    "Časová osa vývoje života natažená v měřítku přes chodbu",
    "Maskování: „ptáci“ sbírají barevné „brouky“ na různém podkladu a sledujeme, kteří přežijí",
-   "Dědičnost: které znaky máme po rodičích (jazyk do ruličky, ušní lalůčky) a proč to není tak jednoduché",
+   "Dědičnost: které znaky si předáváme (jazyk do ruličky, ušní lalůčky) a proč to není tak jednoduché; pracujeme se znaky vlastními nebo spolužáků, ne s rodiči, a kdo nechce, nemusí",
    "Návštěva přírodovědného muzea nebo zoo s pracovním úkolem",
    "Jak to víme: fosilie, DNA, pozorování a příběh jednoho objevu",
-   "Zobáky a potrava: děti jako „ptáci“ sbírají fazole nebo rýži kolíčkem, lžící či pinzetou. Kdo za minutu nasbírá aspoň 10 kusů, má v dalším kole „mládě“; kdo ne, stává se zapisovatelem dat. Po změně potravy sledujeme, kterých zobáků přibývá",
+   "Zobáky a potrava: děti jako „ptáci“ sbírají fazole nebo rýži kolíčkem, lžící či pinzetou. Kdo za minutu nasbírá aspoň 10 kusů, má v dalším kole „mládě“ se stejným zobákem (dědičnost); kdo ne, stává se zapisovatelem dat. Po změně potravy sledujeme, kterých zobáků přibývá",
    "Jak vypadá buňka: pozorování mikroskopem (slupka cibule) a kresba"
   ],
   "dif1": "—",
@@ -96,7 +97,7 @@
   "otazka": "Proč jsou živé organismy takové, jaké jsou?",
   "pokrok": [
    "2. tr.: Na příkladu vysvětlí, proč víc potomků zanechají jedinci lépe přizpůsobení prostředí.",
-   "3. tr.: Vyjmenuje tři podmínky přírodního výběru (proměnlivost, dědičnost, rozdílné rozmnožování) a vysvětlí jimi výsledky hry na přírodní výběr (v souboji zobáků doplnit předávání zobáku „potomkům“)."
+   "3. tr.: Vyjmenuje tři podmínky přírodního výběru (proměnlivost, dědičnost, rozdílné rozmnožování) a vysvětlí jimi výsledky her Maskování a Zobáky."
   ]
  },
  {
@@ -138,6 +139,10 @@
    {
     "t": "Národní technické muzeum: vzdělávací programy pro školy (expozice Doprava)",
     "u": "https://www.ntm.cz/vzdelavaci-programy"
+   },
+   {
+    "t": "NASA: Beginner's Guide to Aeronautics – proč letadlo letí (anglicky)",
+    "u": "https://www.grc.nasa.gov/www/k-12/airplane/"
    }
   ],
   "loni": "",
@@ -199,8 +204,8 @@
   "otazka": "Jak malé je to nejmenší, jak velké to největší a jak to víme?",
   "pokrok": [
    "1. tr.: Seřadí předměty od nejmenšího po největší a uvede příklad něčeho, co pouhým okem nevidíme.",
-   "2. tr.: Porovná velikosti nebo vzdálenosti podle řádů (mocniny deseti) a na modelu ukáže, že objem roste rychleji než povrch.",
-   "3. tr.: Zorientuje se na své ose „mocnin deseti“ v řádech velikostí i času a na příkladu vysvětlí škálování."
+   "2. tr.: Porovná velikosti nebo vzdálenosti podle řádů (mocniny deseti) a umístí je na vlastní ose od nejmenšího po největší.",
+   "3. tr.: Zorientuje se na své ose „mocnin deseti“ v řádech velikostí i času a vysvětlí, jak vědci měří to, co nevidí."
   ]
  },
  {
@@ -331,7 +336,7 @@
    "Cesta rohlíku: kdo všechno se na ceně podílí (zemědělec, pekař, obchod)",
    "Rozhovor s majitelem obchodu nebo kavárny",
    "Kde trh nestačí: veřejné služby, příroda, pomoc lidem v nouzi",
-   "Rodinný nákupní košík: kolik stál stejný nákup před pár lety a dnes. Co je inflace",
+   "Nákupní košík v čase: kolik stál stejný nákup před deseti lety a dnes podle průměrných cen ČSÚ (nezjišťujeme, kolik utrácejí rodiny). Co je inflace",
    "Návštěva Návštěvnického centra ČNB: odkud se berou peníze a kdo hlídá jejich hodnotu"
   ],
   "dif1": "—",
@@ -345,6 +350,10 @@
    {
     "t": "Ministerstvo financí: Global Money Week 2026",
     "u": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/o-penezich-na-rovinu-jubilejni-10-rocnik-global-mo-63826"
+   },
+   {
+    "t": "ČSÚ: průměrné ceny vybraných potravin – časové řady",
+    "u": "https://csu.gov.cz/produkty/setreni-prumernych-cen-vybranych-vyrobku-potravinarske-vyrobky-casove-rady"
    }
   ],
   "loni": "",
@@ -415,22 +424,24 @@
   ],
   "vedlejsi": [
    "2.3.4.1 Sleduji, kam svět směřuje",
-   "7.1.1.1 Promýšlím, jakou budoucnost chci tvořit",
    "7.1.1.3 Předvídám a vyhodnocuji dopady v provázaném světě",
-   "8.2.1.4 Pracuji se statistikou a pravděpodobností"
+   "8.2.1.4 Pracuji se statistikou a pravděpodobností",
+   "6.3.2.1 Chráním přírodu a planetu"
   ],
   "urovne": "2,3",
   "sezona": "—",
   "puvod": "P Vzpoura strojů",
-  "anotace": "Jak bude vypadat svět za 30 let? Naučíme se, jak se dělají předpovědi a proč se pletou, a vymyslíme budoucnost naší čtvrti: dobrou, špatnou i tu nejpravděpodobnější. Napíšeme dopis sobě do budoucnosti.",
+  "anotace": "Jak bude vypadat svět za 30 let? Naučíme se, jak se dělají předpovědi a proč se pletou, a vytvoříme scénáře pro svět a Česko: jak se změní příroda, společnost a práce. Budeme pracovat se skutečnými daty a předpověďmi. Napíšeme dopis sobě do budoucnosti.",
   "aktivity": [
-   "Tři scénáře pro naši čtvrť: dobrý, špatný, nejpravděpodobnější",
+   "Tři scénáře pro svět nebo Česko v roce 2056 (dobrý, špatný, nejpravděpodobnější) v jedné oblasti: klima a příroda, populace, práce, technologie",
    "Jak se předpovídá počasí, populace, technologie a proč se předpovědi pletou",
-   "Rozhovor s babičkou nebo dědou: co si mysleli o budoucnosti, když byli malí",
+   "Rozhovor se starším člověkem (někdo z rodiny nebo host ve škole): co si myslel o budoucnosti, když byl malý, a co se z toho splnilo",
    "Dopis sobě za 30 let",
-   "Výstava „svět 2056“ (propojení s tématem 52 Město budoucnosti)",
+   "Výstava „svět 2056“ se scénáři a daty, o které se opírají",
    "Kolo budoucnosti: jedna změna uprostřed (např. auta bez řidiče) a v dalších kruzích její dopady",
-   "Signály změny: ve zprávách hledáme věci, které dnes vypadají drobně, ale můžou svět proměnit"
+   "Signály změny: ve zprávách hledáme věci, které dnes vypadají drobně, ale můžou svět proměnit",
+   "Demografie v datech: jak se podle projekce ČSÚ změní počet dětí, lidí v práci a seniorů a co to znamená pro školy, práci a péči; projekce má nízkou, střední a vysokou variantu – rozdíl mezi předpovědí a scénářem",
+   "Příroda za 30 let: proč předpovědi klimatu a ekosystémů pracují s několika scénáři a na čem záleží, který se naplní (teplota podle IPCC poroste do poloviny století ve všech scénářích, rozcházejí se hlavně potom)"
   ],
   "dif1": "—",
   "dif2": "Scénáře na příkladech, rozhovory, dopis sobě.",
@@ -443,15 +454,24 @@
    {
     "t": "Edutopia: jak rozvíjet u žáků přemýšlení o budoucnosti",
     "u": "https://www.edutopia.org/article/helping-students-develop-futures-literacy"
+   },
+   {
+    "t": "ČSÚ: projekce obyvatelstva do roku 2100 – počet seniorů výrazně vzroste",
+    "u": "https://csu.gov.cz/csu/czso/pocet-senioru-v-pristich-desetiletich-vyrazne-vzroste"
+   },
+   {
+    "t": "IPCC AR6 WG1: hlavní zjištění o klimatu a scénářích (anglicky)",
+    "u": "https://www.ipcc.ch/report/ar6/wg1/resources/spm-headline-statements"
    }
   ],
   "loni": "",
   "otazka": "Jak může vypadat svět za 30 let a jak to poznáme?",
   "pokrok": [
-   "2. tr.: Rozliší předpověď, scénář a spekulaci a ke změně ve čtvrti vymyslí aspoň tři možné vývoje.",
+   "2. tr.: Rozliší předpověď, scénář a spekulaci a ke změně ve světě nebo v Česku vymyslí aspoň tři možné vývoje.",
    "3. tr.: Formuluje předpověď, kterou jde později ověřit, a u cizí předpovědi pozná přehnanou jistotu nebo strašení."
   ],
-  "reflexe": "Dopis sobě: na konci si zapíše jednu svou předpověď a datum, kdy ji zkontroluje."
+  "reflexe": "Dopis sobě: na konci si zapíše jednu svou předpověď a datum, kdy ji zkontroluje.",
+  "pozn": "Odlišit od tématu 52 Město budoucnosti: tady jde o předpovědi, přírodu a společnost (ekologie, sociologie, demografie); naše čtvrť, architektura a měřítko patří do 52."
  },
  {
   "id": 126,
@@ -479,8 +499,8 @@
    "Exponát: model, sbírka, pokus, plakát",
    "Kabinet kuriozit: expozice a provázení pro rodiče",
    "Reflexe: co jsem se naučil a jak bych pokračoval",
-   "Badatelská hodina každý týden: krátký plán, práce a zápis „co jsem dnes zjistil a co dál“",
-   "Rozhovor s odborníkem: dítě si samo domluví e-mailem nebo telefonem setkání s člověkem z oboru"
+   "Badatelský blok každý den projektu: krátký plán, práce a zápis „co jsem dnes zjistil a co dál“",
+   "Rozhovor s odborníkem: dítě připraví otázky a napíše e-mail, který odejde přes průvodce nebo s průvodcem v kopii; setkání je ve škole nebo za přítomnosti dospělého"
   ],
   "dif1": "Téma z okolí (zvířata, věci), sbírka a vyprávění.",
   "dif2": "Vlastní otázka, víc zdrojů, exponát s popiskou.",
@@ -521,7 +541,7 @@
    "Sbírka klamů: velikost, barva, pohyb, nemožné obrazce",
    "Proč klamy fungují: jak mozek doplňuje, co nevidí",
    "Výroba vlastního klamu (kresba, model, foto)",
-   "Upravené fotky a videa: co může být jinak, než vypadá (2.1.1.3)",
+   "Upravené fotky a videa: co může být jinak, než vypadá",
    "Výstava klamů pro ostatní třídy",
    "Klamy těla: ruce v teplé a studené vodě, zkřížené prsty a kulička (Aristotelův klam)",
    "Klam roku ve třídě: po vzoru soutěže Best Illusion of the Year vybíráme a hlasujeme"
@@ -543,7 +563,7 @@
   "otazka": "Proč vidíme, co tam není?",
   "pokrok": [
    "1. tr.: Na příkladu z pohádky nebo ze třídy pozná, že někdo viděl věc tak, jak ji chtěl vidět.",
-   "2. tr.: Předvede klam, vysvětlí, jakou zkratkou si mozek ulehčuje práci, a na příkladu rozpozná stádový efekt nebo konfirmační zkreslení."
+   "2. tr.: Předvede klam a vysvětlí, jakou zkratkou si mozek ulehčuje práci."
   ],
   "reflexe": "U výstavy klamů nechá diváky hádat a zapíše si, kolik se jich nechalo oklamat a čím to podle něj bylo."
  },

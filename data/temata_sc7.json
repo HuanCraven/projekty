@@ -18,7 +18,7 @@
    "4.1.1.4 Hýbu se"
   ],
   "urovne": "3",
-  "sezona": "L (výjezd 24.–28. 5.?)",
+  "sezona": "L (výjezd koncem května, termín ověřit)",
   "puvod": "K (Štěpán), P Pout (harmonogram, mindset šťastného poutníka)",
   "anotace": "Naplánujeme si pouť úplně sami: trasu, peníze, nocleh i kdo co dělá. Pak ji ujdeme a na konci zhodnotíme, co se povedlo. Na cestě je čas přemýšlet o tom, co je pro nás důležité.",
   "aktivity": [
@@ -48,7 +48,8 @@
   "pokrok": [
    "Sestaví plán s trasou, rozpočtem a rolemi a odhadne potřebné zdroje.",
    "Doplní plán o priority a milníky (co musí být hotové kdy) a u varianty trasy posoudí, zda se vyplatí a jaká má rizika."
-  ]
+  ],
+  "pozn": "Náklady pouti nesmí nikoho vyřadit: předem se domluvit se školou, jak podpořit rodiny, kterým by se cesta nevešla do rozpočtu. Projektové dny slouží k přípravě, samotná pouť je samostatný výjezd. Bezpečnost výjezdu: souhlas rodičů, zdravotní omezení dětí, dostatečný doprovod, lékárnička, prevence klíšťat."
  },
  {
   "id": 143,
@@ -181,8 +182,9 @@
    "Tvorba plakátů, videí a sloganů, příprava akce",
    "Spuštění kampaně ve škole nebo okolí",
    "Měření: změnilo se něco? Co bychom udělali jinak?",
-   "Kde končí kampaň a začíná manipulace (navazuje na témata 16 a 56)",
-   "Test na malé skupině: dvě verze plakátu a která zabere víc"
+   "Kde končí kampaň a začíná manipulace (navazuje na témata Mozek nás klame (16) a Propaganda a cenzura (56))",
+   "Test na malé skupině: dvě verze plakátu a která zabere víc",
+   "Kdo naše sdělení uvidí: jak algoritmy sítí rozhodují o dosahu příspěvku (na ukázkách, bez vlastních účtů dětí)"
   ],
   "dif1": "—",
   "dif2": "Plakát a akce, jednoduché měření.",
@@ -197,8 +199,9 @@
   "otazka": "Co lidi opravdu přesvědčí?",
   "pokrok": [
    "2. tr.: Připraví sdělení pro konkrétní cílovou skupinu a opře ho o věcné argumenty.",
-   "3. tr.: Zvolí formu a kanál podle publika a vysvětlí, jak algoritmus sítě ovlivní, komu se sdělení zobrazí."
-  ]
+   "3. tr.: Zvolí formu a kanál podle publika a vysvětlí, podle jakých signálů sítě obecně řadí příspěvky (reakce, sdílení, doba sledování)."
+  ],
+  "pozn": "Plakáty a videa s dětmi jen se souhlasem se zveřejněním; na sítě jen přes účet školy (dítě do 15 let samo souhlas ke službám nedává)."
  },
  {
   "id": 146,
@@ -465,29 +468,31 @@
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
-  "nazev": "Město budoucnosti",
+  "nazev": "Město budoucnosti: naše čtvrť očima architektů",
   "vedouci": [
    "7.1.1.1 Promýšlím, jakou budoucnost chci tvořit"
   ],
   "vedlejsi": [
    "7.1.1.3 Předvídám a vyhodnocuji dopady v provázaném světě",
    "7.1.1.4 Zvažuji, co mi aktivita přinese a vezme",
-   "6.3.2.1 Chráním přírodu a planetu",
    "8.2.3.4 Dopravuji se",
-   "2.3.4.2 Pracuji se scénáři a předpověďmi"
+   "8.2.1.3 Pracuji s jednotkami",
+   "8.2.1.1 Modeluji reálné situace"
   ],
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "P Architektura",
-  "anotace": "Jak by měla vypadat naše čtvrť za 30 let? Budeme přemýšlet, jakou budoucnost chceme, a postavíme model města budoucnosti. Zjistíme, komu by se v něm žilo dobře a komu ne.",
+  "anotace": "Jak by měla vypadat naše čtvrť za 30 let? Budeme ji zkoumat očima architektů: měřit, kreslit plánky v měřítku, rýsovat a stavět model. Zjistíme, komu by se v takové čtvrti žilo dobře a komu ne.",
   "aktivity": [
    "Procházka čtvrtí: co se nám líbí a co ne",
    "Rozhovor s architektem nebo urbanistou",
-   "Model čtvrti za 30 let (karton, lego, digitálně)",
+   "Model čtvrti za 30 let (karton, lego, digitálně); ve 2. a 3. trojročí v jednotném měřítku s přepočtem skutečných rozměrů",
    "Dopady: kdo by v takovém městě žil dobře a komu by vadilo",
    "Výstava modelů a hlasování rodičů",
    "Navrhujeme v Minecraftu: veřejné místo podle metody Block by Block (UN-Habitat)",
-   "Mapa pocitů: na mapě čtvrti označíme místa, kde se cítíme dobře a kde ne"
+   "Mapa pocitů: na mapě čtvrti označíme místa, kde se cítíme dobře a kde ne",
+   "Měříme a rýsujeme: zaměříme kus ulice nebo školního dvora (krokováním, pásmem), nakreslíme plánek v měřítku a narýsujeme půdorys",
+   "Jak pracuje architekt: návštěva CAMP (Karlín, výprava na půl dne) nebo program o architektuře pro školy"
   ],
   "dif1": "Stavění modelu, kreslení snů o městě.",
   "dif2": "Procházka, model, dopady na lidi.",
@@ -500,15 +505,30 @@
    {
     "t": "UN-Habitat: děti navrhují veřejný prostor v Minecraftu",
     "u": "https://unhabitat.org/media/stories/saudi-children-use-minecraft-to-develop-innovative-ideas-to-improve-public-spaces"
+   },
+   {
+    "t": "FA VUT: Srozumitelná architektura – vnímání a proměna prostoru třídy, metodika pro 1. stupeň (1,5–3 h)",
+    "u": "https://fa.vut.cz/projekt/srozumitelnaarchitektura/files/Metodika_ZS_1_final.pdf"
+   },
+   {
+    "t": "FA VUT: Srozumitelná architektura – vnímání a proměna prostoru třídy, metodika pro 2. stupeň (1,5–3 h)",
+    "u": "https://fa.vut.cz/projekt/srozumitelnaarchitektura/files/Metodika_ZS2_FINAL.pdf"
+   },
+   {
+    "t": "CAMP – Centrum architektury a městského plánování (programy, výstavy)",
+    "u": "https://www.praha.camp"
    }
   ],
   "loni": "",
-  "pozn": "Navazuje na téma 24 Svět za 30 let.",
+  "pozn": "Odlišit od tématu 24 Svět za 30 let: tady jde o architekturu, matematiku a rýsování v naší čtvrti; předpovědi, příroda a společnost patří do 24.",
   "otazka": "Jakou čtvrť chceme za 30 let?",
   "pokrok": [
+   "1. tr.: Změří krokováním kus dvora a nakreslí jednoduchý plánek.",
    "Popíše, co se mu ve čtvrti líbí a co ne, a podle toho vytvoří vizi.",
-   "2. tr.: Z mapy pocitů pojmenuje, co ho na budoucnosti čtvrti děsí a co mu dává naději.",
-   "3. tr.: Pojmenuje, které hodnoty utvářely jeho návrh, a nespokojenost z procházky převede na konkrétní pozitivní vizi."
+   "2. tr.: Z mapy pocitů a procházky pojmenuje, čeho se v budoucnosti čtvrti obává a co mu dává naději.",
+   "2. tr.: Nakreslí plánek místa v měřítku a podle něj postaví model.",
+   "3. tr.: Pojmenuje, které hodnoty utvářely jeho návrh, a nespokojenost z procházky převede na konkrétní pozitivní vizi.",
+   "3. tr.: Narýsuje půdorys v měřítku a správně přepočítá rozměry mezi plánem a skutečností."
   ]
  },
  {
@@ -532,13 +552,14 @@
   "puvod": "N",
   "anotace": "Jak funguje dobrý tým a jaký je dobrý vedoucí? Venku budeme plnit týmové výzvy, střídat role a sledovat, co týmu pomáhá a co škodí.",
   "aktivity": [
-   "Týmové výzvy venku (lanové aktivity, hry na spolupráci)",
+   "Týmové výzvy venku (lanové aktivity jen s proškoleným instruktorem, hry na spolupráci)",
    "Role v týmu: kdo vede, kdo hlídá čas, kdo povzbuzuje. V polovině se role vymění",
    "Pozorovatel: jeden člen týmu sleduje a dává zpětnou vazbu",
    "Jaký je dobrý vedoucí: rozhovor s trenérem nebo vedoucím oddílu",
    "Závěrečná velká výzva a ohlédnutí",
    "Hry ze sbírky Prázdninové školy Lipnice a krátká reflexe po každé hře",
-   "Křivka týmu: kreslíme, kdy se nám dařilo a kdy jsme se hádali, a co nám pomohlo"
+   "Křivka týmu: kreslíme, kdy se nám dařilo a kdy jsme se hádali, a co nám pomohlo",
+   "Co dělá tým úspěšným: výzkum Googlu u dospělých pracovních týmů ukázal jako nejdůležitější „psychologické bezpečí“ – nikdo se nebojí zeptat nebo přiznat chybu; zkusíme, jestli to platí i u nás, a domluvíme se, jak ho v týmu podpořit"
   ],
   "dif1": "Hry na spolupráci, jednoduché role, radost z pohybu.",
   "dif2": "Role a jejich střídání, zpětná vazba.",
@@ -547,6 +568,10 @@
    {
     "t": "Prázdninová škola Lipnice (zážitková pedagogika, Zlatý fond her)",
     "u": "https://www.psl.cz/"
+   },
+   {
+    "t": "Google re:Work: co dělá tým úspěšným – psychologické bezpečí (Project Aristotle, anglicky)",
+    "u": "https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness"
    }
   ],
   "loni": "",
@@ -595,6 +620,10 @@
    {
     "t": "JSNS: Kdo jiný?, projektový manuál (plánování a evaluace projektu)",
     "u": "https://www.jsns.cz/nove/projekty/kdo-jiny/kdo-jiny-projektovy-manual-pro-mv.pdf"
+   },
+   {
+    "t": "JSNS: Kdo jiný? – žákovské projekty od nápadu po vyhodnocení",
+    "u": "https://www.jsns.cz/projekty/kdo-jiny"
    }
   ],
   "loni": "",
@@ -602,7 +631,8 @@
   "pokrok": [
    "2. tr.: Otevřeně řekne, co se nepovedlo a na co je pyšný.",
    "3. tr.: Porovná výsledek s cílem a sepíše poučení a poděkování zapojeným."
-  ]
+  ],
+  "pozn": "Bezpečnost akce: u jídla označit alergeny, s horkou vodou pracuje dospělý, peníze vybírají děti jen pod dohledem; akci odsouhlasí vedení školy. Pozvánky a propagace s dětmi jen se souhlasem se zveřejněním, na sítě přes účet školy. U projektu Kdo jiný? ověřit, zda běží aktuální ročník."
  },
  {
   "id": 161,
