@@ -480,3 +480,6 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - Nezávislá kontrola: jádro sladěné s anotacemi (u ~20 témat), vrácená obsahová fakta (např. 5, 14, 24, 33, 39, 45).
 - Pravidla pro úpravy témat doplněna: (14) anotace musí mít oporu v jádru; (15) katalog doporučuje, nepředepisuje – průvodce má volnost.
 - Délka témat: medián 177 slov, rozsah 117–337 (dřív 144–642 bez poznámek).
+
+## 2026.12.14-12
+- 36: simulovaný soud zpět jako další nápad (Matěj).
