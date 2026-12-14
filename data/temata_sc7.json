@@ -591,20 +591,21 @@
   "urovne": "1,2,3",
   "sezona": "L (venku)",
   "puvod": "N",
-  "anotace": "Jak funguje dobrý tým a jaký je dobrý vedoucí? Venku budeme plnit týmové výzvy, střídat role a sledovat, co týmu pomáhá a co škodí.",
+  "anotace": "Jak funguje dobrý tým a jaký je dobrý vedoucí? Venku budeme plnit týmové výzvy, střídat role a zkoumat, co se v týmu děje, podobně jako psychologové. Tahem za lano změříme, jestli ve skupině táhne každý naplno, vyzkoušíme si tři různé způsoby vedení a budeme sledovat, jak se náš tým během projektu mění – od oťukávání přes hádky až po chvíli, kdy to začne fungovat. Na konci nás čeká velká výzva, kterou zvládneme jen společně.",
   "aktivity": [
-   "Týmové výzvy venku a hry na spolupráci",
-   "Role v týmu a jejich výměna",
-   "Pozorovatel a zpětná vazba",
-   "Jaký je dobrý vedoucí: rozhovor s trenérem nebo vedoucím oddílu",
+   "Týmové výzvy venku a role v týmu (kdo vede, kdo hlídá čas, kdo povzbuzuje), v polovině se role vymění",
+   "Táhne každý naplno? Tah za lano jednotlivě a ve skupině měřený závěsnou váhou (Ringelmannův pokus, vydaný 1913) a co s tím dělat",
+   "Tři způsoby vedení: stejný úkol s vedoucím, který rozhoduje sám (hraje ho průvodce), s vedoucím, který rozhoduje se skupinou, a s vedoucím, který do ničeho nezasahuje (podle pokusu Lewina, Lippitta a Whitea s desetiletými kluky)",
+   "Křivka týmu: každý den zapíšeme, kdy se dařilo a kdy jsme se hádali, a na konci ji porovnáme s fázemi skupiny podle Tuckmana (oťukávání, bouře, dohoda, výkon, rozchod)",
    "Závěrečná velká výzva a ohlédnutí",
-   "Hry Prázdninové školy Lipnice",
-   "Křivka týmu: kdy se dařilo a kdy jsme se hádali",
-   "Psychologické bezpečí: podle výzkumu Googlu v dospělých pracovních týmech je nejdůležitější, aby se nikdo nebál zeptat nebo přiznat chybu; platí to i u nás?"
+   "Pozorovatel: jeden člen týmu sleduje spolupráci a dává zpětnou vazbu na situace, ne na osoby",
+   "Jaký je dobrý vedoucí: rozhovor s trenérem nebo vedoucím oddílu",
+   "Psychologické bezpečí: podle výzkumu Googlu ve 180 jeho pracovních týmech bylo nejdůležitější, aby se nikdo nebál zeptat, přiznat chybu nebo říct nápad; platí to i u nás?",
+   "Hry Prázdninové školy Lipnice"
   ],
   "dif1": "Hry na spolupráci, jednoduché role, radost z pohybu.",
-  "dif2": "Role a jejich střídání, zpětná vazba.",
-  "dif3": "Vedení a motivace, pozorování týmu, reflexe vlastní role.",
+  "dif2": "Role a jejich střídání, pokus s lanem, tři způsoby vedení, zpětná vazba.",
+  "dif3": "Vedení a motivace, pokusy o skupinách a co z nich plyne, fáze týmu, pozorování týmu a reflexe vlastní role.",
   "inspirace": [
    {
     "t": "Prázdninová škola Lipnice (zážitková pedagogika, Zlatý fond her)",
@@ -613,18 +614,34 @@
    {
     "t": "Google re:Work: co dělá tým úspěšným – psychologické bezpečí (Project Aristotle, anglicky)",
     "u": "https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness"
+   },
+   {
+    "t": "Ingham a kol. (1974): The Ringelmann Effect – zopakování pokusu s lanem (PDF, anglicky)",
+    "u": "https://is.muni.cz/el/phil/jaro2020/PSX_512/um/Ingham_et_al_1974_Ringelmann_effect.pdf"
+   },
+   {
+    "t": "Tuckman: Developmental sequence in small groups (1965) – autorův komentář ke klasické studii (PDF, anglicky)",
+    "u": "https://garfield.library.upenn.edu/classics1984/A1984TD25600001.pdf"
+   },
+   {
+    "t": "Shrnutí pokusu Lewina, Lippitta a Whitea se třemi styly vedení (PDF, anglicky)",
+    "u": "https://faculty.fiu.edu/~brownj/Abstracts/Leadership_Styles.pdf"
+   },
+   {
+    "t": "Kravitz a Martin (1986): Ringelmann Rediscovered – co Ringelmann skutečně zjistil (anglicky)",
+    "u": "https://mason.gmu.edu/~dkravitz/Pubs/JPSPv50p936.htm"
    }
   ],
   "loni": "",
-  "otazka": "Co dělá z party dobrý tým?",
+  "otazka": "Co dělá z party dobrý tým a jak ho vést?",
   "pokrok": [
    "1. tr.: Převezme úkol, dotáhne ho a řekne, co umí jiný člen týmu.",
-   "2. tr.: Domluví se, kdo co udělá, průběžně to ladí a vyzkouší jinou roli.",
-   "3. tr.: Řekne, která role mu vyhovuje a proč, a ohlídá, na co jeho práce navazuje."
+   "2. tr.: Domluví se, kdo co udělá, vyzkouší jinou roli a z pokusu s lanem nebo se způsoby vedení řekne, co týmu pomáhá.",
+   "3. tr.: Řekne, která role mu vyhovuje a proč, a popíše, v jaké fázi je jeho tým a co by mu pomohlo dál."
   ],
   "jadro": 5,
   "cislo_puvodni": 53,
-  "pozn": ""
+  "pozn": "Ringelmann pokusy dělal už v 80. letech 19. století; pozdější zopakování ukázalo, že část poklesu je ztráta koordinace a část menší snaha („sociální lenošení“). Školní siloměr na tah skupiny nestačí – hodí se digitální závěsná váha do 200–300 kg ukotvená ke stromu nebo sloupu; výsledky jednotlivců se nečtou nahlas, porovnává se součet jednotlivců se skupinou. V pokusu Lewina, Lippitta a Whitea udělaly nejvíc práce skupiny se samovládným vedoucím, ale bylo v nich napětí; s demokratickým vedoucím měly nejvíc nápadů a chuti do práce; bez zasahování dopadly nejhůř. Tuckmanovy fáze jsou model z přehledu studií, ne zákon: ne každá skupina za čtyři dny projde bouří."
  },
  {
   "id": 151,

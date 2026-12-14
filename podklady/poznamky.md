@@ -494,3 +494,7 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 ## 2026.12.14-14
 - Žlutý rámeček u témat 2. pololetí: „Pracovní verze – projděte si hlavně svá témata, ale bude skvělé, když projdete všechna.“ (Matěj)
 - Hlasování pro 2. pololetí se spustí koncem ledna 2027 (Matěj); kde (Supabase × Google Tabulka) je zatím otevřené.
+
+## 2026.12.14-15: 50 Tým snů (Matěj: téma zanedbané)
+- Věda o skupinách v jádru: Ringelmannův pokus (tah za lano, závěsná váha), tři způsoby vedení podle Lewina, Lippitta a Whitea, křivka týmu podle Tuckmanových fází. Delší anotace, otázka „Co dělá z party dobrý tým a jak ho vést?“.
+- Nezávislá kontrola: opraveno datování Ringelmanna (pokusy 80. léta 19. st., vydáno 1913), laissez-faire = vedoucí nezasahuje, ne „bez vedení“; praktická poznámka o závěsné váze.
