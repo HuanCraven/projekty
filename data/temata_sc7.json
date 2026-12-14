@@ -70,7 +70,7 @@
   "urovne": "2",
   "sezona": "J (Mariánskohorské boudy)",
   "puvod": "K (Pavel), P Expedice jaro 2026",
-  "anotace": "Vydáme se na výpravu, kterou řídíme sami. Naplánujeme ji, cestou budeme řešit překážky a na konci ji vyhodnotíme. Budeme zkoumat přírodu, historii i lidi a z výpravy vznikne průvodce pro ostatní.",
+  "anotace": "Vydáme se na výpravu, kterou řídíme sami. Naučíme se orientovat s mapou a buzolou, promyslíme bezpečnost a připravíme krizový plán a rozdělíme si role i rozpočet. Na cestě budeme zkoumat přírodu, historii i lidi, každý den si na poradě řekneme, co šlo a co ne, a překážky se budeme snažit řešit sami. Z výpravy vznikne brožura o místě pro ostatní.",
   "aktivity": [
    "Hlavní otázka výpravy a dílčí zkoumání (příroda, historie, lidé)",
    "Plán: trasa, rozpočet, rozdělení rolí, krizový plán",
@@ -125,7 +125,7 @@
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Co by se ve škole dalo zlepšit? Najdeme nápady, spočítáme, kolik by stály, uspořádáme kampaň a hlasování a vítězný nápad opravdu uskutečníme.",
+  "anotace": "Co by se ve škole dalo zlepšit? Dotazníkem a procházkou najdeme, co chybí nebo nefunguje, a vymyslíme nápady. S vedením a školníkem zjistíme, kolik by stály a kdo musí souhlasit, nápad vyzkoušíme v malém, uspořádáme kampaň a hlasování a vítězný nápad opravdu uskutečníme, pokud to vedení a rozpočet dovolí. Na konci zhodnotíme, co se povedlo a co bychom dělali jinak.",
   "aktivity": [
    "Hledání příležitostí: co ve škole chybí nebo nefunguje (dotazník, procházka)",
    "Návrhy s rozpočtem a rozhovor s vedením a školníkem: kolik co stojí, kdo musí souhlasit a jestli se dá nápad uskutečnit",
@@ -292,7 +292,9 @@
    "Osvětová akce nebo hodina pro mladší či rodiče",
    "Zpětná vazba od publika a reflexe",
    "Učení ve dvojicích: starší dítě doučuje mladší a obě si vedou krátký záznam",
-   "Trénink lektora: jak vysvětlit, jak se ptát a co dělat, když to nejde"
+   "Trénink lektora: jak vysvětlit, jak se ptát a co dělat, když to nejde",
+   "Učíme v týmech po třech: každý tým připraví jedno stanoviště na 10 minut a publikum (domluvená mladší třída, v 1. trojročí třeba školka) mezi stanovišti rotuje jako na veletrhu; každý člen týmu má vlastní část, kterou vysvětluje. Při šesti týmech stačí 4–5 kol, aby se vešla do bloku",
+   "Jak poznáme, že se to povedlo: karta sebehodnocení s větami z pokroku podle trojročí, zpětná vazba od publika smajlíkem nebo razítkem na stanovišti (starší publikum může psát jeden lístek na konci) a průvodce, který podle předem daného rozpisu v každém kole obejde 2–3 týmy"
   ],
   "dif1": "Ukázat mladším nebo rodičům, co umíme (hra, písnička, výrobek).",
   "dif2": "Hodina pro mladší, příprava pomůcek.",
@@ -308,7 +310,7 @@
    }
   ],
   "loni": "",
-  "pozn": "Podle přehledu EEF přináší vrstevnické doučování v průměru zhruba půl roku pokroku navíc. Nejlépe funguje při procvičování a když se doučující děti předem připraví.",
+  "pozn": "Podle přehledu EEF přináší vrstevnické doučování v průměru zhruba půl roku pokroku navíc. Nejlépe funguje při procvičování a když se doučující děti předem připraví. Jak to zvládnout s 18 dětmi: ne jedna hodina pro všechny, ale 6 týmů po třech a 6 stanovišť, mezi kterými publikum rotuje. Průvodce nestihne vidět celý výstup každého dítěte, ale podle rozpisu uvidí každý tým aspoň dvakrát a karty sebehodnocení a zpětnou vazbu publika má od všech. Publikum je potřeba domluvit předem; rodiče přes den většinou nemohou.",
   "otazka": "Jak naučit druhé něco, co sám vím?",
   "pokrok": [
    "1. tr.: S pomocí dospělého vysvětlí spolužákovi na příkladu nebo obrázku, co umí, a ověří si, že porozuměl.",
@@ -636,16 +638,16 @@
   "urovne": "2,3",
   "sezona": "L (červen)",
   "puvod": "N",
-  "anotace": "Uspořádáme slavnost na konci školního roku: od nápadu přes plán a rozpočet až po samotnou akci. Na závěr společně zhodnotíme slavnost i celé pololetí.",
+  "anotace": "Uspořádáme slavnost na konci školního roku: od nápadu přes plán a rozpočet až po samotnou akci. Projektové dny slouží k přípravě; slavnost je až na konci června a vyhodnocení akce i celého pololetí proběhne až po ní.",
   "aktivity": [
    "Nápad a program slavnosti",
    "Plán, rozpočet, rozdělení úkolů",
    "Pozvánky a propagace",
-   "Realizace slavnosti a řešení nečekaných situací",
-   "Vyhodnocení slavnosti a celého pololetí",
+   "Realizace slavnosti na konci června (mimo projektové dny) a řešení nečekaných situací",
    "Co se může pokazit: déšť, nemoc, zpoždění. Ke každému riziku záložní plán",
    "Rozpočet a vyúčtování: tabulka příjmů a výdajů před akcí a po ní",
-   "Stanoviště pro mladší: každá skupina připraví jedno stanoviště s hrou nebo dílnou a vyzkouší ho předem"
+   "Stanoviště pro mladší: každá skupina připraví jedno stanoviště s hrou nebo dílnou a vyzkouší ho předem",
+   "Vyhodnocení až po akci: samostatný blok po slavnosti (konec června) – porovnání plánu se skutečností, poučení a ohlédnutí za celým pololetím"
   ],
   "dif1": "—",
   "dif2": "Organizace s podporou průvodce, jednoduchý plán a úkoly.",
@@ -666,7 +668,7 @@
    "2. tr.: Otevřeně řekne, co se nepovedlo a na co je pyšný.",
    "3. tr.: Porovná výsledek s cílem a sepíše poučení a poděkování zapojeným."
   ],
-  "pozn": "Bezpečnost akce: u jídla označit alergeny, s horkou vodou pracuje dospělý, peníze vybírají děti jen pod dohledem; akci odsouhlasí vedení školy. Pozvánky a propagace s dětmi jen se souhlasem se zveřejněním, na sítě přes účet školy. U projektu Kdo jiný? ověřit, zda běží aktuální ročník."
+  "pozn": "Bezpečnost akce: u jídla označit alergeny, s horkou vodou pracuje dospělý, peníze vybírají děti jen pod dohledem; akci odsouhlasí vedení školy. Pozvánky a propagace s dětmi jen se souhlasem se zveřejněním, na sítě přes účet školy. U projektu Kdo jiný? ověřit, zda běží aktuální ročník. Projektové dny slouží k přípravě, slavnost sama je až na konci roku a vyhodnocení proběhne až po ní: je potřeba s tím počítat v rozvrhu a předem si vyhradit čas na závěrečný blok. Pokrok podle vodítek (co se povedlo, poučení) se dá posoudit až po slavnosti."
  },
  {
   "id": 161,

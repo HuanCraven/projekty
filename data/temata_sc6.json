@@ -498,7 +498,7 @@
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Demokracie není samozřejmost a musí se hlídat. Zjistíme, co dělá volby svobodnými, jak se dá demokracie oslabit a co může udělat obyčejný člověk. Vyzkoušíme si volby ve třídě s pravidly i bez nich.",
+  "anotace": "Demokracie není samozřejmost a musí se hlídat. Zjistíme, co dělá volby svobodnými, jak se dá demokracie oslabit a co může udělat obyčejný člověk. Vyzkoušíme si volby ve třídě s pravidly i bez nich. Na chvíli si vyzkoušíme, jaké je žít v zemi bez demokracie, a zjistíme, co nám chybělo.",
   "aktivity": [
    "Volby ve třídě: jednou s porušenými pravidly, jednou podle pravidel. V čem je rozdíl?",
    "Co dělá demokracii demokracií: svobodné volby, nezávislé soudy, svobodná média",
@@ -506,7 +506,8 @@
    "Jak se demokracie oslabuje: příklady z historie",
    "Plakát nebo video „jak hlídat demokracii“",
    "Studentské volby nanečisto podle vzoru JSNS (pro mladší zjednodušené)",
-   "Jedna země, kde demokracie oslábla: co se změnilo pro obyčejné lidi (3. trojročí)"
+   "Jedna země, kde demokracie oslábla: co se změnilo pro obyčejné lidi (3. trojročí)",
+   "Hra na diktaturu (20–30 minut, pro 2. a 3. trojročí; v 1. trojročí jen mírná verze „nespravedlivá pravidla“ na 15 minut): průvodce jako vládce zavede nesmyslná pravidla, zakázaná slova a „správné“ plakáty; pak hned rozbor – jaké to bylo, co chybělo (svobodné volby, nezávislé soudy, svobodná média) a proč se lidé přizpůsobili"
   ],
   "dif1": "Hlasování ve třídě, pravidla a férovost.",
   "dif2": "Volby ve třídě, debata se zastupitelem.",
@@ -519,14 +520,19 @@
    {
     "t": "ČŠI: participace žáků ve škole",
     "u": "https://www.csicr.cz/html/TZ_participace_zaku/resources/_pdfs_/a7e5307b3457d670083ee779dcb54818_19.pdf"
+   },
+   {
+    "t": "Wikipedie: The Third Wave – školní pokus z roku 1967, který se vymkl kontrole (pro průvodce, anglicky)",
+    "u": "https://en.wikipedia.org/wiki/The_Third_Wave_(experiment)"
    }
   ],
   "loni": "",
-  "pozn": "Studentské volby JSNS jsou určené pro žáky od 15 let. Pro nás jsou inspirací, ne hotovým programem.",
+  "pozn": "Studentské volby JSNS jsou určené pro žáky od 15 let. Pro nás jsou inspirací, ne hotovým programem. Hra na diktaturu: pevný konec, který se neprodlužuje; vládcem je vždy průvodce, nikdy dítě; žádná vazba na hodnocení, žádné donášení a odměny za ně, nedělit děti podle skutečných znaků (vzhled, původ, oblečení), žádné skutečné totalitní symboly ani pozdravy, hra nevychází za dveře třídy; viditelný vstup do role a výstup z ní (rekvizita), kdo nechce, je pozorovatel bez vysvětlování; předem informovat kolegy a rodiče; pozor na děti s vlastní zkušeností s režimem nebo válkou. Varováním je pokus Třetí vlna (1967) se studenty střední školy, který se podle pozdějšího popisu učitele vymkl kontrole, když ho prodloužil, vázal na známky a nechal studenty donášet.",
   "otazka": "Co dělá demokracii demokracií a jak se dá oslabit?",
   "pokrok": [
    "Po volbách ve třídě vysvětlí, čím byly volby svobodné a co jejich svobodnost porušilo.",
-   "3. tr.: Pojmenuje znaky demokratického právního státu a pozná situaci, kdy se pravidla ohýbají."
+   "3. tr.: Pojmenuje znaky demokratického právního státu a pozná situaci, kdy se pravidla ohýbají.",
+   "2. tr.: Po hře na diktaturu popíše, co mu v ní chybělo, a přiřadí to k pilířům demokracie (volby, soudy, média)."
   ]
  },
  {
@@ -541,12 +547,14 @@
   ],
   "vedlejsi": [
    "6.2.3.1 Zastanu se druhého",
-   "5.1.1.1 Vnímám a přijímám druhé"
+   "5.1.1.1 Vnímám a přijímám druhé",
+   "6.3.2.2 Chráním liberální demokracii",
+   "2.1.2.2 Posuzuji důvěryhodnost zdrojů informací"
   ],
   "urovne": "2,3",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Mají všichni stejná práva? Poznáme příběhy lidí, kteří o rovná práva bojovali, a budeme hledat, kde je nerovnost kolem nás. Můžeme zjistit, jak se po škole pohybuje člověk na vozíku, a navrhnout zlepšení.",
+  "anotace": "Mají všichni stejná práva? Poznáme příběhy lidí, kteří o rovná práva bojovali, a budeme hledat, kde je nerovnost kolem nás. Můžeme zjistit, jak se po škole pohybuje člověk na vozíku, a navrhnout zlepšení. Podíváme se i do světa: kde lidé žijí ve svobodě a kde ne, jak se to pozná a jak se tam žije dětem i dospělým.",
   "aktivity": [
    "Příběhy lidí, kteří bojovali za rovná práva",
    "Průzkum přístupnosti školy (vozík, kočárek, nevidomý) a návrh zlepšení",
@@ -554,7 +562,9 @@
    "Hra „krok vpřed“: jak různé výchozí podmínky ovlivňují příležitosti",
    "Kampaň nebo výstava pro školu",
    "Práva dětí: která práva mají děti podle Úmluvy o právech dítěte a kde ve světě se nedodržují",
-   "Host: člověk s postižením nebo z organizace, která hájí rovná práva"
+   "Host: člověk s postižením nebo z organizace, která hájí rovná práva",
+   "Demokracie na mapě světa: podle Freedom House zjistíme, které země jsou svobodné, částečně svobodné a nesvobodné, a porovnáme to s daty na Our World in Data; u každého hodnocení uvádíme, kdo ho dělá a z kterého roku. Budeme hledat, co mají společného země se stejným hodnocením – souvislosti, ne příčiny, i s protipříklady (bohaté nesvobodné země, chudší demokracie) – základy politické geografie",
+   "Jak se žije v zemi bez svobody: skupiny si vyberou jednu zemi ze seznamu, který průvodce připraví předem (země, na kterých se indexy shodují), a srovnají s Českem, co tam smějí a nesmějí děti a dospělí (škola, internet, víra, cestování, noviny); podle stejného indexu prozkoumají i hodnocení Česka včetně slabin. Nesvobodná země neznamená špatní lidé – hodnotíme režim, ne obyvatele"
   ],
   "dif1": "—",
   "dif2": "Příběhy, průzkum přístupnosti, nálepky a předsudky.",
@@ -567,15 +577,25 @@
    {
     "t": "Amnesty International ČR: vzdělávání o lidských právech",
     "u": "https://www.amnesty.cz/vzdelavani"
+   },
+   {
+    "t": "Freedom House: mapa svobody ve světě (anglicky)",
+    "u": "https://freedomhouse.org/explore-the-map"
+   },
+   {
+    "t": "Our World in Data: demokracie ve světě v datech a grafech (anglicky)",
+    "u": "https://ourworldindata.org/democracy"
    }
   ],
   "loni": "",
   "otazka": "Proč nemají všichni stejné šance a co se s tím dá dělat?",
   "pokrok": [
    "2. tr.: Na roli ze hry „krok vpřed“ pojmenuje, jaké výhody mají někteří lidé oproti jiným. Vlastní výhody si může zapsat jen pro sebe.",
-   "3. tr.: Navrhne a zdůvodní konkrétní zlepšení (např. přístupnost školy) a rozliší jednorázovou pomoc od řešení, které odstraňuje příčinu."
+   "3. tr.: Navrhne a zdůvodní konkrétní zlepšení (např. přístupnost školy) a rozliší jednorázovou pomoc od řešení, které odstraňuje příčinu.",
+   "3. tr.: Na mapě ukáže rozdíly ve svobodách mezi zeměmi a na příkladu jedné země vysvětlí, jak se nesvoboda projevuje v životě lidí."
   ],
-  "reflexe": "Po průzkumu přístupnosti: jak by se po škole pohyboval člověk na vozíku a co mě na tom překvapilo."
+  "reflexe": "Po průzkumu přístupnosti: jak by se po škole pohyboval člověk na vozíku a co mě na tom překvapilo.",
+  "pozn": "Indexy demokracie se liší metodou (Freedom House, V-Dem, Democracy Index Economist Intelligence Unit) a některé země hodnotí rozdílně: je dobré to s dětmi zmínit. Pokud jsou ve třídě děti z některé ze zkoumaných zemí, předem citlivě mluvit s rodiči (ne s dítětem před třídou), nedělat z dítěte mluvčího jeho země a jeho zemi vybírat jen se souhlasem rodiny; plakáty o konkrétních režimech s dětmi nezveřejňovat na webu."
  },
  {
   "id": 140,
@@ -596,7 +616,7 @@
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Kdo mění svět k lepšímu? Poznáme lidi, kteří zlepšují své okolí, zjistíme, jak začali, a uděláme rozhovor s někým takovým z okolí školy. Pak zkusíme vlastní malé zlepšení.",
+  "anotace": "Kdo mění svět k lepšímu? Poznáme příběhy zlepšovatelů od známých osobností po lidi z naší čtvrti, zmapujeme spolky a neziskovky v okolí a uděláme rozhovor s někým, kdo v nich působí: jak začal a co mu pomohlo. Pak si podle vzoru Kdo jiný? naplánujeme vlastní malé zlepšení, uděláme ho a ověříme, jestli opravdu pomohlo. Na konci vystavíme galerii zlepšovatelů.",
   "aktivity": [
    "Příběhy zlepšovatelů: od známých osobností po lidi z ulice",
    "Rozhovor se zlepšovatelem z okolí (neziskovka, sousedská iniciativa)",

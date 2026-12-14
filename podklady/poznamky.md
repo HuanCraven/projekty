@@ -444,3 +444,10 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - 48 Kde se rozhoduje: Kluci z Prahy (výběr videí předem), The Human Scale a počítání lidí podle Gehla, Kultivovaná Praha, ombudsman pro veřejný prostor (zřízení schváleno 2/2026).
 - Nezávislá kontrola zapracována.
 - 2026.12.14-05: 45 – host jako „kampaň jako řemeslo“ (volební manažer, grafik, marketér nebo politik o postupech, ne o programu) – pokyn Matěje.
+
+## 2026.12.14-06: 47, 54, 38, 39 a anotace 44, 27, 40, 43 (Matěj)
+- 47: týmy po třech a stanoviště s rotujícím publikem, sledování pokroku přes karty, smajlíky a rozpis průvodce.
+- 54: vyhodnocení (akce i pokroku) až po slavnosti koncem června – v anotaci i aktivitách.
+- 38: hra na diktaturu s pravidly bezpečnosti (poučení z Třetí vlny).
+- 39: demokracie ve světě, Freedom House a Our World in Data, základy politické geografie; neutralita a děti z daných zemí.
+- 44, 27, 40, 43: rozšířené anotace. Nezávislá kontrola zapracována.
