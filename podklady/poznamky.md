@@ -506,4 +506,4 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - 52 = ekonomie podnikání (The Mom Test, náklady, cena, bod zvratu, test zájmu).
 - Tvrdé znalosti mezi 7, 27, 29, 38, 39, 42, 46, 52 se už nekryjí (kromě průřezových u různých trojročí).
 - Nezávislá kontrola zapracována (na jaře bez krmítka, petice a adresy nezletilých, odpověď úřadu po projektu, teorie změny od cíle zpětně).
-- Otevřené: názvy 39 a 29 se pořád podobají („kdo to sami nezvládnou“) – návrh kontroly: 39 „Co zvíře potřebuje? Pomáháme zvířatům kolem nás“, 29 „Sociální služby: kdo pomáhá, když to člověk sám nezvládne“. Rozhodne Matěj.
+- Názvy: 39 „Co zvíře potřebuje? Pomáháme zvířatům kolem nás“, 29 „Sociální služby: kdo pomáhá, když to člověk sám nezvládne“ (Matěj, verze 2026.12.14-17).
