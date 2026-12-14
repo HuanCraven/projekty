@@ -349,7 +349,7 @@
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
-  "nazev": "Pravidla, která si napíšeme",
+  "nazev": "Ostrov: pravidla, která si napíšeme",
   "vedouci": [
    "7.2.2.3 Měním a tvořím pravidla"
   ],
@@ -357,42 +357,55 @@
    "7.3.1.2 Spolupracuji v týmu",
    "5.1.1.6 Nakládám s autoritou",
    "6.1.1.4 Zvažuji, co je legální a legitimní",
-   "5.3.1.2 Domlouvám se s jinými"
+   "6.1.1.5 Přijímám odpovědnost za své jednání"
   ],
   "urovne": "1,2",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Pravidla nespadla z nebe. Dají se měnit i vytvářet. Přepíšeme jedno skutečné školní pravidlo, dva týdny ho vyzkoušíme a zhodnotíme. Zjistíme, podle čeho poznat dobré pravidlo a jak se na něm shodnout.",
+  "anotace": "Pravidla nespadla z nebe. Ztroskotáme na vymyšleném ostrově a budeme muset od nuly vymyslet, jak spolu žít: kdo rozhoduje, jak se dělí jídlo a co dělat, když někdo nepracuje. Každý den přinese novou krizi a pravidla budeme měnit. Budeme hledat kličky, jak pravidla obejít, a přemýšlet, k čemu jsou tresty a odměny. Hned první den z ostrovních pravidel sepíšeme dohodu, která bude platit do konce projektu, a budeme ji každý den zkoušet naostro a vylepšovat.",
   "aktivity": [
    "Proč máme pravidla: hra bez pravidel a s pravidly",
-   "Výběr jednoho školního pravidla, které nefunguje",
-   "Návrh nového pravidla a dohoda ve skupině",
-   "Dvoutýdenní test pravidla",
-   "Vyhodnocení a návrh pro vedení školy",
-   "Beseda se žákovským parlamentem nebo školní radou: jak u nich vznikají pravidla",
-   "Pravidla ve hře: upravíme známou hru, aby byla férovější, a vyzkoušíme ji"
+   "Ostrov: třída ztroskotá na vymyšleném ostrově. Smíšené kmeny (mladší i starší, každý má roli: zapisovatel, kreslíř, mluvčí) řeší jídlo, vodu, oheň a to, kdo rozhoduje. První pravidla vznikají z potřeby; ostrovní jídlo je jen hrané",
+   "Dohoda pro náš projekt: na konci prvního dne děti převedou první ostrovní pravidla na dohodu pro skupinu, která platí do konce projektu, a podepíšou ji; každý den ji zkouší naostro",
+   "Krize dne: každý den přijde nová situace (postava z karty nepracuje, bouřka zničí zásoby, připluje nový trosečník, někdo poruší pravidlo) a skupina rozhodne, jestli a jak pravidla změní; sledujeme vedlejší účinky změny. Krize hrají postavy z karet nebo průvodce, nikdy skutečné dítě",
+   "Skuteční trosečníci: příběh šesti dospívajících kluků z Tongy, kteří v letech 1965–66 přežili 15 měsíců na ostrově ʻAta díky spolupráci (utekli z internátu na cizí lodi, a když se vrátili, čekal je kvůli lodi soud); ve 2. trojročí srovnání s vymyšleným příběhem Pána much (průvodce převypráví bez krutých detailů, nečte se)",
+   "Lovci kliček: hledáme, jak pravidlo obejít, aniž ho porušíme (třeba „nesmíš běhat“ – a co skákání?), a přepíšeme ho tak, aby klička nefungovala. Co dělá pravidlo jasným? Litera pravidla, nebo jeho smysl?",
+   "Odměny a tresty: k čemu slouží trest (odplata, odstrašení, napravení škody a usmíření) a k čemu odměna, a proč odměna může vzít chuť do věci, která nás baví; skupina doplní do dohody, co se stane, když ji někdo poruší (přednost má napravení škody), a co, když se ji daří dodržovat (odměny společné a nehmotné)",
+   "Jak dohoda funguje: každý den krátká kontrola a úprava, na konci vyhodnocení, co fungovalo, co ne a co bychom změnili. Když děti najdou školní pravidlo, které by stálo za změnu, předají podnět školnímu parlamentu",
+   "Vystoupení z rolí: kdo byl na ostrově vůdce nebo „lenoch“, už jím není; dohoda končí s projektem"
   ],
-  "dif1": "Pravidla hry a třídy, jednoduchá dohoda, kresba pravidel.",
-  "dif2": "Přepsání školního pravidla, test, vyhodnocení.",
+  "dif1": "Ostrov jako příběh a hra, jednoduchá pravidla zapsaná kresbou, kličky na konkrétních příkladech, napravení škody a odměna místo trestu, dohoda pro skupinu.",
+  "dif2": "Ostrov s krizemi a vedlejšími účinky pravidel, lovci kliček, k čemu slouží trest a odměna, příběh tonžských trosečníků, dohoda na celý projekt a její vyhodnocení.",
   "dif3": "—",
   "inspirace": [
    {
-    "t": "ČŠI: participace žáků ve škole",
-    "u": "https://www.csicr.cz/html/TZ_participace_zaku/resources/_pdfs_/a7e5307b3457d670083ee779dcb54818_19.pdf"
+    "t": "Wikipedie: Tongan castaways – skuteční trosečníci z ostrova ʻAta (anglicky; příběh zpopularizoval R. Bregman v knize Humankind)",
+    "u": "https://en.wikipedia.org/wiki/Tongan_castaways"
    },
    {
-    "t": "CEDU – Centrum pro demokratické učení",
-    "u": "https://www.cedu.cz"
+    "t": "Deci, Koestner, Ryan 1999: metaanalýza 128 studií – očekávané hmotné odměny za činnost, která baví, snižují chuť do ní; pochvala s informací ji zvyšuje",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/10589297/"
+   },
+   {
+    "t": "Cameron, Banko, Pierce 2001: negativní vliv odměn jen za úzkých podmínek (metaanalýza, anglicky)",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2731358"
+   },
+   {
+    "t": "Stanford Encyclopedia of Philosophy: Legal Punishment – účely trestu (odplata, odstrašení, náprava, restorativní přístup), pro průvodce, anglicky",
+    "u": "https://plato.stanford.edu/entries/legal-punishment/"
    }
   ],
   "loni": "",
-  "otazka": "Podle čeho poznat dobré pravidlo?",
+  "otazka": "Podle čeho poznat dobré pravidlo a co dělat, když ho někdo poruší?",
   "pokrok": [
-   "1. tr.: Řekne, které pravidlo mu připadá nespravedlivé, a s pomocí navrhne jednoduché nové.",
-   "2. tr.: Vysvětlí, co dělá pravidlo jasným, spravedlivým a dodržitelným.",
-   "Po dvoutýdenním testu řekne, co pravidlo změnilo a co by upravil."
+   "1. tr.: Řekne, které pravidlo na ostrově mu připadá nespravedlivé, a s pomocí dospělého navrhne nové, jednoduché pravidlo.",
+   "1. tr.: Všimne si, jestli sám dodržuje dohodu, kterou chce po druhých.",
+   "2. tr.: Vysvětlí, co dělá pravidlo jasným, spravedlivým a dodržitelným, a najde v pravidle kličku.",
+   "2. tr.: Vysvětlí, k čemu může sloužit trest (odplata, odstrašení, napravení škody), a navrhne reakci na porušení dohody, která vede k napravení škody.",
+   "Na konci projektu řekne, co dohoda ve skupině změnila a co by na ní upravil."
   ],
-  "reflexe": "Hlasování palcem před a po testu: „Funguje pravidlo?“ a krátké zdůvodnění."
+  "reflexe": "Každý den palec nahoru, nebo dolů: Funguje naše dohoda? A dodržuju ji já sám/sama?",
+  "pozn": "Školní pravidla neměníme, to dělá školní parlament; téma pracuje s vymyšleným ostrovem a s dohodou jen pro skupinu na dobu projektu. Pravidla dohody: tresty ani odměny nesmí ponižovat ani vylučovat, nikoho připravit o jídlo, přestávku ani toaletu a nesmí být v rozporu se školním řádem; žádné kolektivní tresty, žádné veřejné evidování jmen (tabule hanby, body ztracené před všemi); děti nevykonávají sankce na dětech – napravení se domlouvá s průvodcem a navrhuje ho i ten, kdo dohodu porušil; pravidlo ani sankce nesmí mířit na konkrétní dítě, o trestech rozhoduje shoda, ne přehlasování; u dětí se speciálními potřebami má průvodce předem domluvené úpravy. Průvodce má právo veta."
  },
  {
   "id": 150,

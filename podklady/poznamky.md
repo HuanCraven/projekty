@@ -411,3 +411,7 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - 129: Matěj zvolil nový název „Komu patří ulice? Péče o veřejný prostor“; místo práce pro školu péče o veřejný prostor, podněty úřadu, úprava se souhlasem vlastníka, reflexe, teorie rozbitých oken i s kritikou.
 - Nezávislá kontrola agentem zapracována (anonymita dotazníku, bezpečnost úklidu, 1. máj a Děda Mráz přesněji, ZmapujTo odstraněno – už není samostatná aplikace, Změňte.to: ověřit, jak podněty vyřizuje Praha 6, nabídka NM je z 2025/26).
 - Otevřené: povýšit soustředění (3.1.2.3 nebo 1.2.2.4) u Šachů na vedoucí balíček – rozhoduje Matěj.
+
+## 2026.12.14-02: Téma 49 Ostrov
+- Matěj: školní pravidla pryč (dělá to školní parlament). Nově „Ostrov: pravidla, která si napíšeme“: simulace ostrova s denními krizemi, lovci kliček, dohoda pro skupinu sepsaná první den a platná do konce projektu, odměny a tresty a jejich účely, tonžští trosečníci × Pán much.
+- Nezávislá kontrola zapracována: dohoda hned první den, pravidla pro tresty (žádné kolektivní, žádná tabule hanby, děti netrestají děti, nic na konkrétní dítě, shoda místo přehlasování, SVP), krize jen přes fiktivní postavy, vystoupení z rolí, přesnější popis Deci 1999 a Cameron 2001, zdroj k účelům trestu (SEP), RVP CJS-CJS-002-ZV5-009 místo JJK-CJL-001-ZV5-004, vyřazen 5.3.1.2 a CEDU.
