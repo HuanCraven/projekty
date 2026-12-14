@@ -458,3 +458,6 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - Vedoucí cíl je nově 7.3.2.2 (rozhodnutí Matěje), 7.3.2.3 a 7.3.2.4 jsou vedlejší. Pokrok, otázka a anotace upravené podle něj.
 - Doplněno: kritéria hotového úkolu předem, spolužáci při zkoušce jen oceňují, dozor u stanovišť, hotovost u dospělého, souhlas zákonných zástupců s fotkami.
 - Nezávislá kontrola proběhla dvakrát.
+
+## 2026.12.14-08: 54 – otevřeně o práci doma (Matěj)
+- Anotace říká, že projekt pokračuje i doma do slavnosti a organizátoři jsou na slavnosti celou dobu; vybrat si ho mají děti, které do toho chtějí jít.
