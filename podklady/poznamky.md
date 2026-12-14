@@ -451,3 +451,10 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - 38: hra na diktaturu s pravidly bezpečnosti (poučení z Třetí vlny).
 - 39: demokracie ve světě, Freedom House a Our World in Data, základy politické geografie; neutralita a děti z daných zemí.
 - 44, 27, 40, 43: rozšířené anotace. Nezávislá kontrola zapracována.
+
+## 2026.12.14-07: 54 Naše slavnost – hodnocení průběžně (Matěj)
+- Konec června už je po uzávěrce vysvědčení, proto se hodnotí průběžně během přípravy (kontrolní body, zkouška nanečisto); jak přesně, je na průvodci.
+- Slavnost, vyúčtování a ohlédnutí jsou mimo projektové dny a do hodnocení se nepočítají.
+- Vedoucí cíl je nově 7.3.2.2 (rozhodnutí Matěje), 7.3.2.3 a 7.3.2.4 jsou vedlejší. Pokrok, otázka a anotace upravené podle něj.
+- Doplněno: kritéria hotového úkolu předem, spolužáci při zkoušce jen oceňují, dozor u stanovišť, hotovost u dospělého, souhlas zákonných zástupců s fotkami.
+- Nezávislá kontrola proběhla dvakrát.

@@ -626,11 +626,11 @@
   "skupina": "SC7",
   "nazev": "Naše slavnost: děti organizují konec roku",
   "vedouci": [
-   "7.3.2.4 Uzavírám a vyhodnocuji projekt"
+   "7.3.2.2 Vybírám řešení a plánuji projekt"
   ],
   "vedlejsi": [
    "7.3.2.3 Řídím projekt a reaguji na překážky",
-   "7.3.2.2 Vybírám řešení a plánuji projekt",
+   "7.3.2.4 Uzavírám a vyhodnocuji projekt",
    "8.2.6.1 Identifikuji nebezpečí a vyhodnocuji rizika",
    "8.2.2.1 Hospodařím s penězi",
    "1.2.4.4 Přetavuji prožitky ve zkušenosti"
@@ -638,20 +638,20 @@
   "urovne": "2,3",
   "sezona": "L (červen)",
   "puvod": "N",
-  "anotace": "Uspořádáme slavnost na konci školního roku: od nápadu přes plán a rozpočet až po samotnou akci. Projektové dny slouží k přípravě; slavnost je až na konci června a vyhodnocení akce i celého pololetí proběhne až po ní.",
+  "anotace": "Naplánujeme slavnost na konci školního roku: vybereme z více nápadů program, sestavíme plán s termíny a odpovědnostmi, rozpočet a záložní řešení a všechno vyzkoušíme nanečisto. Projektové dny slouží k přípravě, samotná slavnost proběhne až na konci roku. Během přípravy si sami hlídáme, jestli se držíme plánu, a když něco nefunguje, plán upravíme.",
   "aktivity": [
-   "Nápad a program slavnosti",
-   "Plán, rozpočet, rozdělení úkolů",
+   "Nápad a program slavnosti: sesbíráme víc nápadů a vybereme ten, který přinese nejvíc radosti za rozumnou práci a peníze",
+   "Plán s kroky, termíny, prioritami, milníky a odpovědnostmi: ke každému úkolu si předem stanovíme, podle čeho poznáme, že je hotový (kritéria), a odhadneme, kolik času, věcí a peněz potřebuje",
+   "Kontrolní bod na konci každého projektového dne: podle předem stanovených kritérií zjistíme, co je splněno, co se zpozdilo, co upravíme a kdo za to odpovídá",
+   "Co se může pokazit: déšť, nemoc, zpoždění. U každého rizika odhadneme, jak je pravděpodobné a vážné, a připravíme záložní plán",
+   "Rozpočet: tabulka plánovaných příjmů a výdajů; při kontrolních bodech ji porovnáme se skutečností",
    "Pozvánky a propagace",
-   "Realizace slavnosti na konci června (mimo projektové dny) a řešení nečekaných situací",
-   "Co se může pokazit: déšť, nemoc, zpoždění. Ke každému riziku záložní plán",
-   "Rozpočet a vyúčtování: tabulka příjmů a výdajů před akcí a po ní",
-   "Stanoviště pro mladší: každá skupina připraví jedno stanoviště s hrou nebo dílnou a vyzkouší ho předem",
-   "Vyhodnocení až po akci: samostatný blok po slavnosti (konec června) – porovnání plánu se skutečností, poučení a ohlédnutí za celým pololetím"
+   "Stanoviště pro mladší děti (po domluvě s jejich průvodci): každá skupina připraví jedno stanoviště s hrou nebo dílnou",
+   "Zkouška nanečisto: v posledním projektovém dni skupiny vyzkouší program a stanoviště na spolužácích; skupina sama porovná výsledek se svými kritérii a plánem a opraví, co nefunguje. Spolužáci jen oceňují, co je bavilo, a popíšou, co se při hře dělo"
   ],
   "dif1": "—",
   "dif2": "Organizace s podporou průvodce, jednoduchý plán a úkoly.",
-  "dif3": "Děti řídí celou akci, rozpočet a tým, vyhodnocení s ostatními.",
+  "dif3": "Děti samy sestaví plán s prioritami, milníky a rozpočtem, rozdělí úkoly v týmu a průběžně ho kontrolují podle kontrolních bodů.",
   "inspirace": [
    {
     "t": "JSNS: Kdo jiný?, projektový manuál (plánování a evaluace projektu)",
@@ -663,12 +663,12 @@
    }
   ],
   "loni": "",
-  "otazka": "Jak dotáhnout velkou akci do konce a poučit se z ní?",
+  "otazka": "Jak naplánovat velkou akci tak, aby se povedla, i když něco nepůjde podle plánu?",
   "pokrok": [
-   "2. tr.: Otevřeně řekne, co se nepovedlo a na co je pyšný.",
-   "3. tr.: Porovná výsledek s cílem a sepíše poučení a poděkování zapojeným."
+   "2. tr.: Vybere z více nápadů ten, který přinese nejvíc za rozumnou práci, sestaví pro svůj úkol jednoduchý plán s kroky a termíny a na kontrolním bodu si všimne, když mu něco trvá déle, než čekal.",
+   "3. tr.: Posoudí, zda se zvolené řešení vyplatí, a zváží jeho rizika; doplní plán o priority, milníky a odpovědnosti, odhadne potřebné zdroje a sestaví jednoduchý rozpočet."
   ],
-  "pozn": "Bezpečnost akce: u jídla označit alergeny, s horkou vodou pracuje dospělý, peníze vybírají děti jen pod dohledem; akci odsouhlasí vedení školy. Pozvánky a propagace s dětmi jen se souhlasem se zveřejněním, na sítě přes účet školy. U projektu Kdo jiný? ověřit, zda běží aktuální ročník. Projektové dny slouží k přípravě, slavnost sama je až na konci roku a vyhodnocení proběhne až po ní: je potřeba s tím počítat v rozvrhu a předem si vyhradit čas na závěrečný blok. Pokrok podle vodítek (co se povedlo, poučení) se dá posoudit až po slavnosti."
+  "pozn": "Slavnost je projekt dětí, ne služba škole: děti nenahrazují organizační práci dospělých a rozsah volí podle toho, co se na něm naučí. Projektové dny slouží k přípravě; slavnost proběhne na konci roku mimo projektové dny, kdy už je uzavřené vysvědčení, a do hodnocení se nepočítá. Hodnocení proto dělá průvodce průběžně během přípravy (kontrolní body, zkouška nanečisto); jak přesně, je na něm. Kdo a kdy dokončí úkoly mezi projektovými dny a slavností, určí plán. Po slavnosti může třída udělat nepovinné krátké ohlédnutí (co se povedlo, co příště jinak) a skupina s dospělým vyúčtování. Bezpečnost: u jídla označit alergeny, s horkou vodou pracuje dospělý, u stanovišť pro mladší děti je dozor dospělého. Pokud má akce vstupné nebo prodej, peníze vybírají děti jen pod dohledem a hotovost přebírá a uschovává dospělý. Akci odsouhlasí vedení školy. Fotky a jména dětí na pozvánkách, v propagaci a z průběhu slavnosti jen se souhlasem zákonných zástupců se zveřejněním; na sítě jen přes účet školy. U projektu Kdo jiný? ověřit, zda běží aktuální ročník."
  },
  {
   "id": 161,
