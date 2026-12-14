@@ -23,6 +23,7 @@ Web běží na GitHub Pages: `https://huancraven.github.io/projekty/`
 | `tools/build_web.py` | generátor `index.html` | zřídka |
 | `tools/build_docx.js` | generátor Word katalogu (`vystupy/`) — vyžaduje npm balíček `docx` | zřídka |
 | `tools/build_xlsx.py` | generátor Excel tabulky (`vystupy/`) — vyžaduje `openpyxl` | zřídka |
+| `tools/build_docx_pol2.js`, `tools/build_xlsx_pol2.py` | Word a Excel pro 2. pololetí (jádro, vodítka, poznámky, inspirace) → `vystupy/*_2pololeti.*`; pouštět po každé změně témat 2. pololetí | po změně |
 | `vystupy/` | vygenerovaný Word, Excel a kopie webu ke stažení | NE — generuje se |
 | `podklady/` | osnovy kamenů SC1/4/5/8, digest revidovaného RVP, digest učiva ŠVP, `poznamky.md` (rozhodnutí a odložené nápady) | referenční |
 
@@ -37,6 +38,8 @@ Web běží na GitHub Pages: `https://huancraven.github.io/projekty/`
 python3 tools/build_web.py     # -> index.html
 python3 tools/build_xlsx.py    # -> vystupy/Projektova_temata.xlsx
 node tools/build_docx.js       # -> vystupy/Katalog_projektovych_temat.docx
+node tools/build_docx_pol2.js  # -> vystupy/Katalog_projektovych_temat_2pololeti.docx
+python3 tools/build_xlsx_pol2.py  # -> vystupy/Projektova_temata_2pololeti.xlsx
 ```
 
 Poprvé je potřeba doinstalovat závislosti (`build_web.py` žádné nemá):

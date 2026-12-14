@@ -58,7 +58,7 @@
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
-  "nazev": "Proč jsme takoví: základy biologie",
+  "nazev": "Proč jsme takoví: evoluce a dědičnost",
   "vedouci": [
    "2.3.3.3 Evoluce v přírodě i mimo ni"
   ],
@@ -164,7 +164,7 @@
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
-  "nazev": "Neviditelný svět: od atomu po galaxii",
+  "nazev": "Neviditelný svět: od atomu po buňku",
   "vedouci": [
    "2.3.3.1 Svět v různých měřítkách"
   ],
@@ -176,14 +176,15 @@
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "P Dobývání vesmíru",
-  "anotace": "Jak malý je atom a jak velká je hvězda? Budeme zkoumat svět od nejmenšího po největší, pozorovat mikroskopem a stavět modely v měřítku. Zjistíme, jak vědci zkoumají věci, které nejde vidět.",
+  "anotace": "Jak malý je atom a jak malá buňka? Budeme zkoumat svět, který okem nevidíme, pozorovat mikroskopem a stavět modely v měřítku. Zjistíme, jak vědci zkoumají věci, které nejde vidět, a kde se při odhadu velikostí nejvíc pleteme.",
   "aktivity": [
    "Film Powers of Ten a vlastní „mocniny deseti“ z okolí školy",
    "Mikroskop: buňky cibule, slina, voda z louže",
-   "Model sluneční soustavy nebo atomu v měřítku na hřišti",
-   "Jak vidíme, co nevidíme: lupa, mikroskop, dalekohled, rentgen",
+   "Model atomu nebo buňky v měřítku na hřišti",
+   "Jak vidíme, co nevidíme: lupa, mikroskop, rentgen, elektronový mikroskop",
    "Odhad měřítek: seřadit karty, ověřit v The Scale of the Universe a najít, kde jsme se nejvíc spletli",
    "Mikroskop z mobilu: kapka vody na objektivu (nefunguje na každém telefonu)",
+   "Velké měřítko pro srovnání: model sluneční soustavy na hřišti",
    "Kniha nebo plakát „od nejmenšího po největší“"
   ],
   "dif1": "Lupa a mikroskop, řazení věcí od malých po velké, hra s měřítkem.",
@@ -204,8 +205,8 @@
    }
   ],
   "loni": "",
-  "pozn": "Zaměřit se hlavně na mikrosvět. Vesmír byl v 1. pololetí (Vesmír: výprava za hranice známého).",
-  "otazka": "Jak malé je to nejmenší, jak velké to největší a jak to víme?",
+  "pozn": "Těžiště je v mikrosvětě, protože vesmír byl v 1. pololetí (Vesmír: výprava za hranice známého); velké měřítko slouží jen ke srovnání.",
+  "otazka": "Jak malé je to nejmenší a jak to víme, když to nevidíme?",
   "pokrok": [
    "1. tr.: Seřadí předměty od nejmenšího po největší a uvede příklad něčeho, co pouhým okem nevidíme.",
    "2. tr.: Porovná velikosti nebo vzdálenosti podle řádů (mocniny deseti) a umístí je na vlastní ose od nejmenšího po největší.",

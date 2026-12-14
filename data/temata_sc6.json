@@ -93,13 +93,14 @@
   "urovne": "1,2,3",
   "sezona": "J (Den Země)",
   "puvod": "K (Eliška), P EKO (Ekohrdinové), Pz udržitelnost",
-  "anotace": "Jak naše škola zachází s energií, odpadem a jídlem? Zjistíme to, vybereme, co chceme zlepšit, a změnu opravdu uděláme. Naučíme se také poznat nepravdivé zprávy o klimatu. Projekt končí kolem Dne Země.",
+  "anotace": "Opravdu se u nás otepluje a jak to víme? Z pražského Klementina, kde se teplota měří nepřetržitě od roku 1775, nakreslíme graf a zjistíme, co z něj plyne. Naučíme se poznat nepravdivé zprávy o klimatu. Pak se podíváme, jak naše škola zachází s energií, odpadem a jídlem, vybereme, co chceme zlepšit, a změnu opravdu uděláme. Projekt končí kolem Dne Země.",
   "aktivity": [
-   "Ekotým a analýza školy: odpad, energie, voda, jídlo",
-   "Výběr jednoho tématu a plán",
-   "Měření spotřeby elektřiny nebo vyhozeného jídla před a po jedné úpravě, graf (bez evidence, kdo co nesnědl)",
+   "Klima v datech: teplotní řada z pražského Klementina (od roku 1775) v grafu – co z něj plyne a co ne",
    "Klimatické dezinformace: jak poznat nepravdivé tvrzení",
+   "Ekotým a analýza školy: odpad, energie, voda, jídlo",
+   "Měření spotřeby elektřiny nebo vyhozeného jídla před a po jedné úpravě, graf (bez evidence, kdo co nesnědl)",
    "Akce ke Dni Země",
+   "Výběr jednoho tématu a plán",
    "Rozhovor se školníkem nebo vedoucí jídelny",
    "Eko-ateliér na zámku Troja (GHMP)"
   ],
@@ -118,11 +119,15 @@
    {
     "t": "Atlas klimatické změny, Fakta o klimatu",
     "u": "https://epale.ec.europa.eu/cs/resource-centre/content/atlas-klimaticke-zmeny-zmeny-v-atmosfere-rizika-oteplovani"
+   },
+   {
+    "t": "ČHMÚ: Praha-Klementinum, prosinec a rok 2024 – vyhodnocení teplot od roku 1775 s grafy (PDF)",
+    "u": "https://chmi.cz/files/portal/docs/aktuality/2025/Klementinum_prosinec_2024.pdf"
    }
   ],
   "loni": "",
   "pozn": "Postup programu Ekoškola (ekotým, analýza, plán, realizace).",
-  "otazka": "Jak naše škola zachází s planetou a co můžeme změnit?",
+  "otazka": "Jak víme, že se klima mění, a co s tím může udělat naše škola?",
   "pokrok": [
    "1. tr.: Řekne, proč třídí odpad nebo šetří vodu, a nedělá to jen proto, že se to má.",
    "2. tr.: Najde ve svém životním stylu jednu příležitost ke zlepšení a uskuteční ji.",
@@ -633,7 +638,7 @@
    }
   ],
   "loni": "",
-  "otazka": "Proč nemají všichni stejné šance a co se s tím dá dělat?",
+  "otazka": "Proč nemají všichni stejná práva a šance – u nás i ve světě – a co se s tím dá dělat?",
   "pokrok": [
    "2. tr.: Na roli ze hry „krok vpřed“ pojmenuje, jaké výhody mají někteří lidé oproti jiným.",
    "3. tr.: Na mapě ukáže rozdíly ve svobodách mezi zeměmi a na příkladu jedné země vysvětlí, jak se nesvoboda projevuje v životě lidí."

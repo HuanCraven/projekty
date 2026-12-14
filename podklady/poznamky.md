@@ -507,3 +507,7 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - Tvrdé znalosti mezi 7, 27, 29, 38, 39, 42, 46, 52 se už nekryjí (kromě průřezových u různých trojročí).
 - Nezávislá kontrola zapracována (na jaře bez krmítka, petice a adresy nezletilých, odpověď úřadu po projektu, teorie změny od cíle zpětně).
 - Názvy: 39 „Co zvíře potřebuje? Pomáháme zvířatům kolem nás“, 29 „Sociální služby: kdo pomáhá, když to člověk sám nezvládne“ (Matěj, verze 2026.12.14-17).
+
+## 2026.12.14-18: nesoulady, Word a Excel 2. pololetí (Matěj)
+- Nesoulady název/anotace × jádro opraveny: 1 (anotace bez „pěti týdnů“), 15 název „Proč jsme takoví: evoluce a dědičnost“, 17 „Neviditelný svět: od atomu po buňku“ (těžiště mikrosvět), 28 klima v datech z Klementina (řada od 1775) v jádru, 40 anotace říká, že pouť je samostatný výjezd, 37 otázka spojuje práva u nás a ve světě. 10 ponecháno (otázka obě části spojuje).
+- Oprava mého omylu: Word a Excel z 9. 12. byly pro 1. pololetí a nebyly zastaralé. Pro 2. pololetí žádné nebyly – nově `build_docx_pol2.js` a `build_xlsx_pol2.py` (→ `vystupy/*_2pololeti.*`); pouštět po každé změně témat.
