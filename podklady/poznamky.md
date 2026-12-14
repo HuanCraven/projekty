@@ -490,3 +490,7 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
   **Starší záznamy v těchto poznámkách používají původní čísla.**
 - Převod: 1→1, 2→2, 3→3, 5→4, 6→5, 7→6, 9→7, 10→8, 11→9, 12→10, 13→11, 14→12, 60→13 | 16→14, 17→15, 18→16, 19→17, 20→18, 21→19, 22→20, 23→21, 24→22, 26→23, 27→24, 56→25, 62→26 | 29→27 … 41→39 (posun o 2) | 42→40 … 50→48 (posun o 2), 52→49, 53→50, 54→51, 61→52.
 - Odkazy v poznámkách témat přepsány (Jak funguje mysl, Propaganda, Komu patří ulice, 22 × 49). Staré odkazy na web s `#id` neplatí.
+
+## 2026.12.14-14
+- Žlutý rámeček u témat 2. pololetí: „Pracovní verze – projděte si hlavně svá témata, ale bude skvělé, když projdete všechna.“ (Matěj)
+- Hlasování pro 2. pololetí se spustí koncem ledna 2027 (Matěj); kde (Supabase × Google Tabulka) je zatím otevřené.
