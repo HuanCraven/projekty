@@ -45,7 +45,8 @@
    "1. tr.: Vede si otužovací deník, s průvodcem volí další malý krok a řekne, co mu pomáhalo, když se mu nechtělo."
   ],
   "reflexe": "Na konci každého týdne nakreslí „teploměr odvahy“: jak moc se bál a jak moc to zvládl.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 1
  },
  {
   "id": 102,
@@ -101,7 +102,8 @@
    "1. tr.: Vybere jedno dílo a slovy, pohybem nebo kresbou popíše, co v něm vyvolává.",
    "2. tr.: Řekne, který způsob vyjádření mu sedí, a ukáže ho ostatním."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 2
  },
  {
   "id": 103,
@@ -168,11 +170,13 @@
   "pokrok": [
    "3. tr.: Převede vlastní zážitek do scény a rozliší, co chce ukázat veřejně a co si nechá pro sebe."
   ],
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 3,
+  "pozn": ""
  },
  {
-  "id": 105,
-  "cislo": 5,
+  "id": 104,
+  "cislo": 4,
   "pol": 2,
   "navrh": true,
   "skupina": "SC3",
@@ -214,17 +218,18 @@
    }
   ],
   "loni": "",
-  "pozn": "Odlišuje se od tématu Mozek z 1. pololetí, které bylo o učení. Kognitivní zkreslení a manipulace patří do tématu 16 Mozek nás klame.",
+  "pozn": "Odlišuje se od tématu Mozek z 1. pololetí, které bylo o učení. Kognitivní zkreslení a manipulace patří do tématu 14 Mozek nás klame.",
   "otazka": "Jak naše mysl vnímá, pamatuje si a učí se?",
   "pokrok": [
    "3. tr.: Na vlastním pokusu vysvětlí, jak funguje pozornost nebo paměť, a navrhne malý výzkum, u kterého řekne, co dokazuje a co ne."
   ],
   "reflexe": "Druhý den si vybere jeden poznatek o mysli, do konce projektu ho zkouší při učení a poslední den zapíše, jestli pomohl.",
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 5
  },
  {
-  "id": 106,
-  "cislo": 6,
+  "id": 105,
+  "cislo": 5,
   "pol": 2,
   "navrh": true,
   "skupina": "SC3",
@@ -281,11 +286,12 @@
   ],
   "reflexe": "Deník emocí s otázkou na konci projektu: „Která strategie mi pomohla a kdy?“ Deník si dítě nechává pro sebe a sdílí jen to, co chce.",
   "pozn": "Anonymitu snadno prozradí rukopis (ručně jen zaškrtávací odpovědi) nebo formulář, který sbírá e-maily; v dotazníku se neptáme na konkrétní lidi. Když z odpovědí vyplyne, že je někomu zle, dá se to obecně otevřít v kruhu.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 6
  },
  {
-  "id": 107,
-  "cislo": 7,
+  "id": 106,
+  "cislo": 6,
   "pol": 2,
   "navrh": true,
   "skupina": "SC3",
@@ -331,11 +337,12 @@
    "3. tr.: Vybere konkrétní strategii proti „ještě jednomu videu“, do konce projektu ji zkouší a pak ji vyhodnotí."
   ],
   "reflexe": "Před a po: během projektu sleduje, kolikrát sáhne po mobilu a co tomu předcházelo. Na konci porovná.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 7
  },
  {
-  "id": 109,
-  "cislo": 9,
+  "id": 107,
+  "cislo": 7,
   "pol": 2,
   "navrh": true,
   "skupina": "SC3",
@@ -387,11 +394,12 @@
   ],
   "reflexe": "Plán × skutečnost: na konci skupina položí původní plán vedle toho, co se opravdu stalo, a každý napíše, co by příště naplánoval jinak.",
   "pozn": "",
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 9
  },
  {
-  "id": 110,
-  "cislo": 10,
+  "id": 108,
+  "cislo": 8,
   "pol": 2,
   "navrh": true,
   "skupina": "SC3",
@@ -444,11 +452,12 @@
   ],
   "reflexe": "Text k autoportrétu: „Co o mně obraz říká a co neřekne.“ Sdílí jen to, co chce.",
   "pozn": "Zrcadlové já je jen část pravdy: obraz o sobě víc ovlivňuje to, co si myslíme, že si o nás druzí myslí, než jejich skutečný názor. Roli hraje i vrozená povaha.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 10
  },
  {
-  "id": 111,
-  "cislo": 11,
+  "id": 109,
+  "cislo": 9,
   "pol": 2,
   "navrh": true,
   "skupina": "SC3",
@@ -495,11 +504,12 @@
    "2. tr.: Na aukci nebo na postavě z příběhu ukáže, jak se hodnoty projevují v chování; vlastní žebříček ukazovat nemusí.",
    "3. tr.: Na dilematu popíše napětí mezi dvěma hodnotami a vysvětlí, že je různí lidé řadí jinak; vlastní příklad uvede, jen když chce."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 11
  },
  {
-  "id": 112,
-  "cislo": 12,
+  "id": 110,
+  "cislo": 10,
   "pol": 2,
   "navrh": true,
   "skupina": "SC3",
@@ -547,11 +557,12 @@
    "2. tr.: Z rozhovoru a dalšího zdroje porovná, jak se svátek slavil dřív a dnes.",
    "3. tr.: Porovná, jak na stejnou velkou otázku odpovídají dva mýty nebo náboženství."
   ],
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 12
  },
  {
-  "id": 113,
-  "cislo": 13,
+  "id": 111,
+  "cislo": 11,
   "pol": 2,
   "navrh": true,
   "skupina": "SC3",
@@ -616,11 +627,12 @@
    "1. tr.: Vyjmenuje, co mu dělá radost, a vybere laskavost nebo dárek pro někoho blízkého.",
    "2. tr.: Odhadne, co potěší konkrétního člověka, využije k tomu, co sám umí, a vysvětlí proč."
   ],
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 13
  },
  {
-  "id": 114,
-  "cislo": 14,
+  "id": 112,
+  "cislo": 12,
   "pol": 2,
   "navrh": true,
   "skupina": "SC3",
@@ -702,11 +714,12 @@
    "2. tr.: Popíše, co se děje během menstruačního cyklu a jaké změny přináší dospívání holkám i klukům, a uvede, jak může ohleduplně reagovat."
   ],
   "reflexe": "Anonymní lístečky: na konci každý napíše jednu věc, kterou se dozvěděl/a, a jednu otázku, která mu/jí zůstala. Co na sobě přijímá snadno a co obtížněji, si může zapsat jen pro sebe; tenhle lístek se neodevzdává.",
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 14
  },
  {
-  "id": 160,
-  "cislo": 60,
+  "id": 113,
+  "cislo": 13,
   "pol": 2,
   "navrh": true,
   "skupina": "SC3",
@@ -774,6 +787,7 @@
    "2. tr.: Vysvětlí rozdíl mezi rychlým a pomalým myšlením na partii i ze života a vyzkouší jednu strategii, jak se soustředit déle."
   ],
   "reflexe": "Na konci každého dne: kdy jsem dnes byl soustředěný, kdy jsem táhl rychle bez rozmyslu a co mi pomohlo vydržet.",
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 60
  }
 ]

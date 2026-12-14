@@ -1,7 +1,7 @@
 [
  {
-  "id": 116,
-  "cislo": 16,
+  "id": 114,
+  "cislo": 14,
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
@@ -43,17 +43,18 @@
    }
   ],
   "loni": "",
-  "pozn": "Navazuje na téma Jak funguje mysl (5) a připravuje na téma Propaganda a cenzura (56).",
+  "pozn": "Navazuje na téma Jak funguje mysl (4) a připravuje na téma Propaganda a cenzura (25).",
   "otazka": "Proč se můj mozek nechá oklamat a jak se tomu bránit?",
   "pokrok": [
    "3. tr.: Na vlastním pokusu vysvětlí jedno zkreslení, u reklamy nebo příspěvku pojmenuje manipulativní techniku a řekne, co udělá při podezření (odstup, ověření)."
   ],
   "reflexe": "Deník „kde mě to dostalo“: každý den projektu zapíše situaci, kdy ho něco ovlivnilo, a co by příště udělal jinak. Deník nemusí nikomu ukazovat.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 16
  },
  {
-  "id": 117,
-  "cislo": 17,
+  "id": 115,
+  "cislo": 15,
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
@@ -98,11 +99,13 @@
    "2. tr.: Na příkladu vysvětlí, proč víc potomků zanechají jedinci lépe přizpůsobení prostředí.",
    "3. tr.: Vyjmenuje tři podmínky přírodního výběru (proměnlivost, dědičnost, rozdílné rozmnožování) a vysvětlí jimi výsledky her Maskování a Zobáky."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 17,
+  "pozn": ""
  },
  {
-  "id": 118,
-  "cislo": 18,
+  "id": 116,
+  "cislo": 16,
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
@@ -152,11 +155,12 @@
    "3. tr.: Zformuluje výzkumnou otázku (např. co ovlivní nosnost lodi), navrhne a provede jednoduchý experiment a výsledek vysvětlí."
   ],
   "reflexe": "Inženýrský deník: u každého kola zapíše „co jsem změnil, co se stalo, proč si to myslím“.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 18
  },
  {
-  "id": 119,
-  "cislo": 19,
+  "id": 117,
+  "cislo": 17,
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
@@ -207,11 +211,12 @@
    "2. tr.: Porovná velikosti nebo vzdálenosti podle řádů (mocniny deseti) a umístí je na vlastní ose od nejmenšího po největší.",
    "3. tr.: Zorientuje se na své ose „mocnin deseti“ v řádech velikostí i času a vysvětlí, jak vědci měří to, co nevidí."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 19
  },
  {
-  "id": 120,
-  "cislo": 20,
+  "id": 118,
+  "cislo": 18,
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
@@ -257,11 +262,13 @@
    "3. tr.: Odliší souvislost od příčiny na příkladu z reklamy a vysvětlí, k čemu je kontrolní skupina."
   ],
   "reflexe": "Na konci porovná, čemu věřil na začátku a čemu teď, a co ho přesvědčilo.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 20,
+  "pozn": ""
  },
  {
-  "id": 121,
-  "cislo": 21,
+  "id": 119,
+  "cislo": 19,
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
@@ -311,11 +318,12 @@
    "3. tr.: Ukáže, že věci rozumí méně, než si myslel (zkouška „vysvětli, jak funguje zip“), a vyjmenuje nosiče paměti lidstva."
   ],
   "reflexe": "Před a po: na začátku i na konci napíše „jak funguje …“ a porovná, co se změnilo.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 21
  },
  {
-  "id": 122,
-  "cislo": 22,
+  "id": 120,
+  "cislo": 20,
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
@@ -365,11 +373,13 @@
    "2. tr.: Z třídního tržiště vysvětlí, co se stalo s cenou, když zboží přibylo nebo ubylo.",
    "3. tr.: Na příkladu popíše nabídku, poptávku a externalitu a pro společný zdroj ze hry na pastvinu navrhne pravidlo."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 22,
+  "pozn": ""
  },
  {
-  "id": 123,
-  "cislo": 23,
+  "id": 121,
+  "cislo": 21,
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
@@ -414,11 +424,12 @@
   "pokrok": [
    "3. tr.: Na mapě vysvětlí, jak poloha, zdroje a poměr sil ovlivňují jednání vybraného státu, a proč nad státy nestojí žádný rozhodčí."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 23
  },
  {
-  "id": 124,
-  "cislo": 24,
+  "id": 122,
+  "cislo": 22,
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
@@ -475,12 +486,13 @@
    "3. tr.: Formuluje předpověď, kterou jde později ověřit, a u cizí předpovědi pozná přehnanou jistotu nebo strašení."
   ],
   "reflexe": "Dopis sobě: na konci si zapíše jednu svou předpověď a datum, kdy ji zkontroluje.",
-  "pozn": "Odlišit od tématu 52 Město budoucnosti: tady jde o předpovědi, přírodu a společnost (ekologie, sociologie, demografie); naše čtvrť, architektura a měřítko patří do 52.",
-  "jadro": 5
+  "pozn": "Odlišit od tématu 49 Město budoucnosti: tady jde o předpovědi, přírodu a společnost (ekologie, sociologie, demografie); naše čtvrť, architektura a měřítko patří do 49.",
+  "jadro": 5,
+  "cislo_puvodni": 24
  },
  {
-  "id": 126,
-  "cislo": 26,
+  "id": 123,
+  "cislo": 23,
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
@@ -540,11 +552,12 @@
    "3. tr.: Ukáže, které zdroje použil, zdůvodní, proč jsou kvalitní, a posoudí, jak daleko se dostal."
   ],
   "pozn": "Inspirace a zdroje se řídí tím, co si děti vyberou: průvodce pomáhá najít knihy, odborníky a muzea ke každému tématu zvlášť.",
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 26
  },
  {
-  "id": 127,
-  "cislo": 27,
+  "id": 124,
+  "cislo": 24,
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
@@ -588,11 +601,13 @@
    "2. tr.: Předvede klam a vysvětlí, jakou zkratkou si mozek ulehčuje práci."
   ],
   "reflexe": "U výstavy klamů nechá diváky hádat a zapíše si, kolik se jich nechalo oklamat a čím to podle něj bylo.",
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 27,
+  "pozn": ""
  },
  {
-  "id": 156,
-  "cislo": 56,
+  "id": 125,
+  "cislo": 25,
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
@@ -646,11 +661,13 @@
    "2. tr.: U zprávy nebo plakátu pozná, čím se sdělení snaží vyvolat silnou emoci, a zeptá se, proč se k němu dostala.",
    "3. tr.: U propagandistického i dnešního sdělení vysvětlí, kdo rozhodl o jeho výběru a dosahu (redakce, cenzor, algoritmus), a zdůvodní, proč dosah nedokazuje pravdivost."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 56,
+  "pozn": ""
  },
  {
-  "id": 162,
-  "cislo": 62,
+  "id": 126,
+  "cislo": 26,
   "pol": 2,
   "navrh": true,
   "skupina": "SC2",
@@ -701,6 +718,7 @@
    "1. tr.: Na příkladu ukáže, že fotka může být upravená, a informaci si ověří v knize nebo u dospělého.",
    "2. tr.: Pozná citát nebo záběr vytržený ze souvislostí a ke každé zprávě v novinách dohledá a uvede zdroj."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 62
  }
 ]

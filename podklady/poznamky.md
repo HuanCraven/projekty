@@ -483,3 +483,10 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 
 ## 2026.12.14-12
 - 36: simulovaný soud zpět jako další nápad (Matěj).
+
+## 2026.12.14-13: přečíslování témat 2. pololetí (Matěj)
+- Témata 1–52 po blocích: SC3 = 1–13, SC2 = 14–26, SC6 = 27–39, SC7 = 40–52; uvnitř bloku dosavadní pořadí. `id` = 100 + nové číslo.
+- Původní číslo je u tématu v `cislo_puvodni`, celý převod v `podklady/precislovani_2026-12-14.json`.
+  **Starší záznamy v těchto poznámkách používají původní čísla.**
+- Převod: 1→1, 2→2, 3→3, 5→4, 6→5, 7→6, 9→7, 10→8, 11→9, 12→10, 13→11, 14→12, 60→13 | 16→14, 17→15, 18→16, 19→17, 20→18, 21→19, 22→20, 23→21, 24→22, 26→23, 27→24, 56→25, 62→26 | 29→27 … 41→39 (posun o 2) | 42→40 … 50→48 (posun o 2), 52→49, 53→50, 54→51, 61→52.
+- Odkazy v poznámkách témat přepsány (Jak funguje mysl, Propaganda, Komu patří ulice, 22 × 49). Staré odkazy na web s `#id` neplatí.

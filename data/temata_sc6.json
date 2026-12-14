@@ -1,7 +1,7 @@
 [
  {
-  "id": 129,
-  "cislo": 29,
+  "id": 127,
+  "cislo": 27,
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
@@ -52,11 +52,12 @@
    "3. tr.: Zjistí, kdo za místo odpovídá, podá podnět a vysvětlí, co se s ním stalo."
   ],
   "reflexe": "Fotky před a po a krátký zápis „co jsme udělali, co udělal úřad a jak to vydrží“.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 29
  },
  {
-  "id": 130,
-  "cislo": 30,
+  "id": 128,
+  "cislo": 28,
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
@@ -107,11 +108,12 @@
    "2. tr.: Najde ve svém životním stylu jednu příležitost ke zlepšení a uskuteční ji.",
    "3. tr.: Vysvětlí, podle jakých kritérií tým změnu vybral a jak snižuje ekologickou stopu."
   ],
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 30
  },
  {
-  "id": 131,
-  "cislo": 31,
+  "id": 129,
+  "cislo": 29,
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
@@ -158,11 +160,12 @@
    "2. tr.: Rozliší, jestli druhý potřebuje povzbudit, poradit, nebo prakticky pomoci.",
    "3. tr.: Rozliší, kdy pomoc zvládne sám a kdy je lepší zprostředkovat odbornou pomoc, a vysvětlí proč."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 31
  },
  {
-  "id": 132,
-  "cislo": 32,
+  "id": 130,
+  "cislo": 30,
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
@@ -209,11 +212,12 @@
   "pokrok": [
    "1. tr.: Ve vlastním příběhu nebo scénce ukáže, jak se hrdina může zastat druhého (řekne to nahlas, odvede kamaráda, přivolá dospělého)."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 32
  },
  {
-  "id": 133,
-  "cislo": 33,
+  "id": 131,
+  "cislo": 31,
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
@@ -263,11 +267,13 @@
    "3. tr.: Vysvětlí efekt přihlížejícího a konformitu a řekne, kdy by zapojil dospělého nebo odbornou pomoc."
   ],
   "reflexe": "Po divadle fórum: „Který krok bych si troufl já?“ Odpověď si nechá pro sebe nebo ji řekne průvodci.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 33,
+  "pozn": ""
  },
  {
-  "id": 134,
-  "cislo": 34,
+  "id": 132,
+  "cislo": 32,
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
@@ -315,11 +321,13 @@
    "2. tr.: U dilematu uvede aspoň dva pohledy a důvody pro ně.",
    "3. tr.: Použije test publicity nebo časového odstupu a vysvětlí, podle čeho se rozhodl."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 34,
+  "pozn": ""
  },
  {
-  "id": 135,
-  "cislo": 35,
+  "id": 133,
+  "cislo": 33,
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
@@ -366,11 +374,12 @@
   ],
   "reflexe": "Soukromý zápis: „Kdy se mi omluva povedla a co mi ji usnadnilo.“",
   "pozn": "Vodítka pokroku se pozorují ve scénkách, ne na skutečném osobním selhání.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 35
  },
  {
-  "id": 136,
-  "cislo": 36,
+  "id": 134,
+  "cislo": 34,
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
@@ -415,11 +424,12 @@
   "pokrok": [
    "3. tr.: Rozliší na příkladech právo, morálku a spravedlnost a u dilematu najde legální cestu, jak jednat podle svědomí."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 36
  },
  {
-  "id": 137,
-  "cislo": 37,
+  "id": 135,
+  "cislo": 35,
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
@@ -481,11 +491,12 @@
    "2. tr.: Z příběhu pamětníka vysvětlí, proč se lidé ke zlu přidávají nebo mlčí.",
    "3. tr.: Posoudí rizika různých způsobů odporu a řekne, kde je jeho vlastní hranice, nebo si ji zapíše pro sebe."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 37
  },
  {
-  "id": 138,
-  "cislo": 38,
+  "id": 136,
+  "cislo": 36,
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
@@ -538,11 +549,12 @@
    "2. tr.: Po hře na diktaturu popíše, co mu v ní chybělo, a přiřadí to k pilířům demokracie.",
    "3. tr.: Pojmenuje znaky demokratického právního státu a pozná situaci, kdy se pravidla ohýbají."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 38
  },
  {
-  "id": 139,
-  "cislo": 39,
+  "id": 137,
+  "cislo": 37,
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
@@ -600,11 +612,12 @@
   ],
   "reflexe": "Po průzkumu přístupnosti: jak by se po škole pohyboval člověk na vozíku a co mě na tom překvapilo.",
   "pozn": "Indexy demokracie se liší metodou (Freedom House, V-Dem, EIU) a některé země hodnotí různě. Pokud jsou ve třídě děti ze zkoumaných zemí, je dobré nejdřív mluvit s rodiči a nedělat z dítěte mluvčího jeho země a jeho zemi vybírat jen se souhlasem rodiny; plakáty o konkrétních režimech nezveřejňovat na webu (mohlo by to ohrozit příbuzné dítěte v té zemi).",
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 39
  },
  {
-  "id": 140,
-  "cislo": 40,
+  "id": 138,
+  "cislo": 38,
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
@@ -651,11 +664,13 @@
    "2. tr.: Vybere si zlepšení, které zvládne, a ověří, jestli pomohlo.",
    "3. tr.: Zdůvodní, proč je zvolená pomoc efektivní a nenadělá víc škody než užitku."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 40,
+  "pozn": ""
  },
  {
-  "id": 141,
-  "cislo": 41,
+  "id": 139,
+  "cislo": 39,
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
@@ -701,6 +716,8 @@
    "1. tr.: Najde v okolí, kdo potřebuje pomoc, a než pomůže, zjistí, co je opravdu potřeba."
   ],
   "reflexe": "Vyprávění rodičům: co jsme udělali, pro koho a jak jsme poznali, že to pomohlo.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 41,
+  "pozn": ""
  }
 ]

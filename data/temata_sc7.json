@@ -1,7 +1,7 @@
 [
  {
-  "id": 142,
-  "cislo": 42,
+  "id": 140,
+  "cislo": 40,
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
@@ -49,11 +49,12 @@
    "3. tr.: Sestaví plán s trasou, rozpočtem, rolemi a milníky a u varianty trasy posoudí, zda se vyplatí a jaká má rizika."
   ],
   "pozn": "Náklady by neměly nikoho vyřadit – je dobré se předem domluvit se školou, jak podpořit rodiny. Projektové dny jsou příprava, pouť je samostatný výjezd.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 42
  },
  {
-  "id": 143,
-  "cislo": 43,
+  "id": 141,
+  "cislo": 41,
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
@@ -103,11 +104,12 @@
    "2. tr.: Předem promyslí, co se může pokazit, hlídá plán a při nečekané situaci navrhne úpravu."
   ],
   "reflexe": "Denní porada: jedna věc, co šla dobře, jedna překážka a co s ní uděláme zítra.",
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 43
  },
  {
-  "id": 144,
-  "cislo": 44,
+  "id": 142,
+  "cislo": 42,
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
@@ -154,11 +156,12 @@
    "2. tr.: Zjistí od spolužáků, co potřebují, a pojmenuje, čeho chce dosáhnout.",
    "3. tr.: Při zjišťování potřeb počítá se zkreslením odpovědí a vybere příležitost podle svých silných stránek."
   ],
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 44
  },
  {
-  "id": 145,
-  "cislo": 45,
+  "id": 143,
+  "cislo": 43,
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
@@ -214,11 +217,12 @@
    "3. tr.: Zvolí formu a kanál podle publika a vysvětlí, podle jakých signálů sítě obecně řadí příspěvky (reakce, sdílení, doba sledování)."
   ],
   "pozn": "Školský zákon (§ 32) zakazuje ve škole činnost a propagaci politických stran. Host neagituje ani nerozdává materiály, ideálně mimo předvolební období. Kampaň se probírá jako řemeslo – jak se dělá a proč funguje, ne koho volit.",
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 45
  },
  {
-  "id": 146,
-  "cislo": 46,
+  "id": 144,
+  "cislo": 44,
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
@@ -264,11 +268,12 @@
    "2. tr.: Vybere téma, zpracuje ho uměleckou formou a představí ho ostatním.",
    "3. tr.: Vysvětlí, jakými prostředky dílo působí na diváky, a ověří to v rozhovoru s nimi."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 46
  },
  {
-  "id": 147,
-  "cislo": 47,
+  "id": 145,
+  "cislo": 45,
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
@@ -316,11 +321,12 @@
    "2. tr.: Vysvětlí téma tak, aby mu porozuměl i ten, kdo o něm nic neví, a nezkreslí ho.",
    "3. tr.: Naplánuje krátkou lekci s cílem a postupem a nechá publiku prostor pro vlastní úsudek."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 47
  },
  {
-  "id": 148,
-  "cislo": 48,
+  "id": 146,
+  "cislo": 46,
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
@@ -374,17 +380,18 @@
    }
   ],
   "loni": "",
-  "pozn": "Hlasovat v participativním rozpočtu mohou lidé od 15 let; děti návrh připraví a představí. Podávání podnětů na závady je v tématu Komu patří ulice? (29); tady jde o to, kdo o veřejném prostoru rozhoduje a jak ho ovlivnit.",
+  "pozn": "Hlasovat v participativním rozpočtu mohou lidé od 15 let; děti návrh připraví a představí. Podávání podnětů na závady je v tématu Komu patří ulice? (27); tady jde o to, kdo o veřejném prostoru rozhoduje a jak ho ovlivnit.",
   "otazka": "Kde se rozhoduje o tom, co se děje kolem nás?",
   "pokrok": [
    "2. tr.: Zjistí, kdo o věci ve škole nebo v obci rozhoduje, a podle toho zvolí postup.",
    "3. tr.: Dostane vlastní návrh k těm, kdo rozhodují (petice, participativní rozpočet)."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 48
  },
  {
-  "id": 149,
-  "cislo": 49,
+  "id": 147,
+  "cislo": 47,
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
@@ -440,11 +447,12 @@
   ],
   "reflexe": "Každý den palec nahoru, nebo dolů: Funguje naše dohoda? A dodržuju ji já sám/sama?",
   "pozn": "Školní pravidla mění školní parlament; tady jde o vymyšlený ostrov a dohodu jen pro skupinu na dobu projektu. U dohody platí: žádné kolektivní tresty ani veřejné evidování jmen, sankce nevykonávají děti na dětech a nemíří na konkrétní dítě; průvodce má právo veta.",
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 49
  },
  {
-  "id": 150,
-  "cislo": 50,
+  "id": 148,
+  "cislo": 48,
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
@@ -493,11 +501,13 @@
    "2. tr.: Pozoruje, jak se lidé skutečně chovají, a navrhne úpravu prostředí místo přemlouvání.",
    "3. tr.: Změří účinek šťouchnutí před ním a po něm a odliší šťouchnutí v zájmu lidí od manipulace."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 50,
+  "pozn": ""
  },
  {
-  "id": 152,
-  "cislo": 52,
+  "id": 149,
+  "cislo": 49,
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
@@ -552,18 +562,19 @@
    }
   ],
   "loni": "",
-  "pozn": "Odlišit od tématu 24 Svět za 30 let: tady jde o architekturu, matematiku a rýsování v naší čtvrti; předpovědi, příroda a společnost patří do 24.",
+  "pozn": "Odlišit od tématu 22 Svět za 30 let: tady jde o architekturu, matematiku a rýsování v naší čtvrti; předpovědi, příroda a společnost patří do 22.",
   "otazka": "Jakou čtvrť chceme za 30 let?",
   "pokrok": [
    "1. tr.: Změří krokováním kus dvora a nakreslí jednoduchý plánek.",
    "2. tr.: Nakreslí plánek místa v měřítku a podle něj postaví model.",
    "3. tr.: Narýsuje půdorys v měřítku, přepočítá rozměry a vysvětlí, které hodnoty utvářely jeho návrh."
   ],
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 52
  },
  {
-  "id": 153,
-  "cislo": 53,
+  "id": 150,
+  "cislo": 50,
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
@@ -611,11 +622,13 @@
    "2. tr.: Domluví se, kdo co udělá, průběžně to ladí a vyzkouší jinou roli.",
    "3. tr.: Řekne, která role mu vyhovuje a proč, a ohlídá, na co jeho práce navazuje."
   ],
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 53,
+  "pozn": ""
  },
  {
-  "id": 154,
-  "cislo": 54,
+  "id": 151,
+  "cislo": 51,
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
@@ -663,11 +676,12 @@
    "3. tr.: Posoudí, zda se zvolené řešení vyplatí, a zváží jeho rizika; doplní plán o priority, milníky a odpovědnosti, odhadne potřebné zdroje a sestaví jednoduchý rozpočet."
   ],
   "pozn": "Slavnost je projekt dětí, ne služba škole. Proběhne na konci roku mimo projektové dny, kdy už je uzavřené vysvědčení, takže hodnocení je průběžné během přípravy – jak, je na průvodci. Úkoly do slavnosti děti dotahují i doma (anotace to říká otevřeně). Po slavnosti se hodí krátké ohlédnutí a vyúčtování.",
-  "jadro": 5
+  "jadro": 5,
+  "cislo_puvodni": 54
  },
  {
-  "id": 161,
-  "cislo": 61,
+  "id": 152,
+  "cislo": 52,
   "pol": 2,
   "navrh": true,
   "skupina": "SC7",
@@ -715,6 +729,7 @@
   "pokrok": [
    "3. tr.: Vyzkouší nápad nanečisto na prvních zákaznících, řekne si o zpětnou vazbu a podle reakcí nápad upraví."
   ],
-  "jadro": 4
+  "jadro": 4,
+  "cislo_puvodni": 61
  }
 ]

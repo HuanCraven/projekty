@@ -14,7 +14,7 @@ Web běží na GitHub Pages: `https://huancraven.github.io/projekty/`
 |---|---|---|
 | `index.html` | webový katalog (vše v jednom souboru) | **NE — generuje se** |
 | `data/temata_sc{4,1,5,8}.json` | témata 1. pololetí: název, kameny, anotace, aktivity, diferenciace | ano — zdroj pravdy |
-| `data/temata_sc{3,2,6,7}.json` | témata 2. pololetí; `id` = 100 + číslo z pracovního dokumentu (`cislo`), navíc `pol`, `navrh`, `sezona`, `puvod`, `inspirace` | ano — zdroj pravdy |
+| `data/temata_sc{3,2,6,7}.json` | témata 2. pololetí; `id` = 100 + číslo tématu (`cislo`; od 14. 12. 2026 přečíslováno 1–52 po blocích SC3, SC2, SC6, SC7, původní číslo v `cislo_puvodni`, převod v `podklady/precislovani_2026-12-14.json`), navíc `pol`, `navrh`, `sezona`, `puvod`, `inspirace` | ano — zdroj pravdy |
 | `data/znalosti_v3.json` | tvrdé znalosti + didaktické tipy k tématům (klíč = id tématu) | ano — zdroj pravdy |
 | `data/kameny.json` | rejstřík stavebních kamenů ScioCílů (zdroj pro záložku Rejstřík) | zřídka — referenční |
 | `data/ucitele.json` | nastavení hlasování (kdo vede víc témat) | zřídka — jména se nezadávají |
