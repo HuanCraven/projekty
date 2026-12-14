@@ -487,7 +487,8 @@
    "2.3.2.1 Rozhlížím se po tom, co lidské poznání a konání nabízí",
    "1.2.1.1 Stanovím si cíl učení",
    "1.1.1.3 Posoudím kvalitu zdroje učení",
-   "8.3.1.1 Naplňuji čas smysluplně"
+   "8.3.1.1 Naplňuji čas smysluplně",
+   "2.3.3.6 Jak funguje věda"
   ],
   "urovne": "1,2,3",
   "sezona": "—",
@@ -500,7 +501,10 @@
    "Kabinet kuriozit: expozice a provázení pro rodiče",
    "Reflexe: co jsem se naučil a jak bych pokračoval",
    "Badatelský blok každý den projektu: krátký plán, práce a zápis „co jsem dnes zjistil a co dál“",
-   "Rozhovor s odborníkem: dítě připraví otázky a napíše e-mail, který odejde přes průvodce nebo s průvodcem v kopii; setkání je ve škole nebo za přítomnosti dospělého"
+   "Rozhovor s odborníkem: dítě připraví otázky a napíše e-mail, který odejde přes průvodce nebo s průvodcem v kopii; setkání je ve škole nebo za přítomnosti dospělého",
+   "Kabinety kuriozit v minulosti: Kunstkomora Rudolfa II. na Pražském hradě – co se v ní sbíralo, jak byla uspořádaná a proč; v čem se liší od dnešního muzea",
+   "Sběratelská horečka v 19. století: Britové sbírali kapradiny, mušle, motýly a minerály, kapradinové šílenství („pteridomanie“) zachvátilo celou společnost a některé druhy kvůli němu skoro vymizely; co z toho plyne pro naše sbírání",
+   "Vlastní vánoční přednáška: od roku 1825 pořádá Royal Institution v Londýně vánoční přednášky pro děti (nejslavnější, Chemickou historii svíčky, přednesl Michael Faraday); po jejím vzoru každý představí svůj objev s pokusem nebo exponátem"
   ],
   "dif1": "Téma z okolí (zvířata, věci), sbírka a vyprávění.",
   "dif2": "Vlastní otázka, víc zdrojů, exponát s popiskou.",
@@ -509,6 +513,18 @@
    {
     "t": "Edutopia: projekty v duchu genius hour na 2. stupni a SŠ",
     "u": "https://www.edutopia.org/article/using-genius-hour-projects-help-students-find-meaning/"
+   },
+   {
+    "t": "Prague City Tourism: Rudolf II. a rudolfínská Praha (zmínka o Kunstkomoře)",
+    "u": "https://prague.eu/cs/hvezdy-lev-a-mandragora/"
+   },
+   {
+    "t": "Royal Institution: 200 let vánočních přednášek pro děti (anglicky)",
+    "u": "https://www.rigb.org/explore-science/explore/blog/200-years-christmas-lectures"
+   },
+   {
+    "t": "Royal Horticultural Society: pteridomanie, viktoriánská posedlost kapradinami (anglicky)",
+    "u": "https://collections.rhs.org.uk/view/353182"
    }
   ],
   "loni": "",
@@ -516,7 +532,8 @@
   "pokrok": [
    "Udrží jedno téma po celý projekt a ukáže, v čem se zlepšil; 3. tr. navíc posoudí, jak daleko se dostal.",
    "3. tr.: Ukáže, které zdroje použil, a zdůvodní, proč jsou kvalitní."
-  ]
+  ],
+  "pozn": "Inspirace a zdroje se řídí tím, co si děti vyberou: průvodce pomáhá najít knihy, odborníky a muzea ke každému tématu zvlášť."
  },
  {
   "id": 127,

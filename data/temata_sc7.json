@@ -184,7 +184,9 @@
    "Měření: změnilo se něco? Co bychom udělali jinak?",
    "Kde končí kampaň a začíná manipulace (navazuje na témata Mozek nás klame (16) a Propaganda a cenzura (56))",
    "Test na malé skupině: dvě verze plakátu a která zabere víc",
-   "Kdo naše sdělení uvidí: jak algoritmy sítí rozhodují o dosahu příspěvku (na ukázkách, bez vlastních účtů dětí)"
+   "Kdo naše sdělení uvidí: jak algoritmy sítí rozhodují o dosahu příspěvku (na ukázkách, bez vlastních účtů dětí)",
+   "Kampaně z posledních voleb (3. trojročí): rozbor plakátů, hesel a videí z komunálních voleb 2026 v Praze nebo Praze 6; vybíráme podle pevného pravidla (všechny strany, které se dostaly do zastupitelstva, nebo los) a u všech klademe stejné otázky: komu je určená, jakou emoci vyvolává, co slibuje a co v ní chybí, abychom se mohli rozhodnout. Strany nehodnotíme. Ve 2. trojročí jen rozbor formy (barvy, hesla, obrázky)",
+   "Host z politického života: beseda o tom, jak se dělá kampaň a jak vypadá práce politika; se souhlasem ředitele, mimo předvolební období, s informováním rodičů, ideálně několik hostů z různých stran nebo host, který právě nekandiduje"
   ],
   "dif1": "—",
   "dif2": "Plakát a akce, jednoduché měření.",
@@ -193,6 +195,18 @@
    {
     "t": "JSNS: Kdo jiný?, projektový manuál pro mediální vzdělávání",
     "u": "https://www.jsns.cz/nove/projekty/kdo-jiny/kdo-jiny-projektovy-manual-pro-mv.pdf"
+   },
+   {
+    "t": "JSNS: Studentské volby 2025, sborník textů o volbách s lekcemi na konci (pro průvodce)",
+    "u": "https://www.jsns.cz/nove/projekty/studentske_volby/2025-poslanecka/sv_2025_prirucka_140x297_05_online.pdf"
+   },
+   {
+    "t": "AI Kurikulum: lekce Strojová analýza politické komunikace (pro 8.–9. ročník, jen předvedením na účtu průvodce)",
+    "u": "https://kurikulum.aidetem.cz/metodiky/digikomp/Digitalni-kompetence-AI_medialni-vychova-06_plan-lekce.pdf"
+   },
+   {
+    "t": "Zákony pro lidi: školský zákon 561/2004 Sb., § 32",
+    "u": "https://www.zakonyprolidi.cz/cs/2004-561"
    }
   ],
   "loni": "",
@@ -201,7 +215,7 @@
    "2. tr.: Připraví sdělení pro konkrétní cílovou skupinu a opře ho o věcné argumenty.",
    "3. tr.: Zvolí formu a kanál podle publika a vysvětlí, podle jakých signálů sítě obecně řadí příspěvky (reakce, sdílení, doba sledování)."
   ],
-  "pozn": "Plakáty a videa s dětmi jen se souhlasem se zveřejněním; na sítě jen přes účet školy (dítě do 15 let samo souhlas ke službám nedává)."
+  "pozn": "Plakáty a videa s dětmi jen se souhlasem se zveřejněním; na sítě jen přes účet školy (dítě do 15 let samo souhlas ke službám nedává). Školský zákon (§ 32) zakazuje ve škole činnost politických stran a jejich propagaci; dodržování hlídá ředitel školy. Kampaně všech stran rozebírat stejně, bez hodnocení, host nesmí agitovat ani rozdávat volební materiály."
  },
  {
   "id": 146,
@@ -314,7 +328,8 @@
   ],
   "vedlejsi": [
    "7.2.2.2 Využívám stávající pravidla k prosazování společenských změn",
-   "5.3.1.1 Umím mluvit"
+   "5.3.1.1 Umím mluvit",
+   "6.3.2.3 Kultivuji fyzický i digitální prostor a posiluji společenskou důvěru"
   ],
   "urovne": "2,3",
   "sezona": "—",
@@ -327,7 +342,10 @@
    "Prezentace návrhu zastupiteli nebo úředníkovi",
    "Vyhodnocení: co jsme se naučili o rozhodování ve městě",
    "Simulace zastupitelstva: děti projednají a odhlasují vymyšlený návrh podle jednacího řádu",
-   "Kdo o čem v Praze rozhoduje: škola, městská část, magistrát, stát (třídění příkladů)"
+   "Kdo o čem v Praze rozhoduje: škola, městská část, magistrát, stát (třídění příkladů)",
+   "Kluci z Prahy (Janek Rubeš a Honza Mikulka): videa o tom, co v Praze nefunguje a jak se to dá změnit; rozbor jednoho videa – v čem je problém, kdo za něj odpovídá a co se pak stalo. Videa vybírá průvodce předem (bývají v nich vulgarismy a konfrontace); probereme i to, že autoři natáčejí lidi bez jejich souhlasu – to nenapodobujeme",
+   "Město pro lidi: ukázky z filmu The Human Scale o architektovi Janu Gehlovi a počítání lidí na ulici jeho metodou (kolik jich jde, sedí, stojí, kolik místa zabírají auta); jen čárkovací arch, kolemjdoucí nefotíme ani netočíme, stanoviště mimo vozovku a s dospělým",
+   "Vizuální smog a kdo o něm rozhoduje: pravidla Kultivované Prahy pro reklamy a cedule. Kdo se stará o pořádek, osvětlení a zeleň: pražští zastupitelé v únoru 2026 schválili zřízení ombudsmana pro veřejný prostor"
   ],
   "dif1": "—",
   "dif2": "Návštěva radnice, výběr návrhu, jednoduchá petice ve škole.",
@@ -336,10 +354,26 @@
    {
     "t": "Nápady pro Šestku: participativní rozpočet Prahy 6",
     "u": "https://www.napadprosestku.cz/"
+   },
+   {
+    "t": "Kluci z Prahy: YouTube kanál Janka Rubeše a Honzy Mikulky (vybrat videa předem)",
+    "u": "https://www.youtube.com/@KluciZPrahy"
+   },
+   {
+    "t": "The Human Scale (2012): dokument o Janu Gehlovi a městech pro lidi – stránka distributora, česká dostupnost neověřena (anglicky)",
+    "u": "https://bullfrogfilms.com/catalog/husc.html"
+   },
+   {
+    "t": "Manuál pro kultivovanou Prahu: pravidla proti vizuálnímu smogu",
+    "u": "https://kultivovana.praha.eu/"
+   },
+   {
+    "t": "ČT24: Praha zavede ombudsmana pro veřejný prostor",
+    "u": "https://ct24.ceskatelevize.cz/clanek/regiony/hlavni-mesto-praha/praha-zavede-ombudsmana-pro-verejny-prostor-rada-reagovala-na-petici-k-osvetleni-370288"
    }
   ],
   "loni": "",
-  "pozn": "Hlasovat v participativním rozpočtu mohou lidé od 15 let; děti návrh připraví a představí.",
+  "pozn": "Hlasovat v participativním rozpočtu mohou lidé od 15 let; děti návrh připraví a představí. Podávání podnětů na závady je v tématu Komu patří ulice? (29); tady jde o to, kdo o veřejném prostoru rozhoduje a jak ho ovlivnit.",
   "otazka": "Kde se rozhoduje o tom, co se děje kolem nás?",
   "pokrok": [
    "2. tr.: Zjistí, kdo o věci ve škole nebo v obci rozhoduje, a podle toho zvolí postup.",

@@ -436,3 +436,10 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - Opraveno: týdenní aktivity na dobu projektu (Otužování zůstává pětitýdenní), inspirace, soukromí a bezpečnost (22, 24, 33, 34, 35, 41, 53, 54, 42, 105, 117, 126, 131, 145), pokrok s oporou v aktivitách (17, 19, 27, 34, 45, 116, 131, 152, 153), formulace.
 - Nezávislá kontrola zapracována (prohozené balíčky 24/52, spaced repetition rozvržené na 4 dny, telefon na lavici jako otevřená otázka, IPCC, ČSÚ ceny potravin).
 - Otevřené: slabá inspirace u 10, 26, 45, 48; nabídka Kdo jiný? a NM ověřit pro 2026/27.
+
+## 2026.12.14-04: Doplnění 10, 26, 45, 48 podle Matěje
+- 10 Autoportrét: zrcadlové já (Cooley) i s omezeními, nálepky na vymyšlených postavách, „co nás utváří“ (soukromě).
+- 26 Kabinet kuriozit: zdroje podle volby dětí; Kunstkomora Rudolfa II., viktoriánská sběratelská horečka (pteridomanie), vlastní „vánoční přednáška“ po vzoru Royal Institution (Royal Institution není učená společnost – jde o popularizaci vědy).
+- 45 Kampaň: kampaně z komunálních voleb 2026 (3. trojročí, pevné pravidlo výběru, strany nehodnotíme), host z politiky podle § 32 školského zákona.
+- 48 Kde se rozhoduje: Kluci z Prahy (výběr videí předem), The Human Scale a počítání lidí podle Gehla, Kultivovaná Praha, ombudsman pro veřejný prostor (zřízení schváleno 2/2026).
+- Nezávislá kontrola zapracována.

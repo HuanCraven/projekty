@@ -405,20 +405,24 @@
    "3.3.2.2 Přijímám sebe sama",
    "3.3.2.3 Buduji sebedůvěru",
    "3.2.1.3 Vyjadřuji, co se ve mně děje",
-   "1.1.2.9 Učím se skrze umění"
+   "1.1.2.9 Učím se skrze umění",
+   "5.1.1.2 Pohybuji se v sociálních rolích"
   ],
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "P Fotografie, Obraz světa ve fotografii",
-  "anotace": "Kdo jsem? Jak se vidím já a jak mě vidí ostatní? Budeme tvořit autoportréty kresbou, fotografií, koláží i textem a skládat obraz o sobě, bez srovnávání s ostatními. Na konci je vystavíme.",
+  "anotace": "Kdo jsem? Jak se vidím já a jak mě vidí ostatní? Budeme tvořit autoportréty kresbou, fotografií, koláží i textem a skládat obraz o sobě, bez srovnávání s ostatními. Na konci je vystavíme. Zjistíme také, jak se obraz o sobě tvoří: proč se často vidíme tak, jak si myslíme, že nás vidí ostatní, a co s tím můžeme dělat.",
   "aktivity": [
-   "Dvojice portrétů: jak se vidím já a jak mě vidí kamarád; rozhovor o rozdílech",
+   "Dvojice portrétů: jak se vidím já a co na mně oceňuje kamarád (dvojici si dítě vybere samo); rozhovor o rozdílech",
    "Fotografický autoportrét: světlo, úhel, prostředí, co o mně fotka říká",
    "Koláž „kdo jsem“: zájmy, místa, lidé, věci, na kterých mi záleží",
    "Autoportrét v galerii: jak se zobrazovali umělci (návštěva galerie)",
    "Výstava autoportrétů s krátkým textem, který napíše autor (jen ve škole, fotky ne na web, každý souhlasí s vystavením)",
    "Autoportrét bez tváře: zátiší z věcí, které mě vystihují, nakreslené nebo nafocené",
-   "Já dřív a teď: porovnat vlastní kresbu nebo fotku z dřívějška s dneškem a popsat, co se změnilo a co zůstalo (nepovinné, dítě si samo vybere, co ukáže)"
+   "Já dřív a teď: porovnat vlastní kresbu nebo fotku z dřívějška s dneškem a popsat, co se změnilo a co zůstalo (nepovinné, dítě si samo vybere, co ukáže)",
+   "Zrcadlové já (2. a 3. trojročí): obraz o sobě si skládáme i z toho, jak si myslíme, že nás vidí druzí (sociolog Charles Cooley, 1902); zkoumáme na postavách z příběhů a filmů",
+   "Nálepky a očekávání (2. a 3. trojročí): jak nálepka („ten neposedný“, „ta šikovná“) mění chování i to, jak se člověk sám vidí; na vymyšlených postavách, ne na spolužácích; co s nálepkou, která mi nesedí",
+   "Co nás utváří: povaha, se kterou se rodíme, zkušenosti i lidé kolem; každý si pro sebe nakreslí „co mě formovalo“, kresbu si nechá nebo odnese domů a nevystavuje se"
   ],
   "dif1": "Kresba a koláž, co mám rád, co umím, jednoduché popisky.",
   "dif2": "Více technik, srovnání sebe a pohledu druhých, krátký text o sobě.",
@@ -427,15 +431,21 @@
    {
     "t": "SNG: metodický list Portrét a autoportrét ve výtvarném umění (slovensky, pro 2. stupeň)",
     "u": "https://webumenia.sk/storage/uploads/Edu.SNG/Metodicke%20listy/metodicky_list_SNG_portret.pdf"
+   },
+   {
+    "t": "Simply Psychology: Cooleyho zrcadlové já a výzkumy, které ho ověřovaly (anglicky)",
+    "u": "https://www.simplypsychology.org/charles-cooleys-looking-glass-self.html"
    }
   ],
   "loni": "",
   "otazka": "Kdo jsem a jak se vidím?",
   "pokrok": [
    "Popíše své silné stránky a zájmy bez srovnávání s ostatními.",
-   "3. tr.: Porovná, jak se vidí sám a jak ho vidí kamarád, a pojmenuje rozdíl."
+   "3. tr.: Porovná, jak se vidí sám a jak ho vidí kamarád, a pojmenuje rozdíl.",
+   "3. tr.: Vysvětlí, jak názory druhých ovlivňují obraz o sobě, a odliší domněnku („myslím si, že si o mně myslí…“) od toho, co druzí skutečně řekli."
   ],
-  "reflexe": "Text k autoportrétu: „Co o mně obraz říká a co neřekne.“ Sdílí jen to, co chce."
+  "reflexe": "Text k autoportrétu: „Co o mně obraz říká a co neřekne.“ Sdílí jen to, co chce.",
+  "pozn": "Zrcadlové já je jen část pravdy: s obrazem o sobě souvisí víc to, co si myslíme, že si o nás druzí myslí, než jejich skutečný názor – a ten odhad se se skutečností často rozchází, mimo jiné proto, že do druhých promítáme vlastní pohled na sebe. Roli hraje i vrozená povaha. Děti se navzájem nehodnotí: kamarád říká jen to, co na druhém oceňuje, s nálepkami se pracuje jen na vymyšlených postavách."
  },
  {
   "id": 111,
