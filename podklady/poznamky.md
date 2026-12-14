@@ -443,3 +443,4 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - 45 Kampaň: kampaně z komunálních voleb 2026 (3. trojročí, pevné pravidlo výběru, strany nehodnotíme), host z politiky podle § 32 školského zákona.
 - 48 Kde se rozhoduje: Kluci z Prahy (výběr videí předem), The Human Scale a počítání lidí podle Gehla, Kultivovaná Praha, ombudsman pro veřejný prostor (zřízení schváleno 2/2026).
 - Nezávislá kontrola zapracována.
+- 2026.12.14-05: 45 – host jako „kampaň jako řemeslo“ (volební manažer, grafik, marketér nebo politik o postupech, ne o programu) – pokyn Matěje.
