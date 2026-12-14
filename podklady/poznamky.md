@@ -415,3 +415,18 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 ## 2026.12.14-02: Téma 49 Ostrov
 - Matěj: školní pravidla pryč (dělá to školní parlament). Nově „Ostrov: pravidla, která si napíšeme“: simulace ostrova s denními krizemi, lovci kliček, dohoda pro skupinu sepsaná první den a platná do konce projektu, odměny a tresty a jejich účely, tonžští trosečníci × Pán much.
 - Nezávislá kontrola zapracována: dohoda hned první den, pravidla pro tresty (žádné kolektivní, žádná tabule hanby, děti netrestají děti, nic na konkrétní dítě, shoda místo přehlasování, SVP), krize jen přes fiktivní postavy, vystoupení z rolí, přesnější popis Deci 1999 a Cameron 2001, zdroj k účelům trestu (SEP), RVP CJS-CJS-002-ZV5-009 místo JJK-CJL-001-ZV5-004, vyřazen 5.3.1.2 a CEDU.
+
+## Pravidla pro úpravy témat (zobecněno z Matějových rozhodnutí, 14. 12. 2026)
+1. Děti se učí, nepracují pro školu (Dílna pro školu → Komu patří ulice?).
+2. Nekopírovat, co škola už dělá (parlament, jarmarky, kavárny) – simulace, jiné prostředí, nebo jen navázat.
+3. Téma pro všechny děti, jádro slíbené názvem zůstává (Tělo v proměně).
+4. Za zážitkem věda nebo obor (mozek, statistika, dějiny).
+5. Děti řídí: plán, průběžná kontrola, test, hodnocení podle kritérií předem.
+6. Kontakt se skutečným světem; simulace s přechodem naostro.
+7. 6–9 aktivit na 4 dny, 2+ ověřené inspirace.
+8. Po přepracování zkontrolovat název a hlavní otázku (rozhoduje Matěj).
+9. Formulace, které nejde číst doslova nebo jinak.
+10. Pokrok jako návrh.
+11. Věk vs. abstrakce – upozornit, navrhnout úrovně.
+12. Bezpečnost a soukromí dětí.
+13. Před nasazením nezávislá kontrola agentem.
