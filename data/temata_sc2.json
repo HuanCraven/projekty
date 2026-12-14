@@ -70,7 +70,7 @@
   "urovne": "2,3",
   "sezona": "—",
   "puvod": "K (Eliška), P Genetika, Chemie života",
-  "anotace": "Proč jsou živé organismy takové, jaké jsou? Proč máme oči, proč se bojíme, proč si jsou sourozenci podobní? Poznáme evoluci a dědičnost a zjistíme, jak k tomu vědci došli.",
+  "anotace": "Proč jsou živé organismy takové, jaké jsou? Proč mají ptáci tak různé zobáky a proč si jsou sourozenci podobní? Zahrajeme si na přírodní výběr – s barevnými „brouky“ a zobáky z kolíčků a lžic – a uvidíme evoluci na vlastní oči. Poznáme dědičnost a zjistíme, jak k tomu vědci došli.",
   "aktivity": [
    "Maskování: „ptáci“ sbírají barevné „brouky“ na různém podkladu",
    "Zobáky a potrava: hra na přírodní výběr s kolíčky, lžícemi a pinzetami; kdo nasbírá dost, má v dalším kole „mládě“ se stejným zobákem",
@@ -96,7 +96,7 @@
   "loni": "",
   "otazka": "Proč jsou živé organismy takové, jaké jsou?",
   "pokrok": [
-   "2. tr.: Na příkladu vysvětlí, proč víc potomků zanechají jedinci lépe přizpůsobení prostředí.",
+   "2. tr.: Na hře Maskování nebo Zobáky vysvětlí, proč víc potomků zanechají jedinci lépe přizpůsobení prostředí, a uvede znak, který se dědí.",
    "3. tr.: Vyjmenuje tři podmínky přírodního výběru (proměnlivost, dědičnost, rozdílné rozmnožování) a vysvětlí jimi výsledky her Maskování a Zobáky."
   ],
   "jadro": 4,
@@ -212,7 +212,7 @@
    "2. tr.: Porovná velikosti nebo vzdálenosti podle řádů (mocniny deseti) a umístí je na vlastní ose od nejmenšího po největší.",
    "3. tr.: Zorientuje se na své ose „mocnin deseti“ v řádech velikostí i času a vysvětlí, jak vědci měří to, co nevidí."
   ],
-  "jadro": 4,
+  "jadro": 5,
   "cislo_puvodni": 19
  },
  {
@@ -399,7 +399,7 @@
   "anotace": "Proč vedou hranice právě tudy a proč se státy přou o území, vodu nebo suroviny? Budeme zkoumat mapy a zjišťovat, jak hory, řeky a bohatství země ovlivňují moc států a životy lidí. Vyzkoušíme si i vyjednávání mezi státy.",
   "aktivity": [
    "Hranice na mapě: řeky, hory, suroviny",
-   "Hra na vyjednávání států o zdroji",
+   "Hra na vyjednávání států o zdroji: proč nad státy nestojí žádný rozhodčí",
    "Deset map: oblasti z knihy Tima Marshalla",
    "Jedna oblast do hloubky a dopad na obyčejné lidi",
    "Zprávy o konfliktu: kdo je zdrojem a jak poznat důvěryhodnou informaci",
@@ -579,7 +579,7 @@
    "Sbírka klamů: velikost, barva, pohyb, nemožné obrazce",
    "Klamy těla: teplá a studená voda, zkřížené prsty a kulička (Aristotelův klam)",
    "Proč klamy fungují: jak mozek doplňuje, co nevidí",
-   "Upravené fotky a videa",
+   "Upravené fotky a videa: jak se nenechat oklamat",
    "Výroba vlastního klamu a výstava s volbou klamu roku"
   ],
   "dif1": "Hra s klamy, výroba jednoduchého klamu (taumatrop, kreslený klam).",
@@ -599,7 +599,7 @@
   "otazka": "Proč vidíme, co tam není?",
   "pokrok": [
    "1. tr.: Předvede klam a řekne, co v něm vidí jinak, než to ve skutečnosti je.",
-   "2. tr.: Předvede klam a vysvětlí, jakou zkratkou si mozek ulehčuje práci."
+   "2. tr.: Předvede klam, vysvětlí, jakou zkratkou si mozek ulehčuje práci, a řekne, jak ověří, jestli ho oko neklame."
   ],
   "reflexe": "U výstavy klamů nechá diváky hádat a zapíše si, kolik se jich nechalo oklamat a čím to podle něj bylo.",
   "jadro": 5,
@@ -630,7 +630,7 @@
   "aktivity": [
    "Rozbor propagandy: plakáty, předměty, slogany (JSNS Bedny komunismu)",
    "Cenzorská dílna: přepsat zprávu propagandisticky a zpět",
-   "Propaganda dnes: kdo mluví, komu, jakou emoci vyvolává, co zamlčí",
+   "Propaganda dnes: kdo mluví, komu, jakou emoci vyvolává, co zamlčí a kdo rozhoduje o dosahu (redakce, algoritmus)",
    "Samizdatový sborník z vlastních komentářů a esejí",
    "Newspeak: jak slova zakrývají skutečnost",
    "Zakázané knihy a jak se šířily"
@@ -689,7 +689,7 @@
   "aktivity": [
    "Detektivní kufřík: kdo, odkud, proč, co chybí",
    "Fakt, názor, nebo reklama?",
-   "Upravená fotka: jak to poznat",
+   "Upravená fotka a vytržený citát: jak to poznat",
    "Vlastní noviny se zdroji",
    "Dvě pravdy a jedna lež",
    "Odkud je ten obrázek: zpětné vyhledávání",

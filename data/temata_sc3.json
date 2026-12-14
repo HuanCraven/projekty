@@ -193,7 +193,7 @@
   "urovne": "3",
   "sezona": "—",
   "puvod": "K (Eliška), P Programování mysli",
-  "anotace": "Jak naše mysl vnímá, čemu věnuje pozornost, jak si pamatuje a jak se učí? Vyzkoušíme si na sobě jednoduché psychologické pokusy, zjistíme, co mysli pomáhá (spánek, odpočinek, jídlo) a co jí škodí (únava, hlad, vyrušování), a navrhneme vlastní malý výzkum na spolužácích. Zjistíme, jak pracují psychologové a co se dá a nedá výzkumem dokázat.",
+  "anotace": "Čemu naše mysl věnuje pozornost, jak si pamatuje a jak se učí? Vyzkoušíme si na sobě jednoduché psychologické pokusy, zjistíme, co mysli pomáhá (spánek, odpočinek, jídlo) a co jí škodí (únava, hlad, vyrušování), a navrhneme vlastní malý výzkum na spolužácích. Zjistíme, jak pracují psychologové a co se dá a nedá výzkumem dokázat.",
   "aktivity": [
    "Pokusy na sobě: pozornost, paměť, přepínání mezi úkoly",
    "Co mysli pomáhá a co škodí: spánek, hlad, únava, emoce (soukromý deník)",
@@ -312,6 +312,7 @@
    "Pozornost jako zboží: jak aplikace vydělávají a proč jsou zdarma",
    "Návrh férové appky na papíře, prezentace a debata",
    "Pokus: telefon na lavici, nebo v tašce? (výzkumy se v tom neshodují)",
+   "Moje strategie proti „ještě jednomu videu“: vybrat ji, během projektu zkoušet a na konci vyhodnotit",
    "Pozorování sebe: kolikrát sáhnu po mobilu a co tomu předchází",
    "Dopamin jednoduše: proč nás táhne „ještě jedno video“",
    "Data detox (DOX): aktivity z příručky o digitálním životě"
@@ -337,7 +338,7 @@
    "3. tr.: Vybere konkrétní strategii proti „ještě jednomu videu“, do konce projektu ji zkouší a pak ji vyhodnotí."
   ],
   "reflexe": "Před a po: během projektu sleduje, kolikrát sáhne po mobilu a co tomu předcházelo. Na konci porovná.",
-  "jadro": 4,
+  "jadro": 5,
   "cislo_puvodni": 7
  },
  {
@@ -501,7 +502,7 @@
   "pozn": "Dotazník VIA pro mládež je zdarma, ale dítě mladší 13 let (v EU 16 let) musí zaregistrovat dospělý a český překlad se teprve ověřuje. Jednodušší je pracovat s kartami silných stránek bez registrace.",
   "otazka": "Na čem mi opravdu záleží?",
   "pokrok": [
-   "2. tr.: Na aukci nebo na postavě z příběhu ukáže, jak se hodnoty projevují v chování; vlastní žebříček ukazovat nemusí.",
+   "2. tr.: Na hodnotové aukci ukáže, jak se hodnoty projevují v rozhodování; vlastní žebříček ukazovat nemusí.",
    "3. tr.: Na dilematu popíše napětí mezi dvěma hodnotami a vysvětlí, že je různí lidé řadí jinak; vlastní příklad uvede, jen když chce."
   ],
   "jadro": 4,
@@ -553,9 +554,9 @@
   "pozn": "Rozhovor nemusí být s prarodičem, stačí kterýkoli starší člověk nebo host. Ptát se na zvyky, ne na víru rodiny.",
   "otazka": "Jak lidé odpovídají na velké otázky a jak se to ukazuje na tom, co a jak slaví?",
   "pokrok": [
-   "1. tr.: Popíše jeden zvyk, který se o svátcích dělal dřív, a řekne, jestli se dělá i dnes.",
-   "2. tr.: Z rozhovoru a dalšího zdroje porovná, jak se svátek slavil dřív a dnes.",
-   "3. tr.: Porovná, jak na stejnou velkou otázku odpovídají dva mýty nebo náboženství."
+   "1. tr.: Řekne, jak by sám odpověděl na jednu velkou otázku, a vyslechne jinou odpověď.",
+   "2. tr.: Porovná, jak na stejnou velkou otázku odpovídají dva mýty nebo náboženství, a ukáže to na jednom svátku.",
+   "3. tr.: Vysvětlí, proč lidé hledají odpovědi na velké otázky v mýtech, víře i vědě, a jak se to projevuje v tom, co slaví."
   ],
   "jadro": 5,
   "cislo_puvodni": 12

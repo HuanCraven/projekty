@@ -26,8 +26,8 @@
    "Plán pouti: trasa, rozpočet, nocleh, role",
    "Rozpočet a jídelníček na cestu",
    "Příprava těla a výbavy",
+   "Deník poutníka: na čem mi záleží a co mi cesta dává",
    "Pouť jako samostatný výjezd",
-   "Deník poutníka",
    "Vyhodnocení: plán × skutečnost"
   ],
   "dif1": "—",
@@ -49,7 +49,7 @@
    "3. tr.: Sestaví plán s trasou, rozpočtem, rolemi a milníky a u varianty trasy posoudí, zda se vyplatí a jaká má rizika."
   ],
   "pozn": "Náklady by neměly nikoho vyřadit – je dobré se předem domluvit se školou, jak podpořit rodiny. Projektové dny jsou příprava, pouť je samostatný výjezd.",
-  "jadro": 4,
+  "jadro": 5,
   "cislo_puvodni": 42
  },
  {
@@ -128,12 +128,11 @@
   "puvod": "N",
   "anotace": "Co by se ve škole dalo zlepšit? Dotazníkem a procházkou najdeme, co chybí nebo nefunguje, a vymyslíme nápady. S vedením a školníkem zjistíme, kolik by stály a kdo musí souhlasit, nápad vyzkoušíme v malém, uspořádáme kampaň a hlasování a vítězný nápad opravdu uskutečníme, pokud to vedení a rozpočet dovolí. Na konci zhodnotíme, co se povedlo a co bychom dělali jinak.",
   "aktivity": [
-   "Hledání příležitostí: co ve škole chybí nebo nefunguje",
+   "Hledání příležitostí: dotazník mezi spolužáky a procházka školou – co chybí nebo nefunguje",
    "Návrhy s rozpočtem a rozhovor s vedením a školníkem",
    "Vyzkoušet nápad v malém",
    "Kampaň a hlasování",
-   "Realizace vítězného návrhu, pokud to vedení a rozpočet dovolí",
-   "Vyhodnocení: co se povedlo a co bychom dělali jinak"
+   "Realizace vítězného návrhu, pokud to vedení a rozpočet dovolí, a vyhodnocení"
   ],
   "dif1": "Malé zlepšení třídy nebo chodby, hlasování nad obrázky.",
   "dif2": "Návrhy s jednoduchým rozpočtem, hlasování, realizace.",
@@ -154,7 +153,7 @@
   "pokrok": [
    "1. tr.: Najde a popíše jednoduchý problém ve škole a s pomocí rozliší, co může ovlivnit.",
    "2. tr.: Zjistí od spolužáků, co potřebují, a pojmenuje, čeho chce dosáhnout.",
-   "3. tr.: Při zjišťování potřeb počítá se zkreslením odpovědí a vybere příležitost podle svých silných stránek."
+   "3. tr.: Při zjišťování potřeb počítá se zkreslením odpovědí a vybere příležitost, kterou tým opravdu zvládne."
   ],
   "jadro": 5,
   "cislo_puvodni": 44
@@ -214,7 +213,7 @@
   "otazka": "Co lidi opravdu přesvědčí?",
   "pokrok": [
    "2. tr.: Připraví sdělení pro konkrétní cílovou skupinu a opře ho o věcné argumenty.",
-   "3. tr.: Zvolí formu a kanál podle publika a vysvětlí, podle jakých signálů sítě obecně řadí příspěvky (reakce, sdílení, doba sledování)."
+   "3. tr.: Zvolí formu a kanál podle publika a z testu dvou verzí vysvětlí, co zabralo a proč."
   ],
   "pozn": "Školský zákon (§ 32) zakazuje ve škole činnost a propagaci politických stran. Host neagituje ani nerozdává materiály, ideálně mimo předvolební období. Kampaň se probírá jako řemeslo – jak se dělá a proč funguje, ne koho volit.",
   "jadro": 4,
@@ -556,7 +555,7 @@
   "otazka": "Jakou čtvrť chceme za 30 let?",
   "pokrok": [
    "1. tr.: Změří krokováním kus dvora a nakreslí jednoduchý plánek.",
-   "2. tr.: Nakreslí plánek místa v měřítku a podle něj postaví model.",
+   "2. tr.: Nakreslí plánek místa v měřítku, postaví podle něj model a řekne, co by ve čtvrti za 30 let změnil a proč.",
    "3. tr.: Narýsuje půdorys v měřítku, přepočítá rozměry a vysvětlí, které hodnoty utvářely jeho návrh."
   ],
   "jadro": 5,
@@ -706,7 +705,7 @@
   "urovne": "3",
   "sezona": "—",
   "puvod": "K (Pavel; navazuje na nedokončený 32 z 1. pol.)",
-  "anotace": "Jak vzniká firma a jak poznat, jestli by si od tebe někdo něco opravdu koupil? Naučíme se ptát zákazníků tak, aby nám z ohleduplnosti nelhali, a spočítáme, kolik by výrobek stál, za kolik ho prodat a kolik kusů musíme prodat, aby se to vyplatilo. Nápad vyzkoušíme nanečisto na prvních zákaznících a setkáme se s podnikateli, kteří nám řeknou, co podnikání dává a co bere.",
+  "anotace": "Jak poznat, jestli by si od tebe někdo něco opravdu koupil? Naučíme se ptát zákazníků tak, aby nám z ohleduplnosti nelhali, a spočítáme, kolik by výrobek stál, za kolik ho prodat a kolik kusů musíme prodat, aby se to vyplatilo. Nápad vyzkoušíme nanečisto na prvních zákaznících a setkáme se s podnikateli, kteří nám řeknou, co podnikání dává a co bere.",
   "aktivity": [
    "Rozhovory se zákazníky podle knihy The Mom Test: ptát se na jejich život a minulost, ne na názor na náš nápad",
    "Kolik to stojí: náklady, cena, marže a bod zvratu v tabulce",

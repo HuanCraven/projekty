@@ -515,3 +515,8 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 ## 2026.12.14-18: nesoulady, Word a Excel 2. pololetí (Matěj)
 - Nesoulady název/anotace × jádro opraveny: 1 (anotace bez „pěti týdnů“), 15 název „Proč jsme takoví: evoluce a dědičnost“, 17 „Neviditelný svět: od atomu po buňku“ (těžiště mikrosvět), 28 klima v datech z Klementina (řada od 1775) v jádru, 40 anotace říká, že pouť je samostatný výjezd, 37 otázka spojuje práva u nás a ve světě. 10 ponecháno (otázka obě části spojuje).
 - Oprava mého omylu: Word a Excel z 9. 12. byly pro 1. pololetí a nebyly zastaralé. Pro 2. pololetí žádné nebyly – nově `build_docx_pol2.js` a `build_xlsx_pol2.py` (→ `vystupy/*_2pololeti.*`); pouštět po každé změně témat.
+
+## 2026.12.14-20: 2. obsahový audit (pravidlo 17) a soulad anotací a vodítek s jádrem
+- Audit (nezávislý agent, přísnější kalibrace než 1. kolo): plných 8 bodů 7, 12, 16, 20, 27, 39, 50; nejslabší 32 (2), 9, 33, 44 (3), 19, 45 (4); s 5 body 2, 11, 26, 31, 34, 40, 41, 42, 43.
+- Opraveno hned (pravidlo 14): anotace 4, 15, 52; vodítka 9, 10, 15, 24, 28, 37, 42, 43, 49; aktivity v jádru pro vodítka 6, 21, 25, 26, 30, 42; do jádra 17 (odhad měřítek) a 40 (deník poutníka); 33 náprava × poznámka; 36 duplicitní kód RVP.
+- Čeká na Matěje: slabá témata (32, 9, 33, 44, 19, 45 + doplnění 1, 8, 11), překryvy postupem (40/41/51; 27/28/38/42/48), opakované aktivity (dilemata 9/32/34, divadlo fórum 3/31, rozhovor se starším 10/22/35), „dvě témata v jednom“ (10, 28, 37), názvy 1 a 34.
