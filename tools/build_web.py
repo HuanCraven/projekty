@@ -3,7 +3,7 @@
 """Vygeneruje projekty.html – jednostránkový katalog témat s vloženými daty."""
 import json, re
 
-VERSION = "2026.12.14-18"  # při každém buildu zvyš (RRRR.MM.DD-NN)
+VERSION = "2026.12.14-19"  # při každém buildu zvyš (RRRR.MM.DD-NN)
 # Záložka Hlasování na živém webu. False = web je jen katalog k inspiraci
 # (Supabase projekt je od podzimu 2026 pozastavený; hlasování na 2. pololetí
 # se přestavuje na Google Tabulku). True = původní hlasování přes Supabase.
@@ -318,7 +318,7 @@ HTML = """<!DOCTYPE html>
   <div id="count"></div>
 </div>
 
-<main><div id="polNote" class="navrhnote" style="display:none"><b>Pracovní verze 2. pololetí</b> – projděte si hlavně svá témata, ale bude skvělé, když projdete všechna. Anotace jsou psané pro děti, poznámky pro průvodce jsou v detailu zvlášť. Balíčky SC3, SC6 a SC7 odpovídají webu <a href="https://cile.scio.cz/" target="_blank" rel="noopener">cile.scio.cz</a> (vydání 2026-11-23-2). SC2 je na webu zatím jen ve stavebních kamenech, balíčky SC2 jsou z verze „k připomínkám“.</div><div class="grid" id="grid"></div><div id="kamlist" style="display:none"></div>
+<main><div id="polNote" class="navrhnote" style="display:none"><b>Pracovní verze 2. pololetí</b> – projděte si hlavně svá témata, ale bude skvělé, když projdete všechna. Anotace jsou psané pro děti, poznámky pro průvodce jsou v detailu zvlášť. Ke stažení: <a href="vystupy/Katalog_projektovych_temat_2pololeti.docx">Word</a> · <a href="vystupy/Projektova_temata_2pololeti.xlsx">Excel</a>. Balíčky SC3, SC6 a SC7 odpovídají webu <a href="https://cile.scio.cz/" target="_blank" rel="noopener">cile.scio.cz</a> (vydání 2026-11-23-2). SC2 je na webu zatím jen ve stavebních kamenech, balíčky SC2 jsou z verze „k připomínkám“.</div><div class="grid" id="grid"></div><div id="kamlist" style="display:none"></div>
 <div id="navod" style="display:none">
   <h2>Jak se v katalogu vyznat</h2>
   <p class="lead">Katalog obsahuje __POCET__ projektových témat na 1. pololetí 2026/27
