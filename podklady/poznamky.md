@@ -461,3 +461,9 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 
 ## 2026.12.14-08: 54 – otevřeně o práci doma (Matěj)
 - Anotace říká, že projekt pokračuje i doma do slavnosti a organizátoři jsou na slavnosti celou dobu; vybrat si ho mají děti, které do toho chtějí jít.
+
+## 2026.12.14-09: oseknutí bezpečnostních podrobností (Matěj)
+- Rozhodnutí: samozřejmé bezpečnostní pokyny (alergeny, dozor, rukavice, souhlasy s fotkami, informování rodičů…) z katalogu pryč – je to odpovědnost školy a průvodci si to vyhodnotí sami. Ponechány jen skryté a neintuitivní věci (anonymita a rukopis, hra na diktaturu podle Třetí vlny, děti z nesvobodných zemí, dědičnost ne na rodičích, fotky z dřívějška, §32 školského zákona, sprejerství, podněty úřadu jsou veřejné).
+- Témata 1, 2, 3 mají složené aktivity rozdělené (7, 6, 8 aktivit).
+- Nezávislá kontrola: vrácené části u 38, 39, 6, 10; opravená gramatika u 46.
+- Pravidlo pro další úpravy: bezpečnost do katalogu jen tehdy, když by ji zkušený průvodce pravděpodobně přehlédl.

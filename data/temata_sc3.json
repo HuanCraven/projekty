@@ -19,12 +19,14 @@
   "anotace": "Zvládneš něco nepříjemného? Pět zimních týdnů si budeme ověřovat, že to jde, když na to jdeme postupně a každý den. Nejde o to, kdo vydrží víc. Chceme se naučit něco vydržet a udělat si z toho zvyk. Začneme vzduchem a sprchou. Ledová voda přijde až na konci, a jen s někým, kdo otužování rozumí.",
   "aktivity": [
    "Otužovací deník: každý den zapsat, co jsem dělal, jak dlouho a jak mi bylo předtím a potom (škála smajlíků nebo čísla)",
-   "Postupný plán: vzduchové koupele, studená voda na ruce a nohy, sprcha a nakonec dobrovolně venkovní voda s otužilkyní nebo otužilcem",
-   "Co se děje v těle, když je zima: třes, husí kůže a proč nás zahřeje pohyb. Děti samy sepíšou bezpečnostní pravidla a pověsí je",
+   "Postupný plán: vzduchové koupele, studená voda na ruce a nohy, sprcha",
+   "Na závěr postupu venkovní voda s otužilkyní nebo otužilcem, dobrovolně",
+   "Co se děje v těle, když je zima: třes, husí kůže a proč nás zahřeje pohyb",
+   "Bezpečnostní pravidla otužování: děti je samy sepíšou a pověsí",
    "Návyk místo výkonu: každý si vybere malý denní úkol (chůze naboso po sněhu, studená voda na obličej) a sleduje, jak dlouho vydrží",
    "Závěrečná výzva a ohlédnutí: co mi pomáhalo, když se mi nechtělo, a jak to použiju i jinde (učení, ranní vstávání)"
   ],
-  "dif1": "Hravé zkoušky chladu v krátkých dávkách, deník obrázky nebo smajlíky, hodně pohybu a společné rituály. Bezpečnost hlídá dospělý, děti se učí poznat, kdy je toho dost.",
+  "dif1": "Hravé zkoušky chladu v krátkých dávkách, deník obrázky nebo smajlíky, hodně pohybu a společné rituály. Děti se učí poznat, kdy je toho dost.",
   "dif2": "—",
   "dif3": "—",
   "inspirace": [
@@ -69,7 +71,8 @@
    "Návštěva s programem pro školy, např. v Bílkově vile v Praze 6 (kreslení mezi sochami, „živé sochy“)",
    "Živé obrazy: skupina obraz zahraje jako zastavený okamžik, ostatní hádají, co se děje a co postavy cítí",
    "Galerie emocí: děti přinesou obrázek nebo fotografii, která v nich vyvolává radost, smutek nebo klid, a vysvětlí proč",
-   "Malá výstava ve škole s popisky od dětí a s provázením pro rodiče nebo mladší"
+   "Malá výstava ve škole s popisky od dětí",
+   "Provázení výstavou pro rodiče nebo mladší: děti si připraví, co o vybraných dílech řeknou"
   ],
   "dif1": "Krátké návštěvy (do hodiny), hravé dívání (najdi na obraze, co je modré a kdo je smutný), tvorba rukama.",
   "dif2": "Rozhovor nad dílem v kruhu, vlastní popisky a provázení, srovnání dvou děl na stejné téma.",
@@ -121,10 +124,13 @@
   "anotace": "Budeme hrát divadlo o sobě. Z toho, co jsme sami zažili, vytvoříme krátké scény a zkusíme své pocity ukázat tělem, hlasem a obrazem. Vyzkoušíme si divadlo, do kterého mohou diváci vstoupit a změnit, jak scéna skončí. Po každé zkoušce se zastavíme u toho, co jsme v roli prožívali, a na konci zahrajeme představení pro školu.",
   "aktivity": [
    "Herecké rozcvičky: práce s tělem, hlasem a prostorem, improvizace na jednoduché zadání",
-   "Od zážitku ke scéně: krátký text o tom, co jsem zažil, převedeme do dialogu nebo pohybu. Divadlo fórum, do kterého vstupují diváci",
+   "Od zážitku ke scéně: krátký text o tom, co jsem zažil, převedeme do dialogu nebo pohybu",
+   "Divadlo fórum: scéna, do které vstupují diváci a zkoušejí ji změnit",
    "Vstup do role a vystoupení z ní: na začátku zkoušky si „obléknu“ postavu, na konci ji setřesu z těla, řeknu své jméno a jednu věc, která patří mně, ne postavě",
-   "Herecký deník a postava na zdi: po zkoušce si zapíšu, co jsem v roli prožíval a v čem je mi postava podobná a v čem ne. Do obrysu postavy píšeme, co cítí uvnitř a co o ní říkají ostatní",
-   "Dopis postavě a odpověď v roli. Kruh po představení: zvlášť o tom, co jsem prožíval, a zvlášť o tom, jak se nám hrálo. Potom rozhovor s diváky"
+   "Herecký deník: po zkoušce si zapíšu, co jsem v roli prožíval a v čem je mi postava podobná a v čem ne",
+   "Postava na zdi: do obrysu postavy píšeme, co cítí uvnitř a co o ní říkají ostatní",
+   "Dopis postavě a odpověď v roli",
+   "Představení a kruh po něm: zvlášť o tom, co jsem prožíval, a zvlášť o tom, jak se nám hrálo; potom rozhovor s diváky"
   ],
   "dif1": "—",
   "dif2": "—",
@@ -210,7 +216,7 @@
    }
   ],
   "loni": "",
-  "pozn": "Odlišuje se od tématu Mozek z 1. pololetí, které bylo o učení. Kognitivní zkreslení a manipulace patří do tématu 16 Mozek nás klame. Výzkum na spolužácích: anonymní, se souhlasem, bez otázek na zdraví a rodinu, data zůstávají ve třídě.",
+  "pozn": "Odlišuje se od tématu Mozek z 1. pololetí, které bylo o učení. Kognitivní zkreslení a manipulace patří do tématu 16 Mozek nás klame.",
   "otazka": "Jak naše mysl vnímá, pamatuje si a učí se?",
   "pokrok": [
    "Na vlastním pokusu vysvětlí, jak funguje pozornost nebo paměť a co ji ovlivňuje (spánek, únava, rušení).",
@@ -243,8 +249,8 @@
    "Slovník emocí: rozšiřujeme slova pro to, co cítíme (naštvaný × zklamaný × uražený)",
    "Strategie: dech, pohyb, odchod do klidového koutku, rozhovor. Každý je vyzkouší a zhodnotí",
    "Karty strategií pro třídu a jejich představení mladším nebo rodičům",
-   "Vlastní výzkum ve třídě: děti vyberou otázku (např. Kdy se ve škole cítíme nejlépe? Co nám pomáhá, když jsme naštvaní?) a sestaví krátký dotazník se zaškrtávacími odpověďmi, který se odevzdává do schránky (bez jmen, bez otázek na konkrétní spolužáky a průvodce, každá odpověď nepovinná)",
-   "Emoční teploměr: děti během projektu třikrát denně anonymně nalepí lísteček na škálu 1–5 (tak, aby nebylo vidět, kdo kam lepí); z dat vznikne graf průběhu dne a hledáme, kdy je ve třídě nejvíc napětí a proč",
+   "Vlastní výzkum ve třídě: děti vyberou otázku (např. Kdy se ve škole cítíme nejlépe? Co nám pomáhá, když jsme naštvaní?) a sestaví krátký dotazník se zaškrtávacími odpověďmi, který se odevzdává do schránky (bez otázek na konkrétní lidi, aby se z něj nestal anonymní kanál pro ubližování)",
+   "Emoční teploměr: děti během projektu třikrát denně anonymně nalepí lísteček na škálu 1–5; z dat vznikne graf průběhu dne a hledáme, kdy je ve třídě nejvíc napětí a proč",
    "Zpracování dat: tabulka četností a sloupcový graf (v 1. trojročí obrázkový graf), ve 3. trojročí i průměr a medián; co data říkají a co z nich vyvodit nejde (malý vzorek, souvislost není příčina)",
    "Srovnání s velkým výzkumem: co o pocitech českých školáků zjistila studie HBSC (např. kolik dětí se těší do školy) a v čem se naše data liší; HBSC se ptá dětí od 11 let, takže srovnání sedí hlavně pro starší (2. a 3. trojročí)",
    "Výsledky pro školu: plakát s grafy a jedním návrhem, co by pomohlo, předaný vedení nebo školnímu parlamentu"
@@ -279,7 +285,7 @@
    "2. a 3. tr.: Z vlastních dat sestaví graf a popíše, co z něj plyne a co z něj vyvodit nejde."
   ],
   "reflexe": "Deník emocí s otázkou na konci projektu: „Která strategie mi pomohla a kdy?“ Deník si dítě nechává pro sebe a sdílí jen to, co chce.",
-  "pozn": "Výzkum je anonymní: žádná jména, ručně psané odpovědi jen zaškrtávací (rukopis by prozradil autora), elektronický formulář bez přihlášení a bez sběru e-mailů, žádné otázky na rodinu, zdraví ani konkrétní lidi. Data zůstávají ve třídě; ven jde jen souhrn v grafu. Dotazník vyplňuje vlastní třída, sběr v jiných třídách jen po domluvě s jejich průvodci. Když z anonymních odpovědí vyplyne, že je někomu zle, průvodce to obecně otevře v kruhu a připomene, na koho se obrátit."
+  "pozn": "Anonymita se snadno prolomí nechtěně, proto: ručně psané odpovědi jen zaškrtávací (rukopis by prozradil autora), elektronický formulář bez přihlášení a bez sběru e-mailů. Když z anonymních odpovědí vyplyne, že je někomu zle, průvodce to obecně otevře v kruhu a připomene, na koho se obrátit."
  },
  {
   "id": 107,
@@ -417,9 +423,9 @@
    "Fotografický autoportrét: světlo, úhel, prostředí, co o mně fotka říká",
    "Koláž „kdo jsem“: zájmy, místa, lidé, věci, na kterých mi záleží",
    "Autoportrét v galerii: jak se zobrazovali umělci (návštěva galerie)",
-   "Výstava autoportrétů s krátkým textem, který napíše autor (jen ve škole, fotky ne na web, každý souhlasí s vystavením)",
+   "Výstava autoportrétů s krátkým textem, který napíše autor",
    "Autoportrét bez tváře: zátiší z věcí, které mě vystihují, nakreslené nebo nafocené",
-   "Já dřív a teď: porovnat vlastní kresbu nebo fotku z dřívějška s dneškem a popsat, co se změnilo a co zůstalo (nepovinné, dítě si samo vybere, co ukáže)",
+   "Já dřív a teď: porovnat vlastní kresbu nebo fotku z dřívějška s dneškem a popsat, co se změnilo a co zůstalo (nepovinné, ne každé dítě má fotky z dřívějška)",
    "Zrcadlové já (2. a 3. trojročí): obraz o sobě si skládáme i z toho, jak si myslíme, že nás vidí druzí (sociolog Charles Cooley, 1902); zkoumáme na postavách z příběhů a filmů",
    "Nálepky a očekávání (2. a 3. trojročí): jak nálepka („ten neposedný“, „ta šikovná“) mění chování i to, jak se člověk sám vidí; na vymyšlených postavách, ne na spolužácích; co s nálepkou, která mi nesedí",
    "Co nás utváří: povaha, se kterou se rodíme, zkušenosti i lidé kolem; každý si pro sebe nakreslí „co mě formovalo“, kresbu si nechá nebo odnese domů a nevystavuje se"
@@ -445,7 +451,7 @@
    "3. tr.: Vysvětlí, jak názory druhých ovlivňují obraz o sobě, a odliší domněnku („myslím si, že si o mně myslí…“) od toho, co druzí skutečně řekli."
   ],
   "reflexe": "Text k autoportrétu: „Co o mně obraz říká a co neřekne.“ Sdílí jen to, co chce.",
-  "pozn": "Zrcadlové já je jen část pravdy: s obrazem o sobě souvisí víc to, co si myslíme, že si o nás druzí myslí, než jejich skutečný názor – a ten odhad se se skutečností často rozchází, mimo jiné proto, že do druhých promítáme vlastní pohled na sebe. Roli hraje i vrozená povaha. Děti se navzájem nehodnotí: kamarád říká jen to, co na druhém oceňuje, s nálepkami se pracuje jen na vymyšlených postavách."
+  "pozn": "Zrcadlové já je jen část pravdy: s obrazem o sobě souvisí víc to, co si myslíme, že si o nás druzí myslí, než jejich skutečný názor – a ten odhad se se skutečností často rozchází, mimo jiné proto, že do druhých promítáme vlastní pohled na sebe. Roli hraje i vrozená povaha. S nálepkami se pracuje jen na vymyšlených postavách."
  },
  {
   "id": 111,
@@ -523,7 +529,7 @@
    "Svátky a rituály: proč je lidé slaví a co pro ně znamenají",
    "Kruh velkých otázek: děti formulují vlastní otázku a společně o ní přemýšlejí",
    "Jak se slavilo dřív: Vánoce, masopust, Velikonoce nebo posvícení v době našich prababiček (Národopisné muzeum, cyklus programů Poznej své kořeny)",
-   "Rozhovor se starším člověkem (prarodič, soused, host): jaké zvyky měl o svátcích v dětství a co se změnilo; zápis (bez nahrávání) a porovnání s dneškem, ve 2. trojročí porovnání aspoň dvou zdrojů",
+   "Rozhovor se starším člověkem (prarodič, soused, host): jaké zvyky měl o svátcích v dětství a co se změnilo; zápis a porovnání s dneškem, ve 2. trojročí porovnání aspoň dvou zdrojů",
    "Časová osa jednoho svátku: které zvyky jsou starší a které přibyly později, a jak to víme; prameny: obrázky, kalendáře, pranostiky, staré fotografie",
    "Svátky v různých dobách: jak se slavilo za první republiky a za komunismu (např. Děda Mráz místo Ježíška, který se v rodinách neujal; 1. máj od dělnické oslavy k povinnému průvodu) a proč režimy svátky měnily (pro 3. trojročí)"
   ],
@@ -541,7 +547,7 @@
    }
   ],
   "loni": "",
-  "pozn": "Nabídku programů v místech různých náboženství je potřeba ověřit. Výprav je víc, než se do čtyř dnů vejde: vybrat 1–2. Rozhovor nemusí být s prarodičem: ne každé dítě ho má nebo s ním může mluvit, stačí kterýkoli starší člověk nebo host. Ptát se na zvyky, ne na víru rodiny; dítě nemusí o své rodině sdílet nic. Rozhovor se zapisuje, nenahrává a nezveřejňuje, dotazovaný s ním souhlasí.",
+  "pozn": "Nabídku programů v místech různých náboženství je potřeba ověřit. Výprav je víc, než se do čtyř dnů vejde: vybrat 1–2. Rozhovor nemusí být s prarodičem: ne každé dítě ho má nebo s ním může mluvit, stačí kterýkoli starší člověk nebo host. Ptát se na zvyky, ne na víru rodiny.",
   "otazka": "Jak lidé odpovídají na velké otázky a jak se to ukazuje na tom, co a jak slaví?",
   "pokrok": [
    "Porovná, jak na stejnou otázku odpovídají dva mýty nebo náboženství.",
@@ -580,7 +586,7 @@
    "Jak se dívat na nepovedený den: smutek a zlost jsou v pořádku, a když chceme, hledáme i to, co se přesto povedlo",
    "Společná akce radosti pro školu (překvapení, vzkazy, hudba o přestávce)",
    "Dopis vděčnosti: napíšu někomu, komu chci poděkovat, a předám mu ho osobně",
-   "Co dělá radost tělu: pohyb, pobyt venku, spánek. Malé pozorování na sobě a záznam nálady (spánek neměníme, jen si ho zapíšeme)",
+   "Co dělá radost tělu: pohyb, pobyt venku, spánek. Malé pozorování na sobě a záznam nálady",
    "Pokus „pro mě, nebo pro druhého“: jednou si drobnost nechám, jednou ji daruji a pokaždé si zapíšu náladu. Pak porovnáme s výzkumem, ve kterém se batolata víc radovala z dávání než z dostávání",
    "Tajný kamarád: po dobu projektu potajmu dělám radost jednomu spolužákovi a na konci se prozradíme",
    "Dárek z toho, co umím: písnička, kresba, oprava nebo výpomoc pro někoho konkrétního",
@@ -612,7 +618,7 @@
    }
   ],
   "loni": "",
-  "pozn": "Deník tří dobrých věcí vychází ze cvičení Seligmana a kol. (2005). Replikace ukázala, že štěstí podobně zvedá i obyčejné vzpomínání na dobré věci a že účinek na depresi je skromnější, než se původně uvádělo. Je to příjemný zvyk, ne terapie. Deník je soukromý, nahlas se čte jen to, co dítě chce sdílet. Pokus s dáváním je dobrovolný a výsledek „mně víc radosti udělalo nechat si to“ je v pořádku. U pamlsků pozor na alergie, lze použít samolepky nebo drobnosti. Ve výzkumu dávala batolata (20 dětí) pamlsky loutce a jejich radost hodnotili dospělí z videa. Náš pokus je ukázka, ne opakování výzkumu. U dospělých replikace účinek dávání potvrzují, ale bývá menší (Aknin a kol. 2020). Tajný kamarád: dvojice losuje nebo určí průvodce tak, aby každé dítě někoho mělo; radost bez peněz a kupovaných dárků a bez vtípků na účet druhého; průvodce sleduje, aby nikdo nezůstal bez radosti. Jarmark nebo kavárna: odsouhlasí vedení školy; s horkou vodou pracuje dospělý; u jídla označit alergeny; peníze vybírají děti pod dohledem; organizaci vybírají z předem prověřeného výběru; kupujícím říct, komu výtěžek půjde; osobní předání domluvit s organizací a rodiči. Lze napojit na jarmarky a kavárny, které škola už dělá.",
+  "pozn": "Deník tří dobrých věcí vychází ze cvičení Seligmana a kol. (2005). Replikace ukázala, že štěstí podobně zvedá i obyčejné vzpomínání na dobré věci a že účinek na depresi je skromnější, než se původně uvádělo. Je to příjemný zvyk, ne terapie. Pokus s dáváním je dobrovolný a výsledek „mně víc radosti udělalo nechat si to“ je v pořádku. Ve výzkumu dávala batolata (20 dětí) pamlsky loutce a jejich radost hodnotili dospělí z videa. Náš pokus je ukázka, ne opakování výzkumu. U dospělých replikace účinek dávání potvrzují, ale bývá menší (Aknin a kol. 2020). Tajný kamarád: dvojice určí průvodce tak, aby každé dítě někoho mělo a nikdo nezůstal bez radosti. Lze napojit na jarmarky a kavárny, které škola už dělá.",
   "otazka": "Co mi dělá radost a proč radost přináší i dávání?",
   "pokrok": [
    "1. tr.: Vyjmenuje víc věcí, které mu dělají radost, a s podporou si na jednu najde čas.",
@@ -646,15 +652,15 @@
    "Jak funguje menstruační cyklus: hormony, vajíčko, děloha, menstruace a proč to souvisí se schopností mít jednou děti; správné názvy pohlavních orgánů. Co mu předchází: růst prsou, ochlupení, výtok, růstový skok. Cyklus si děti sestaví jako model (kolo nebo kalendář) na vymyšleném příkladu. Výklad počítá s tím, že některé holky už menstruují",
    "Jak se cyklus prožívá: bolest, únava, nálady, stud – na vymyšlené postavě nebo situaci. Co pomáhá a co může udělat spolužák nebo kamarád (nekomentovat, nevtipkovat, půjčit vložku nebo mikinu, doprovodit k průvodci). V tomto bloku mají hlavní roli kluci",
    "Menstruační potřeby v praxi (pro všechny, kluci mají vědět, co spolužačce nabídnout a kde jsou potřeby ve škole): vložky, menstruační kalhotky, tampony a kalíšky – jen princip, bez nácviku. Vložky jsou běžný začátek a výběr je na každé; u tamponů nejnižší savost a výměna po 4–8 hodinách. Pokus s nasákavostí na obarvené vodě (nové výrobky; voda není menstruační krev, takže jde jen o srovnání; u kalíšku se měří objem) a výpočet, kolik stojí a kolik odpadu vznikne za rok, výsledek zakreslí do grafu",
-   "Dospívání kluků (kratší blok): hormony, mutace hlasu, ochlupení, erekce a noční výrony (poluce); i tady platí nekomentovat a nevtipkovat. Srovnání s holkami podle růstových grafů WHO: kdo začíná dospívat dřív a proč jsou holky kolem 11 let v průměru o kousek vyšší. Pracujeme jen s grafy, nikdy s výškou či váhou dětí ze třídy",
+   "Dospívání kluků (kratší blok): hormony, mutace hlasu, ochlupení, erekce a noční výrony (poluce). Srovnání s holkami podle růstových grafů WHO: kdo začíná dospívat dřív a proč jsou holky kolem 11 let v průměru o kousek vyšší. Pracujeme jen s grafy, ne s výškou či váhou dětí ze třídy",
    "Péče o sebe: hygiena po sportu a během menstruace, deodorant, pleť, spánek; skupiny naplánují den, na který se tělu dobře přizpůsobit (tělocvik, výlet), a připraví krátký „návod pro mladší“",
    "Host: lékařka/lékař nebo porodní asistentka, ideálně žena i muž. Otázky jim děti napíšou předem a anonymně",
-   "Na co by se kluci chtěli zeptat holek a naopak: skupiny anonymně sepíšou otázky, průvodce je předem projde, vytřídí posměšné a osobní a odpoví na ně",
-   "Průzkum ve škole: jak škola zajišťuje menstruační potřeby na toaletách (povinnost podle vyhlášky) a co dalšího by holkám i klukům pomohlo (soukromí, sprchy, koš na toaletách); děti připraví návrh zlepšení pro vedení školy. Žádné otázky na vlastní tělo nebo menstruaci, dívčí toalety mapují holky nebo průvodkyně",
+   "Na co by se kluci chtěli zeptat holek a naopak: skupiny anonymně sepíšou otázky, průvodce je předem projde a odpoví na ně",
+   "Průzkum ve škole: jak škola zajišťuje menstruační potřeby na toaletách (povinnost podle vyhlášky) a co dalšího by holkám i klukům pomohlo (soukromí, sprchy, koš na toaletách); děti připraví návrh zlepšení pro vedení školy",
    "Moje tělo je v pořádku: dospívání jako jedna z etap života, těla se liší a dospívají různě rychle, ideály ze sítí tlačí na holky i kluky; moje hranice a na koho se obrátit, když mě něco trápí"
   ],
   "dif1": "—",
-  "dif2": "Rozhodnout, zda budou skupiny smíšené, nebo oddělené; osvědčuje se společný výklad a zvlášť čas na otázky. Pokud to jde, ať projekt vede průvodce i průvodkyně. Věcný jazyk, prostor pro anonymní otázky (anonymní lístky píšou všichni, případně je průvodce přepíše, aby nešlo poznat písmo), nikdy se neptat, kdo už menstruuje; spolupráce s rodiči (informovat je předem).",
+  "dif2": "Rozhodnout, zda budou skupiny smíšené, nebo oddělené; osvědčuje se společný výklad a zvlášť čas na otázky. Pokud to jde, ať projekt vede průvodce i průvodkyně. Anonymní lístky píšou všichni, případně je průvodce přepíše, aby nešlo poznat písmo; nikdy se neptat, kdo už menstruuje.",
   "dif3": "—",
   "inspirace": [
    {
@@ -699,7 +705,7 @@
    }
   ],
   "loni": "",
-  "pozn": "Jádrem tématu je menstruační cyklus, kluci se v něm mají vyznat a vědět, jak se chovat; jejich vlastní dospívání má kratší blok. Od 1. 1. 2026 musí mít školní toalety, které užívají žákyně starší 9 let, menstruační potřeby; děti můžou zmapovat, jak to funguje u nás. Odkazy v inspiraci jsou podklady pro průvodce, ne pro děti (obsahují i témata pro starší). Rodiče informovat předem.",
+  "pozn": "Jádrem tématu je menstruační cyklus, kluci se v něm mají vyznat a vědět, jak se chovat; jejich vlastní dospívání má kratší blok. Od 1. 1. 2026 musí mít školní toalety, které užívají žákyně starší 9 let, menstruační potřeby; děti můžou zmapovat, jak to funguje u nás. Odkazy v inspiraci jsou podklady pro průvodce, ne pro děti (obsahují i témata pro starší).",
   "otazka": "Co se děje v těle během menstruačního cyklu a proč by tomu měli rozumět holky i kluci?",
   "pokrok": [
    "2. tr.: Popíše, co se děje během menstruačního cyklu a jak souvisí se schopností mít jednou děti; vyjmenuje hlavní změny dospívání u holek i kluků.",

@@ -19,12 +19,12 @@
   "puvod": "K (Patrik)",
   "anotace": "Prostor kolem nás patří všem – ale kdo se o něj stará? Zmapujeme okolí školy: co je rozbité, zanedbané nebo by mohlo být lepší. Zjistíme, kdo za co odpovídá, nahlásíme závady úřadu a budeme sledovat, co se stane. Naplánujeme vlastní malou úpravu se souhlasem vlastníka, uděláme ji a zamyslíme se, co z toho vydrží. Možná uspořádáme i opravnu pro sousedy.",
   "aktivity": [
-   "Procházka a mapa okolí školy: co je rozbité, špinavé nebo zanedbané a co je naopak hezké; fotky míst (bez lidí) a značky do mapy",
+   "Procházka a mapa okolí školy: co je rozbité, špinavé nebo zanedbané a co je naopak hezké; fotky míst a značky do mapy",
    "Čí to je a kdo to opraví: vlastník a správce (městská část, magistrát, technická správa, majitel domu); rozhovor nebo dopis úředníkovi, který se stará o veřejný prostor",
-   "Nahlásit závadu: společně podat podnět pod jménem třídy a průvodce (ne dětí) přes aplikaci nebo e-mail úřadu a sledovat, jestli a kdy se vyřeší (výsledek dopsat i po projektu); na fotkách žádní lidé ani SPZ, podněty bývají veřejné",
+   "Nahlásit závadu: společně podat podnět pod jménem třídy a průvodce (ne dětí) přes aplikaci nebo e-mail úřadu a sledovat, jestli a kdy se vyřeší (výsledek dopsat i po projektu); podněty bývají veřejné, proto na fotkách nejsou lidé ani SPZ",
    "Plán vlastní úpravy: vybrat jedno místo, zjistit, co smíme (souhlas vlastníka), rozpočet, materiál, role a časový plán",
-   "Úprava v praxi: úklid, výsadba, vyčištění nebo nátěr vodou ředitelnou barvou s písemným souhlasem vlastníka a pod vedením dospělého (např. v rámci jarní akce Ukliďme Česko)",
-   "Repair Café pro sousedy: děti s dospělými opravují věci, které lidé přinesou (jen s partnerem, který opravny pořádá, a se souhlasem vedení; elektrospotřebiče na 230 V děti neopravují)",
+   "Úprava v praxi: úklid, výsadba, vyčištění nebo nátěr vodou ředitelnou barvou se souhlasem vlastníka (např. v rámci jarní akce Ukliďme Česko)",
+   "Repair Café pro sousedy: děti s dospělými opravují věci, které lidé přinesou (s partnerem, který opravny pořádá)",
    "Proč se věci ničí a proč na tom záleží: teorie rozbitých oken a co o ní víme (pokusy ji podporují i zpochybňují); debata, jak udržet, co jsme opravili",
    "Reflexe: co jsme změnili, kdo nám pomohl, co úřad udělal a co ne, a co bychom příště dělali jinak"
   ],
@@ -46,7 +46,7 @@
    }
   ],
   "loni": "",
-  "pozn": "Děti nedělají údržbu za školu a nejde ani o kurz řemesla (to je téma Vyrobeno vlastníma rukama z 1. pololetí): samy vybírají, co a proč upraví, a hlavním obsahem je, jak funguje péče o veřejný prostor a kdo o něm rozhoduje. Bezpečnost při úklidu: rukavice, reflexní vesty, žádná místa u silnice ani černé skládky s neznámým odpadem, na sklo, ostré předměty, injekční stříkačky a nebezpečný odpad nesahat a ohlásit dospělému; odvoz pytlů domluvit předem s městskou částí.",
+  "pozn": "Děti nedělají údržbu za školu a nejde ani o kurz řemesla (to je téma Vyrobeno vlastníma rukama z 1. pololetí): samy vybírají, co a proč upraví, a hlavním obsahem je, jak funguje péče o veřejný prostor a kdo o něm rozhoduje. Odvoz pytlů domluvit předem s městskou částí.",
   "otazka": "Komu patří prostor kolem nás a kdo se o něj stará?",
   "pokrok": [
    "2. tr.: Najde v okolí zanedbané místo a se souhlasem vlastníka ho s ostatními zvelebí.",
@@ -231,7 +231,7 @@
   "anotace": "Proč často nikdo nepomůže, i když se kolem děje něco špatného? Budeme zkoumat odvahu i to, proč lidé jen přihlížejí, a hrát situace, ve kterých se dá zastat druhého. V divadle si bezpečně vyzkoušíme různá řešení.",
   "aktivity": [
    "Efekt přihlížejícího: proč nikdo nepomůže, když přihlíží hodně lidí",
-   "Divadlo fórum o šikaně: scéna skončí špatně, diváci vstupují a hledají řešení; jen vymyšlené situace, kdo nechce hrát, může být divák nebo pozorovatel",
+   "Divadlo fórum o šikaně: scéna skončí špatně, diváci vstupují a hledají řešení; jen vymyšlené situace, ne skutečné případy ze třídy",
    "Program „Hurá, chyba“ podle Heroic Imagination Project (metodika DOX)",
    "Příběhy lidí, kteří se zastali druhých (spolužák, svědek, hrdina dějin)",
    "Pravidla třídy: co udělám, když vidím, že někomu ubližují",
@@ -289,7 +289,7 @@
    "Příběh s morálním problémem (pohádka, bajka, film) a co bych udělal já",
    "Pravidla, na kterých se shodneme: zlaté pravidlo a jeho varianty",
    "Vlastní dilema, které děti napíšou pro ostatní",
-   "Etika na hřišti: během projektu děti sbírají situace ze školy bez jmen a tak, aby nešlo poznat, o koho jde, a nosí je do kruhu jako otázky",
+   "Etika na hřišti: během projektu děti sbírají situace ze školy tak, aby nešlo poznat, o koho jde, a nosí je do kruhu jako otázky",
    "Rozhodovací kroky: co se děje, koho se to týká, jaké mám možnosti, co by bylo fér pro všechny",
    "Test publicity a odstupu: bylo by mi příjemné, kdyby se o mém rozhodnutí dozvěděli všichni? Jak se na něj budu dívat za rok? Zkoušíme na dilematech"
   ],
@@ -439,7 +439,7 @@
    "Pomník Jana Husa a Pomník Jana Palacha (GHMP, program k veřejné plastice)",
    "Museum Kampa: umění vzniklé v těžkých dobách (programy pro školy ověřit)",
    "Co bych dělal já: debata o odvaze a strachu",
-   "Kameny zmizelých v okolí školy: kdo tu bydlel a co se mu stalo (vycházka a krátký text ke každému kameni, citlivě a přiměřeně věku)",
+   "Kameny zmizelých v okolí školy: kdo tu bydlel a co se mu stalo (vycházka a krátký text ke každému kameni)",
    "Deník z doby okupace: čtení vybraných úryvků z Deníku mého bratra Petra Ginze a rozhovor o tom, jak se žilo dětem"
   ],
   "dif1": "—",
@@ -527,7 +527,7 @@
    }
   ],
   "loni": "",
-  "pozn": "Studentské volby JSNS jsou určené pro žáky od 15 let. Pro nás jsou inspirací, ne hotovým programem. Hra na diktaturu: pevný konec, který se neprodlužuje; vládcem je vždy průvodce, nikdy dítě; žádná vazba na hodnocení, žádné donášení a odměny za ně, nedělit děti podle skutečných znaků (vzhled, původ, oblečení), žádné skutečné totalitní symboly ani pozdravy, hra nevychází za dveře třídy; viditelný vstup do role a výstup z ní (rekvizita), kdo nechce, je pozorovatel bez vysvětlování; předem informovat kolegy a rodiče; pozor na děti s vlastní zkušeností s režimem nebo válkou. Varováním je pokus Třetí vlna (1967) se studenty střední školy, který se podle pozdějšího popisu učitele vymkl kontrole, když ho prodloužil, vázal na známky a nechal studenty donášet.",
+  "pozn": "Studentské volby JSNS jsou určené pro žáky od 15 let. Pro nás jsou inspirací, ne hotovým programem. Hra na diktaturu: pevný konec, který se neprodlužuje; žádná vazba na hodnocení, žádné donášení a odměny za ně, nedělit děti podle skutečných znaků; vládcem je průvodce, ne dítě; hra nevychází za dveře třídy a končí viditelným výstupem z role; žádné skutečné totalitní symboly ani pozdravy; kdo nechce, je pozorovatel. Pozor na děti s vlastní zkušeností s režimem nebo válkou. Varováním je pokus Třetí vlna (1967) se studenty střední školy, který se podle pozdějšího popisu učitele vymkl kontrole, když ho prodloužil, vázal na známky a nechal studenty donášet.",
   "otazka": "Co dělá demokracii demokracií a jak se dá oslabit?",
   "pokrok": [
    "Po volbách ve třídě vysvětlí, čím byly volby svobodné a co jejich svobodnost porušilo.",
@@ -595,7 +595,7 @@
    "3. tr.: Na mapě ukáže rozdíly ve svobodách mezi zeměmi a na příkladu jedné země vysvětlí, jak se nesvoboda projevuje v životě lidí."
   ],
   "reflexe": "Po průzkumu přístupnosti: jak by se po škole pohyboval člověk na vozíku a co mě na tom překvapilo.",
-  "pozn": "Indexy demokracie se liší metodou (Freedom House, V-Dem, Democracy Index Economist Intelligence Unit) a některé země hodnotí rozdílně: je dobré to s dětmi zmínit. Pokud jsou ve třídě děti z některé ze zkoumaných zemí, předem citlivě mluvit s rodiči (ne s dítětem před třídou), nedělat z dítěte mluvčího jeho země a jeho zemi vybírat jen se souhlasem rodiny; plakáty o konkrétních režimech s dětmi nezveřejňovat na webu."
+  "pozn": "Indexy demokracie se liší metodou (Freedom House, V-Dem, Democracy Index Economist Intelligence Unit) a některé země hodnotí rozdílně: je dobré to s dětmi zmínit. Pokud jsou ve třídě děti z některé ze zkoumaných zemí, předem citlivě mluvit s rodiči (ne s dítětem před třídou), nedělat z dítěte mluvčího jeho země a jeho zemi vybírat jen se souhlasem rodiny; plakáty o konkrétních režimech nezveřejňovat na webu (mohlo by to ohrozit příbuzné dítěte v té zemi)."
  },
  {
   "id": 140,
@@ -669,9 +669,9 @@
   "anotace": "Kdo se postará o ty, kdo se o sebe postarat nemohou: o zvířata v útulku, osamělé lidi, přírodu v parku? Budeme hledat, kde je v okolí potřeba pomoci, a jednu opravdovou pomoc uděláme.",
   "aktivity": [
    "Mapa potřeb v okolí školy: park, útulek, domov pro seniory (mapujeme místa a organizace, ne konkrétní sousedy)",
-   "Návštěva útulku nebo domova pro seniory (v útulku podle jeho pravidel, se zvířaty jen pod dohledem, pozor na alergie)",
+   "Návštěva útulku nebo domova pro seniory",
    "Sbírka nebo výroba něčeho užitečného (pelíšky, přáníčka)",
-   "Úklid parku v rukavicích (na jehly ani sklo nesahat, zavolat dospělého) a péče o zvířata v okolí (na cizí a divoká zvířata nesahat)",
+   "Úklid parku a péče o zvířata v okolí",
    "Vyprávění rodičům o tom, co jsme udělali a proč",
    "Čtení a zpívání pro seniory: děti připraví krátké vystoupení (inspirace programy Mezi námi)",
    "Péče o zvíře: krmítko nebo školní zvíře a pozorovací deník"
