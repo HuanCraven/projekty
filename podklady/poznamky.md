@@ -467,3 +467,6 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - Témata 1, 2, 3 mají složené aktivity rozdělené (7, 6, 8 aktivit).
 - Nezávislá kontrola: vrácené části u 38, 39, 6, 10; opravená gramatika u 46.
 - Pravidlo pro další úpravy: bezpečnost do katalogu jen tehdy, když by ji zkušený průvodce pravděpodobně přehlédl.
+
+## 2026.12.14-10
+- 14: bez upozornění na dotaz, kdo menstruuje (Matěj: kolegové to vědí). Jarmarky a veřejné sbírky neřešíme, škola je dělá dlouhodobě.
