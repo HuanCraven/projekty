@@ -224,26 +224,45 @@
    "3.1.3.1 Rozpoznávám emoce"
   ],
   "vedlejsi": [
-   "3.1.3.2 Prožívám a reguluji své emoce"
+   "3.1.3.2 Prožívám a reguluji své emoce",
+   "8.2.1.5 Zpracovávám data",
+   "1.1.2.7 Učím se vědeckými metodami"
   ],
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "P Co je ve mně?",
-  "anotace": "Budeme zkoumat své emoce: jak je poznáme v těle, jak se jmenují a co s nimi dělat. Vyzkoušíme, co pomáhá, když je emoce moc silná, a vyrobíme pro celou třídu „zásobník“ nápadů, co dělat.",
+  "anotace": "Budeme zkoumat své emoce: jak je poznáme v těle, jak se jmenují a co s nimi dělat. Uděláme i vlastní výzkum: sestavíme anonymní dotazník, sesbíráme data, nakreslíme grafy a porovnáme je s velkým výzkumem českých školáků. Na konci vyrobíme pro celou třídu „zásobník“ nápadů, co dělat, když je emoce moc silná.",
   "aktivity": [
-   "Týdenní deník emocí: co jsem cítil, kdy, kde a proč. Na konci mapa „co mě rozladí a co mi pomůže“",
+   "Deník emocí během projektu: co jsem cítil, kdy, kde a proč. Na konci mapa „co mě rozladí a co mi pomůže“",
    "Emoce v těle: kde cítím vztek, strach, radost (obrys těla a barvy)",
    "Slovník emocí: rozšiřujeme slova pro to, co cítíme (naštvaný × zklamaný × uražený)",
    "Strategie: dech, pohyb, odchod do klidového koutku, rozhovor. Každý je vyzkouší a zhodnotí",
-   "Karty strategií pro třídu a jejich představení mladším nebo rodičům"
+   "Karty strategií pro třídu a jejich představení mladším nebo rodičům",
+   "Vlastní výzkum ve třídě: děti vyberou otázku (např. Kdy se ve škole cítíme nejlépe? Co nám pomáhá, když jsme naštvaní?) a sestaví krátký dotazník se zaškrtávacími odpověďmi, který se odevzdává do schránky (bez jmen, bez otázek na konkrétní spolužáky a průvodce, každá odpověď nepovinná)",
+   "Emoční teploměr: děti během projektu třikrát denně anonymně nalepí lísteček na škálu 1–5 (tak, aby nebylo vidět, kdo kam lepí); z dat vznikne graf průběhu dne a hledáme, kdy je ve třídě nejvíc napětí a proč",
+   "Zpracování dat: tabulka četností a sloupcový graf (v 1. trojročí obrázkový graf), ve 3. trojročí i průměr a medián; co data říkají a co z nich vyvodit nejde (malý vzorek, souvislost není příčina)",
+   "Srovnání s velkým výzkumem: co o pocitech českých školáků zjistila studie HBSC (např. kolik dětí se těší do školy) a v čem se naše data liší; HBSC se ptá dětí od 11 let, takže srovnání sedí hlavně pro starší (2. a 3. trojročí)",
+   "Výsledky pro školu: plakát s grafy a jedním návrhem, co by pomohlo, předaný vedení nebo školnímu parlamentu"
   ],
-  "dif1": "Pojmenovat základní emoce, poznat je u sebe i na obrázku, jednoduché strategie (dech, pohyb, říct to dospělému).",
-  "dif2": "Jemnější rozlišení emocí, deník a hledání spouštěčů, strategie podle situace.",
-  "dif3": "Jak emoce ovlivňují rozhodování, souvislost s myšlenkami, pomoc kamarádovi, když je mu zle.",
+  "dif1": "Pojmenovat základní emoce, poznat je u sebe i na obrázku, jednoduché strategie (dech, pohyb, říct to dospělému); obrázkový graf z lístečků.",
+  "dif2": "Jemnější rozlišení emocí, deník a hledání spouštěčů, strategie podle situace; dotazník, tabulka, sloupcový graf a srovnání se studií HBSC.",
+  "dif3": "Jak emoce ovlivňují rozhodování, souvislost s myšlenkami, pomoc kamarádovi, když je mu zle; vlastní výzkum s průměrem a mediánem.",
   "inspirace": [
    {
     "t": "GHMP Zvon: Milada Schmidtová (výstava do 8. 3. 2027, program o paměti a ztrátě)",
     "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
+   },
+   {
+    "t": "ČSÚ: Minisčítání, statistika pro děti 9–15 let s metodickými listy",
+    "u": "https://csu.gov.cz/miniscitani/"
+   },
+   {
+    "t": "ČSÚ: vzorové lekce statistiky pro učitele",
+    "u": "https://csu.gov.cz/vzorove_lekce_pro_ucitele"
+   },
+   {
+    "t": "Zdravá generace: česká část studie HBSC o životě školáků 11–15 let",
+    "u": "https://zdravagenerace.cz/"
    }
   ],
   "loni": "",
@@ -251,9 +270,11 @@
   "pokrok": [
    "1. tr.: Pojmenuje emoci, ukáže, kde ji cítí v těle, a odliší ji od toho, co udělal.",
    "2. tr.: Popíše, co konkrétní emoci spustilo, a rozliší její složky (tělo, myšlenky, chování, prožitek).",
-   "3. tr.: Vysvětlí, co mu běžná emoce signalizuje a k čemu slouží, a pojmenuje, co ji u něj obvykle spouští."
+   "3. tr.: Vysvětlí, co mu běžná emoce signalizuje a k čemu slouží, a pojmenuje, co ji u něj obvykle spouští.",
+   "2. a 3. tr.: Z vlastních dat sestaví graf a popíše, co z něj plyne a co z něj vyvodit nejde."
   ],
-  "reflexe": "Deník emocí s otázkou na konci týdne: „Která strategie mi pomohla a kdy?“ Deník si dítě nechává pro sebe a sdílí jen to, co chce."
+  "reflexe": "Deník emocí s otázkou na konci týdne: „Která strategie mi pomohla a kdy?“ Deník si dítě nechává pro sebe a sdílí jen to, co chce.",
+  "pozn": "Výzkum je anonymní: žádná jména, ručně psané odpovědi jen zaškrtávací (rukopis by prozradil autora), elektronický formulář bez přihlášení a bez sběru e-mailů, žádné otázky na rodinu, zdraví ani konkrétní lidi. Data zůstávají ve třídě; ven jde jen souhrn v grafu. Dotazník vyplňuje vlastní třída, sběr v jiných třídách jen po domluvě s jejich průvodci. Když z anonymních odpovědí vyplyne, že je někomu zle, průvodce to obecně otevře v kruhu a připomene, na koho se obrátit."
  },
  {
   "id": 107,
@@ -309,35 +330,55 @@
    "3.1.2.5 Myslím divergentně"
   ],
   "vedlejsi": [
-   "3.1.2.6 Myslím konvergentně"
+   "3.1.2.6 Myslím konvergentně",
+   "7.3.2.2 Vybírám řešení a plánuji projekt",
+   "7.3.2.3 Řídím projekt a reaguji na překážky",
+   "7.3.2.4 Uzavírám a vyhodnocuji projekt"
   ],
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Jak vymyslet hodně nápadů a jak z nich vybrat ten nejlepší? Budeme střídat chvíle, kdy vymýšlíme co nejvíc, s chvílemi, kdy vybíráme a vylepšujeme. Na konci postavíme model jednoho nápadu a zjistíme, že dobrý nápad je i kus práce.",
+  "anotace": "Jak vymyslet hodně nápadů, vybrat ten nejlepší a dotáhnout ho do konce? Budeme střídat chvíle, kdy vymýšlíme co nejvíc, s chvílemi, kdy vybíráme a vylepšujeme. Jeden nápad pak naplánujeme krok za krokem a průběžně budeme kontrolovat, jak postupujeme. Prototyp vyzkoušíme s tím, pro koho je, a nakonec ho zhodnotíme podle kritérií, která si stanovíme na začátku.",
   "aktivity": [
    "Rozcvičky tvořivosti: 30 použití pro kancelářskou sponku, kresba z jedné čáry, příběh ze tří náhodných slov",
    "Brainstorming s pravidly (žádná kritika, co nejvíc nápadů, stavět na nápadech druhých), potom výběr podle kritérií",
    "Surrealisté a nečekaná spojení: návštěva výstavy Proti proudu v NG a vlastní koláž",
    "Problém ze školy, pro který děti vymyslí co nejvíc řešení a jedno dotáhnou do prototypu",
-   "Veletrh nápadů: prezentace prototypů a zpětná vazba od spolužáků"
+   "Plán projektu: rozložit nápad na úkoly, odhadnout, jak dlouho který potrvá, rozdělit role a nakreslit časovou osu na čtyři dny (v 1. trojročí obrázkový plán „nejdřív – potom – nakonec“)",
+   "Kritéria úspěchu stanovená předem: skupina si sama sestaví krátkou hodnoticí tabulku – podle čeho poznáme, že je výsledek hotový a dobrý",
+   "Denní kontrola postupu: ráno práce s tabulí Udělat – Dělám – Hotovo, odpoledne krátké ohlédnutí (co se povedlo, co brzdí, co v plánu změníme); ve 3. trojročí i graf zbývající práce",
+   "Test prototypu s uživatelem: ten, pro koho je nápad určený (např. mladší třída ve škole), ho vyzkouší; skupina zapíše, co funguje a co ne, a prototyp upraví",
+   "Veletrh nápadů a hodnocení výstupu: prezentace prototypů, zpětná vazba od spolužáků, hodnocení podle vlastních kritérií a porovnání plánu se skutečností (co trvalo déle a proč)"
   ],
-  "dif1": "Hra s materiálem a příběhem, hodně nápadů bez hodnocení, jednoduchý prototyp z krabic.",
-  "dif2": "Střídání tvoření a výběru, kritéria, zpětná vazba.",
-  "dif3": "Metody práce s nápady, testování prototypu, reflexe vlastního tvůrčího procesu.",
+  "dif1": "Hra s materiálem a příběhem, hodně nápadů bez hodnocení, jednoduchý prototyp z krabic; obrázkový plán „co uděláme nejdřív, potom a nakonec“.",
+  "dif2": "Střídání tvoření a výběru, kritéria, zpětná vazba; plán s úkoly a rolemi, tabule Udělat – Dělám – Hotovo.",
+  "dif3": "Metody práce s nápady, testování prototypu s uživatelem, graf zbývající práce, průběžné úpravy plánu, hodnocení podle kritérií a reflexe vlastního tvůrčího procesu.",
   "inspirace": [
    {
     "t": "NG Veletržní palác, výstava Proti proudu (do 25. 4. 2027)",
     "u": "https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac"
+   },
+   {
+    "t": "Australian Curriculum: Project management F–6 (výuka řízení projektů na 1. stupni, anglicky)",
+    "u": "https://v8.australiancurriculum.edu.au/media/6832/project-management-f-6.pdf"
+   },
+   {
+    "t": "PBLWorks: graf zbývající práce (burndown chart) pro žákovské projekty, pro 3. trojročí, anglicky",
+    "u": "https://www.pblworks.org/blog/spark-project-management-skills-burndown-chart"
    }
   ],
   "loni": "",
-  "otazka": "Jak vymyslet hodně nápadů a vybrat ten nejlepší?",
+  "otazka": "Jak vymyslet hodně nápadů a dotáhnout ten nejlepší do konce?",
   "pokrok": [
    "1. tr.: Řekne nahlas vlastní nápad při brainstormingu.",
+   "1. tr.: S pomocí seřadí kroky plánu (nejdřív – potom – nakonec) a na konci řekne, co se podle plánu povedlo.",
    "2. tr.: K jednomu problému vymyslí víc řešení a hodnotí je až po sběru nápadů.",
-   "3. tr.: Použije techniku (myšlenková mapa, změna perspektivy), sám oddělí vymýšlení od výběru a pojmenuje, co jeho tvořivost blokuje."
-  ]
+   "3. tr.: Použije techniku (myšlenková mapa, změna perspektivy), sám oddělí vymýšlení od výběru a pojmenuje, co jeho tvořivost blokuje.",
+   "2. tr.: S pomocí rozloží úkol na kroky, rozvrhne je v čase a na konci porovná plán se skutečností.",
+   "3. tr.: Stanoví kritéria úspěchu předem, průběžně kontroluje postup a podle kritérií zhodnotí výstup."
+  ],
+  "reflexe": "Plán × skutečnost: na konci skupina položí původní plán vedle toho, co se opravdu stalo, a každý napíše, co by příště naplánoval jinak.",
+  "pozn": "Na čtyři dny je program nabitý: návštěva výstavy je volitelná a uživatel pro test prototypu by měl být přímo ve škole."
  },
  {
   "id": 110,
@@ -446,34 +487,47 @@
    "3.3.3.4 Utvářím si vztah k duchovním otázkám"
   ],
   "vedlejsi": [
-   "3.3.1.1 Vztahuji se ke kulturním kořenům"
+   "3.3.1.1 Vztahuji se ke kulturním kořenům",
+   "3.3.1.2 Vztahuji se k rodinným kořenům",
+   "2.1.2.2 Posuzuji důvěryhodnost zdrojů informací"
   ],
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "Pz Biblické příběhy (Jihlava)",
-  "anotace": "Odkud se vzal svět? Co je po smrti? Proč existuje zlo? Poznáme, jak na velké otázky odpovídají mýty a náboženství různých kultur. Navštívíme místa, kde lidé věří, a budeme hledat vlastní odpovědi. Nikdo nikoho nepřesvědčuje, jde o to porozumět.",
+  "anotace": "Odkud se vzal svět? Co je po smrti? Proč existuje zlo? Poznáme, jak na velké otázky odpovídají mýty a náboženství různých kultur. Podíváme se i do minulosti: jak lidé dřív slavili Vánoce, masopust nebo Velikonoce, proč to tak dělali a co se do dneška změnilo. Navštívíme místa, kde lidé věří, a budeme hledat vlastní odpovědi. Nikdo nikoho nepřesvědčuje, jde o to porozumět.",
   "aktivity": [
    "Příběhy o stvoření z různých kultur a co mají společného",
    "Návštěvy míst různých náboženství v Praze a rozhovory s lidmi, kteří tam věří (nabídku je třeba ověřit)",
    "Antické mýty na fresce Colloredo-Mansfeldského paláce (GHMP, program pro školy)",
    "Svátky a rituály: proč je lidé slaví a co pro ně znamenají",
-   "Kruh velkých otázek: děti formulují vlastní otázku a společně o ní přemýšlejí"
+   "Kruh velkých otázek: děti formulují vlastní otázku a společně o ní přemýšlejí",
+   "Jak se slavilo dřív: Vánoce, masopust, Velikonoce nebo posvícení v době našich prababiček (Národopisné muzeum, cyklus programů Poznej své kořeny)",
+   "Rozhovor se starším člověkem (prarodič, soused, host): jaké zvyky měl o svátcích v dětství a co se změnilo; zápis (bez nahrávání) a porovnání s dneškem, ve 2. trojročí porovnání aspoň dvou zdrojů",
+   "Časová osa jednoho svátku: které zvyky jsou starší a které přibyly později, a jak to víme; prameny: obrázky, kalendáře, pranostiky, staré fotografie",
+   "Svátky v různých dobách: jak se slavilo za první republiky a za komunismu (např. Děda Mráz místo Ježíška, který se v rodinách neujal; 1. máj od dělnické oslavy k povinnému průvodu) a proč režimy svátky měnily (pro 3. trojročí)"
   ],
-  "dif1": "Příběhy, svátky a symboly, vyprávění a výtvarné zpracování.",
-  "dif2": "Srovnání mýtů a náboženství, návštěvy, rozhovory.",
-  "dif3": "Víra a věda, filozofické otázky, respekt k odlišnému přesvědčení.",
+  "dif1": "Příběhy, svátky a symboly, jak se slavilo za prababiček, vyprávění a výtvarné zpracování.",
+  "dif2": "Srovnání mýtů a náboženství, návštěvy, rozhovory; jak se svátky slavily dřív a dnes podle dvou zdrojů.",
+  "dif3": "Víra a věda, filozofické otázky, respekt k odlišnému přesvědčení; proměny svátků v dějinách a jak je využívaly různé režimy.",
   "inspirace": [
    {
     "t": "GHMP Colloredo-Mansfeldský palác, program pro školy",
     "u": "https://www.ghmp.cz/wp-content/uploads/2026/09/nabidka-pro-skoly_1-pol_2026-27-1.pdf"
+   },
+   {
+    "t": "Národní muzeum: nabídka pro školy, 2. pololetí 2025/26 (Národopisné muzeum, cyklus Poznej své kořeny; ověřit aktuální nabídku)",
+    "u": "https://www.nm.cz/file/d38aa9748a0a446264e9f15cb59328b9/54362/se_skolou_2_pololeti_25_26_4_FINAL.pdf"
    }
   ],
   "loni": "",
-  "pozn": "Nabídku programů v místech různých náboženství je potřeba ověřit.",
-  "otazka": "Jak lidé odpovídají na velké otázky?",
+  "pozn": "Nabídku programů v místech různých náboženství je potřeba ověřit. Výprav je víc, než se do čtyř dnů vejde: vybrat 1–2. Rozhovor nemusí být s prarodičem: ne každé dítě ho má nebo s ním může mluvit, stačí kterýkoli starší člověk nebo host. Ptát se na zvyky, ne na víru rodiny; dítě nemusí o své rodině sdílet nic. Rozhovor se zapisuje, nenahrává a nezveřejňuje, dotazovaný s ním souhlasí.",
+  "otazka": "Jak lidé odpovídají na velké otázky a jak se to ukazuje na tom, co a jak slaví?",
   "pokrok": [
    "Porovná, jak na stejnou otázku odpovídají dva mýty nebo náboženství.",
-   "Formuluje vlastní velkou otázku a v kruhu ji s ostatními zkoumá."
+   "Formuluje vlastní velkou otázku a v kruhu ji s ostatními zkoumá.",
+   "2. tr.: Z rozhovoru a dalšího zdroje porovná, jak se svátek slavil dřív a dnes, a vysvětlí, proč se změnil.",
+   "1. tr.: Popíše jeden zvyk, který se o svátcích dělal dřív, a řekne, jestli se dělá i dnes.",
+   "3. tr.: Na příkladu vysvětlí, jak a proč různé režimy měnily svátky a jak na to reagovali lidé."
   ]
  },
  {
@@ -645,21 +699,28 @@
    "3.1.3.2 Prožívám a reguluji své emoce"
   ],
   "vedlejsi": [
-   "3.1.2.3 Pracuji s pozorností a mentální kapacitou"
+   "3.1.2.3 Pracuji s pozorností a mentální kapacitou",
+   "3.1.2.1 Rozumím fungování mozku",
+   "1.2.2.4 Učím se soustředěně"
   ],
-  "urovne": "1",
+  "urovne": "1,2",
   "sezona": "—",
   "puvod": "K (Pavel)",
-  "anotace": "Naučíme se hrát šachy a přitom plánovat dopředu, soustředit se a zvládnout prohru. Na konci sami uspořádáme turnaj nebo naučíme hrát mladší.",
+  "anotace": "Naučíme se hrát šachy a přitom plánovat dopředu, soustředit se a zvládnout prohru. Zjistíme, co se děje v mozku, když se soustředíme, proč někdy přemýšlíme rychle a jindy pomalu a jak vydržet i u úkolu, který zrovna nebaví. Mladší se to naučí přes hru a pokusy, starší půjdou víc do hloubky. Na konci sami uspořádáme turnaj nebo naučíme hrát mladší.",
   "aktivity": [
    "Základy hry: tahy figur, jednoduché úlohy (mat jedním tahem)",
    "Plánování dopředu: „co udělá soupeř, když já…“, hra s plánem vysloveným nahlas",
    "Jak zvládnout prohru: co se ve mně děje, když prohrávám, a co mi pomáhá (dech, podání ruky, rozbor partie)",
    "Soustředění: hra s časomírou a rozbor, kdy jsem ztratil pozornost",
-   "Turnaj, který děti samy organizují, nebo výuka šachů pro mladší"
+   "Turnaj, který děti samy organizují, nebo výuka šachů pro mladší",
+   "Co se děje v mozku, když se soustředím: přední část mozku (prefrontální kůra) jako „ředitel“, který rozhoduje, čemu věnovat pozornost; u dětí ještě roste a s věkem a cvikem se zlepšuje. Ve 2. trojročí: pozornost je omezená, přepínání mezi úkoly stojí čas i chyby (pokus s rušením)",
+   "Rychlé a pomalé myšlení: „rychlý tah, jak mě napadne“ a „tah s rozmyslem“ (podle Systému 1 a 2 Daniela Kahnemana); rychlá hra proti partii, kde si před každým tahem položím kontrolní otázku, a porovnání chyb. Ve 2. trojročí i chytáky, na které rychlé myšlení naletí, a kdy se mu naopak dá věřit",
+   "Pokus s barevnými slovy (Stroopův jev): proč je těžké říct barvu, když čtu slovo; měříme čas a porovnáme třídu se staršími dětmi nebo dospělými. Pro nečtenáře varianta s obrázky (na slunce říct „noc“, na měsíc „den“). Ve 2. trojročí vlastní pokus s tabulkou a grafem časů",
+   "Flow: kdy jsem byl tak zabraný, že jsem zapomněl na čas; přichází, když je úkol tak akorát těžký, má jasný cíl a hned vidím, jak se mi daří – šachy to všechno mají. Hledáme takové úlohy a ve 2. trojročí si každý zapíše, kdy flow zažívá mimo šachy",
+   "Vydržet i u nudného: krátké tréninky vytrvalosti (úloha, která nebaví, s časomírou), strategie, jak u ní zůstat (rozdělit na kousky, říkat si nahlas, co dělám, odměna po dokončení), a rozbor, co pomohlo"
   ],
-  "dif1": "Hra a příběhy figur, krátké úlohy, střídání hry s pohybem, učení se prohrávat.",
-  "dif2": "—",
+  "dif1": "Hra a příběhy figur, krátké úlohy, střídání hry s pohybem, učení se prohrávat; mozek a soustředění na obrázcích a v příbězích, pokus s obrázky místo slov, krátké tréninky vytrvalosti.",
+  "dif2": "Strategie a rozbor partií, plán na několik tahů; jak funguje pozornost a proč nejde dělat dvě věci naráz, Systém 1 a 2 na chytácích i v partiích, vlastní pokus se Stroopovým jevem s tabulkou a grafem, flow ve vlastním životě, plán, jak trénovat soustředění.",
   "dif3": "—",
   "inspirace": [
    {
@@ -669,15 +730,40 @@
    {
     "t": "Jerrim a kol., UCL",
     "u": "https://discovery-pp.ucl.ac.uk/id/eprint/1556447/1/Jerrim_does%20teaching%20children_chess%20instruction_REVISION_FEBRUARY_030217.pdf"
+   },
+   {
+    "t": "Frontiers for Young Minds: řídicí centrum mozku (prefrontální kůra) pro děti, anglicky",
+    "u": "https://kids.frontiersin.org/articles/10.3389/frym.2023.773036"
+   },
+   {
+    "t": "Neuroscience for Kids: Stroopův jev, pokus a kartičky",
+    "u": "https://faculty.washington.edu/chudler/words.html"
+   },
+   {
+    "t": "Greater Good (UC Berkeley): Can schools help students find flow?",
+    "u": "https://greatergood.berkeley.edu/article/item/can_schools_help_students_find_flow"
+   },
+   {
+    "t": "Scientific American: úryvek z knihy D. Kahnemana o Systému 1 a 2 (česky vyšlo jako Myšlení rychlé a pomalé)",
+    "u": "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/"
+   },
+   {
+    "t": "Daniel Kahneman: Myšlení rychlé a pomalé (české vydání, Databáze knih)",
+    "u": "https://www.databazeknih.cz/knihy/mysleni-rychle-a-pomale-140504"
    }
   ],
   "loni": "",
-  "pozn": "Velký pokus v Anglii nepotvrdil, že šachy zlepšují matematiku. Téma proto opírat o cíle SC3 (plánování, soustředění, zvládání prohry).",
-  "otazka": "Jak přemýšlet dopředu a zvládnout prohru?",
+  "pozn": "Velký pokus v Anglii nepotvrdil, že šachy zlepšují matematiku. Téma proto opírat o cíle SC3 (plánování, soustředění, zvládání prohry). V 1. trojročí vykládat mozek, flow a rychlé a pomalé myšlení jednoduše, přes zážitek a obrázky; 2. trojročí jde do hloubky, takže skupiny se budou výrazně lišit (případně je vést odděleně). Aktivit je víc, než se do čtyř dnů vejde: vybírat.",
+  "otazka": "Jak se soustředit, přemýšlet dopředu a zvládnout prohru?",
   "pokrok": [
-   "Před tahem zváží, co udělá soupeř, a porovná dva možné tahy (co získám, co ztratím).",
-   "Úlohu rozloží na části (kde je král, co je ohrožené).",
-   "Po prohře si dovolí být smutný nebo naštvaný a s pomocí použije jednoduchý způsob, jak se zklidnit (např. dýchání)."
-  ]
+   "1. tr.: Před tahem zváží, co udělá soupeř, a porovná dva možné tahy (co získám, co ztratím).",
+   "1. tr.: Úlohu rozloží na části (kde je král, co je ohrožené).",
+   "1. tr.: Po prohře si dovolí být smutný nebo naštvaný a s pomocí použije jednoduchý způsob, jak se zklidnit (např. dýchání).",
+   "1. tr.: Vlastními slovy řekne, kdy přemýšlí rychle a kdy pomalu, a před důležitým tahem se zastaví a tah zkontroluje.",
+   "1. tr.: Vydrží u méně zábavné úlohy domluvenou dobu a řekne, co mu pomohlo.",
+   "2. tr.: Vysvětlí rozdíl mezi rychlým a pomalým myšlením na příkladu z partie i ze života a řekne, kdy se rychlému myšlení dá věřit.",
+   "2. tr.: Z vlastního pokusu popíše, co ruší jeho pozornost, a navrhne a vyzkouší jednu strategii, jak se soustředit déle."
+  ],
+  "reflexe": "Na konci každého dne: kdy jsem dnes byl soustředěný, kdy jsem táhl rychle bez rozmyslu a co mi pomohlo vydržet."
  }
 ]

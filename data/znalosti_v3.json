@@ -798,8 +798,10 @@
    "RVP – Osobnostní a sociální výchova: základní emoce a potřeby svoje i druhých (2. trojročí) [CSP-OSV-002-ZV5-004]",
    "RVP – Osobnostní a sociální výchova: emoční prožívání a seberegulace [CSP-OSV-002-ZV9-010]",
    "RVP – Osobnostní a sociální výchova: prožívání v náročných situacích a zvládání stresu [CSP-OSV-001-ZV5-002]",
-   "RVP – Český jazyk a literatura: vyjádření prožitků ze čtení [JJK-CJL-001-ZV5-008]",
-   "ŠVP (Ú2): časový průběh emocí, frustrace a očekávání; (Ú3) emoční mapa, techniky regulace"
+   "ŠVP (Ú2): časový průběh emocí, frustrace a očekávání; (Ú3) emoční mapa, techniky regulace",
+   "RVP – Matematika: získávání dat, graf a jeho čtení [MAT-MAT-004-ZV5-009]",
+   "RVP – Informatika: data kolem nás a odpovědi na základě dat [INF-INF-001-ZV5-001]",
+   "RVP – Matematika: základní charakteristiky souboru dat, průměr a medián (3. trojročí) [MAT-MAT-004-ZV9-012]"
   ],
   "didaktika": []
  },
@@ -818,7 +820,8 @@
    "RVP – Výtvarná a filmová výchova: tvůrčí záměr a jeho realizace [UAK-VFV-001-ZV9-002]",
    "RVP – Technika: konstrukce a úprava modelu [CSP-TCH-003-ZV9-005]",
    "RVP – Informatika: rozklad problému na části [INF-INF-002-ZV9-006]",
-   "RVP – Výtvarná a filmová výchova: experimentování s materiály (2. trojročí) [UAK-VFV-001-ZV5-004]"
+   "RVP – Výtvarná a filmová výchova: experimentování s materiály (2. trojročí) [UAK-VFV-001-ZV5-004]",
+   "RVP – Informatika: posloupnost kroků řešení jednoduchého problému (2. trojročí) [INF-INF-002-ZV5-004]"
   ],
   "didaktika": []
  },
@@ -848,7 +851,9 @@
    "RVP – Výchova k občanství: příslušnost ke kultuře a náboženství [CAS-VKO-001-ZV9-001]",
    "RVP – Český jazyk a literatura: mýty, legendy a jejich výklad [JJK-CJL-001-ZV9-015]",
    "RVP – Člověk a jeho svět: svátky a tradice (2. trojročí) [CJS-CJS-003-ZV5-014]",
-   "ŠVP (Ú3): zdroje evropských kulturních hodnot a tradic; respekt k odlišnostem kultur"
+   "ŠVP (Ú3): zdroje evropských kulturních hodnot a tradic; respekt k odlišnostem kultur",
+   "RVP – Člověk a jeho svět: bádání v lokální historii nejméně ve dvou zdrojích [CJS-CJS-003-ZV5-012]",
+   "RVP – Člověk a jeho svět: jak lidé žili dříve a jak žijí dnes [CJS-CJS-003-ZV5-013]"
   ],
   "didaktika": []
  },
@@ -879,20 +884,23 @@
  },
  "160": {
   "znalosti": [
-   "RVP – Matematika: orientace v rovině: souřadnice na šachovnici [MAT-MAT-003-ZV5-007]",
-   "RVP – Matematika: hledání všech možností (varianty tahů) [MAT-MAT-004-ZV5-011]",
-   "RVP – Informatika: posloupnost kroků řešení [INF-INF-002-ZV5-004]",
-   "RVP – Tělesná výchova: fair play a respekt k soupeři [CZB-TEV-002-ZV5-009]"
+   "RVP – Matematika: orientace v rovině: souřadnice na šachovnici (2. trojročí) [MAT-MAT-003-ZV5-007]",
+   "RVP – Matematika: hledání všech možností (varianty tahů) (2. trojročí) [MAT-MAT-004-ZV5-011]",
+   "RVP – Informatika: posloupnost kroků řešení (2. trojročí) [INF-INF-002-ZV5-004]",
+   "RVP – Tělesná výchova: fair play a respekt k soupeři (2. trojročí) [CZB-TEV-002-ZV5-009]",
+   "RVP – Člověk a jeho svět: poznatky o fungování lidského těla (mozek a pozornost, 2. trojročí) [CJS-CJS-005-ZV5-024]",
+   "RVP – Matematika: získávání dat, graf a jeho čtení (pokus se Stroopovým jevem, 2. trojročí) [MAT-MAT-004-ZV5-009]"
   ],
   "didaktika": []
  },
  "129": {
   "znalosti": [
-   "RVP – Technika: údržba a jednoduché opravy vybavení [CSP-TCH-002-ZV9-003]",
-   "RVP – Technika: bezpečné zpracování materiálu [CSP-TCH-001-ZV9-001]",
+   "RVP – Člověk a jeho svět: činnost obecního úřadu v dané lokalitě [CJS-CJS-001-ZV5-007]",
+   "RVP – Udržitelné prostředí: opatření pro udržitelnost ve škole, obci či okolní krajině (2. trojročí) [PTU-000-000-ZV5-002]",
+   "RVP – Výchova k občanství: činnost státní správy a samosprávy při řešení lokálních problémů [CAS-VKO-002-ZV9-009]",
+   "RVP – Výchova k občanství: návrh společensky prospěšné akce [CAS-VKO-002-ZV9-012]",
    "RVP – Technika: běžné nářadí a nástroje (2. trojročí) [CSP-TCH-002-ZV5-002]",
-   "RVP – Chemie: bezpečná práce s běžnými chemickými látkami (lepidla, barvy) [CAP-CHE-001-ZV9-005]",
-   "RVP – Průřezové téma Péče o sebe a druhé: spoluutváření vzdělávacího prostředí [PTP-000-000-ZV9-001]"
+   "RVP – Udržitelné prostředí: opatření v místní komunitě, plán, realizace a vyhodnocení (3. trojročí) [PTU-000-000-ZV9-003]"
   ],
   "didaktika": []
  },

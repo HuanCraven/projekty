@@ -402,3 +402,12 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - Nezávislá kontrola agentem: sloučené duplicity (144, 146), aktivity přizpůsobené délce projektu (4 dny), bezpečnost (110 fotky, 136 vymyšlený případ, 133 nenatáčet, 161 bez skutečných peněz), vyřazené neopřené balíčky (139 6.2.2.1, 148 2.1.2.1), opravené mrtvé odkazy (ČAK, Nápady pro Šestku, NTM, ČSOS, Kunsthalle; odstraněny CO2 liga a Praha 3 PDF).
 - 117: „Souboj zobáků“ přepsán na „Zobáky a potrava“ (hra Clipbirds, nikdo nevypadává, stane se zapisovatelem).
 - Zbývá: 6 témat s 5 aktivitami nad 60 slov (106, 107, 109, 112, 160, 129); slabší inspirace u 110, 132, 148, 154; GHMP nabídka je pro 1. pololetí 2026/27.
+
+## 2026.12.14-01: Přepracování pěti témat podle Matěje
+- 106 Emoce pod lupou: vlastní anonymní výzkum, emoční teploměr, grafy (průměr, medián ve 3. trojročí), srovnání s HBSC; pravidla anonymity v poznámce.
+- 109 Továrna na nápady: plán projektu, kritéria předem, denní kontrola postupu, test s uživatelem, hodnocení výstupu, plán × skutečnost; balíčky 7.3.2.2–7.3.2.4.
+- 112 Velké otázky: svátky v minulosti (Národopisné muzeum, rozhovor se starším člověkem, časová osa, svátky za 1. republiky a komunismu); ptát se na zvyky, ne na víru rodiny.
+- 160 Šachy: mozek a pozornost, Systém 1/2 (Kahneman), Stroopův jev, flow, trénink vytrvalosti. Matěj rozhodl otevřít i pro 2. trojročí („bude to velmi rozdílné“) – dif2 a pokrok pro 2. tr. jdou víc do hloubky.
+- 129: Matěj zvolil nový název „Komu patří ulice? Péče o veřejný prostor“; místo práce pro školu péče o veřejný prostor, podněty úřadu, úprava se souhlasem vlastníka, reflexe, teorie rozbitých oken i s kritikou.
+- Nezávislá kontrola agentem zapracována (anonymita dotazníku, bezpečnost úklidu, 1. máj a Děda Mráz přesněji, ZmapujTo odstraněno – už není samostatná aplikace, Změňte.to: ověřit, jak podněty vyřizuje Praha 6, nabídka NM je z 2025/26).
+- Otevřené: povýšit soustředění (3.1.2.3 nebo 1.2.2.4) u Šachů na vedoucí balíček – rozhoduje Matěj.

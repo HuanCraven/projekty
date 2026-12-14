@@ -5,45 +5,55 @@
   "pol": 2,
   "navrh": true,
   "skupina": "SC6",
-  "nazev": "Dílna pro školu: opravíme, co je rozbité",
+  "nazev": "Komu patří ulice? Péče o veřejný prostor",
   "vedouci": [
    "6.2.1.1 Pečuji o své blízké okolí"
   ],
   "vedlejsi": [
-   "6.3.2.3 Kultivuji fyzický i digitální prostor a posiluji společenskou důvěru"
+   "6.3.2.3 Kultivuji fyzický i digitální prostor a posiluji společenskou důvěru",
+   "7.2.2.1 Prosazuji svůj záměr tam, kde se rozhoduje",
+   "7.3.2.2 Vybírám řešení a plánuji projekt"
   ],
   "urovne": "2,3",
   "sezona": "J (nátěry, venku)",
   "puvod": "K (Patrik)",
-  "anotace": "Škola je náš společný prostor. Najdeme, co je v ní rozbité nebo zanedbané, naplánujeme opravu a uděláme ji. Možná uspořádáme i opravnu, kam můžou spolužáci a sousedé přinést rozbité věci. Na jaře budeme pracovat i venku.",
+  "anotace": "Prostor kolem nás patří všem – ale kdo se o něj stará? Zmapujeme okolí školy: co je rozbité, zanedbané nebo by mohlo být lepší. Zjistíme, kdo za co odpovídá, nahlásíme závady úřadu a budeme sledovat, co se stane. Naplánujeme vlastní malou úpravu se souhlasem vlastníka, uděláme ji a zamyslíme se, co z toho vydrží. Možná uspořádáme i opravnu pro sousedy.",
   "aktivity": [
-   "Mapa „rozbitých oken“ ve škole: co je zničené, špinavé nebo zanedbané a proč na tom záleží",
-   "Plán opravy: co, kdo, s čím a kolik to stojí. Domluva se školníkem a vedením",
-   "Opravy a nátěry (lavičky, police, záhony) pod vedením dospělého",
-   "Repair Café ve škole: děti s dospělými opravují věci spolužáků a sousedů",
-   "Jak udržet, co jsme opravili: pravidla a péče"
+   "Procházka a mapa okolí školy: co je rozbité, špinavé nebo zanedbané a co je naopak hezké; fotky míst (bez lidí) a značky do mapy",
+   "Čí to je a kdo to opraví: vlastník a správce (městská část, magistrát, technická správa, majitel domu); rozhovor nebo dopis úředníkovi, který se stará o veřejný prostor",
+   "Nahlásit závadu: společně podat podnět pod jménem třídy a průvodce (ne dětí) přes aplikaci nebo e-mail úřadu a sledovat, jestli a kdy se vyřeší (výsledek dopsat i po projektu); na fotkách žádní lidé ani SPZ, podněty bývají veřejné",
+   "Plán vlastní úpravy: vybrat jedno místo, zjistit, co smíme (souhlas vlastníka), rozpočet, materiál, role a časový plán",
+   "Úprava v praxi: úklid, výsadba, vyčištění nebo nátěr vodou ředitelnou barvou s písemným souhlasem vlastníka a pod vedením dospělého (např. v rámci jarní akce Ukliďme Česko)",
+   "Repair Café pro sousedy: děti s dospělými opravují věci, které lidé přinesou (jen s partnerem, který opravny pořádá, a se souhlasem vedení; elektrospotřebiče na 230 V děti neopravují)",
+   "Proč se věci ničí a proč na tom záleží: teorie rozbitých oken a co o ní víme (pokusy ji podporují i zpochybňují); debata, jak udržet, co jsme opravili",
+   "Reflexe: co jsme změnili, kdo nám pomohl, co úřad udělal a co ne, a co bychom příště dělali jinak"
   ],
   "dif1": "—",
-  "dif2": "Jednoduché opravy a úklid, mapa školy, péče o záhon.",
-  "dif3": "Plánování a rozpočet, vedení skupiny, Repair Café pro veřejnost.",
+  "dif2": "Mapa okolí, hlášení závady s pomocí dospělého, úklid nebo výsadba, rozhovor s úředníkem.",
+  "dif3": "Plán a rozpočet úpravy, jednání s úřadem a vlastníkem, Repair Café pro veřejnost, kritické čtení teorie rozbitých oken.",
   "inspirace": [
-   {
-    "t": "Ashoka",
-    "u": "https://ashoka.org/en/story/repair-cafe"
-   },
    {
     "t": "Opravme Česko (EU platforma)",
     "u": "https://circulareconomy.europa.eu/platform/en/good-practices/lets-fix-czechia-linking-people-repair-needs-repair-shops-and-handymen"
+   },
+   {
+    "t": "Změňte.to: podněty a hlášení závad ve veřejném prostoru Prahy (ověřit, jak podněty vyřizuje Praha 6)",
+    "u": "https://zmente.to/"
+   },
+   {
+    "t": "Kritika pokusů k teorii rozbitých oken (Group Processes & Intergroup Relations, 2014, anglicky)",
+    "u": "https://dare.uva.nl/id/9893b3c4-27bf-4b3c-9ece-124342815915"
    }
   ],
   "loni": "",
-  "pozn": "Odlišit od tématu Vyrobeno vlastníma rukama z 1. pololetí: nejde o kurz řemesla, ale o péči o společný prostor školy.",
-  "otazka": "Co ve škole potřebuje opravit a kdo se o to postará?",
+  "pozn": "Děti nedělají údržbu za školu a nejde ani o kurz řemesla (to je téma Vyrobeno vlastníma rukama z 1. pololetí): samy vybírají, co a proč upraví, a hlavním obsahem je, jak funguje péče o veřejný prostor a kdo o něm rozhoduje. Bezpečnost při úklidu: rukavice, reflexní vesty, žádná místa u silnice ani černé skládky s neznámým odpadem, na sklo, ostré předměty, injekční stříkačky a nebezpečný odpad nesahat a ohlásit dospělému; odvoz pytlů domluvit předem s městskou částí.",
+  "otazka": "Komu patří prostor kolem nás a kdo se o něj stará?",
   "pokrok": [
-   "2. tr.: Najde ve škole zanedbané místo a s ostatními ho opraví nebo zvelebí.",
-   "3. tr.: Vysvětlí teorii rozbitých oken a navrhne pravidlo, jak opravené udržet."
+   "2. tr.: Najde v okolí zanedbané místo a se souhlasem vlastníka ho s ostatními zvelebí.",
+   "3. tr.: Zjistí, kdo za místo odpovídá, podá podnět úřadu a vysvětlí, co se s ním stalo.",
+   "3. tr.: Vysvětlí teorii rozbitých oken i to, proč ji někteří vědci zpochybňují."
   ],
-  "reflexe": "Fotky před a po a krátký zápis „co jsme udělali a jak to vydrží“."
+  "reflexe": "Fotky před a po a krátký zápis „co jsme udělali, co udělal úřad a jak to vydrží“."
  },
  {
   "id": 130,
