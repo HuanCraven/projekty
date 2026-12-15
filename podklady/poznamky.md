@@ -528,3 +528,8 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - Necháno být (Matěj): témata se stejným postupem (40/41/51, 27/28/38/42/48), ostatní opakované aktivity, „dvě témata v jednom“ 10/28/37, název „Právo 101“.
 - Nezávislá kontrola: opravena citace Aknin (batolata 2012, registrovaná replikace 2020), replikace 2022 popsána jako nepotvrzující; aukce hodnot za sebe nebo za postavu, dotazník anonymně online; Stroop jen pro čtoucí publikum; Morální stroj projít předem.
 - Pravidlo 17: po této vlně obsahový audit – připomenout Matějovi.
+
+## 2026.12.15-02: 3. obsahový audit (pravidlo 17) – závěrečný
+- Verdikt nezávislého agenta: katalog je hotový k použití, žádná závažná vada. Kalibrace auditu: nepřidávat obsah, hlásit jen vady (Matěj: „nemusíme to přeplácat, průvodci mají mít co nejvíc svobody“).
+- Opraveno (minimální zásahy, `tools/audit3_2026-12-15.py`): 37 volební právo žen 1919 obce / 1920 parlament; 10 vodítko 1. tr. bez nutnosti sdílet vlastní víru; 31 vodítka opřená o jádro; 35 Příběhy našich sousedů jsou pro 8.–9. tř.; 9 hranice souhlasu v ČR 15 let (zákon 110/2019 Sb.); 28 a 1 neověřitelné části vodítek škrtnuty; popisky inspirací u 17, 35, 42, 48.
+- Neověřeno (ponecháno): konec výstavy „Proti proudu“ u 7, rok u odkazu NPR u 24, tři konce knihy Mrkev ho vcucla pod zem u 30.
