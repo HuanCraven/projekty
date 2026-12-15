@@ -21,7 +21,8 @@
    "Postupný plán: vzduchové koupele, studená voda na ruce a nohy, sprcha, na závěr dobrovolně venkovní voda s otužilcem",
    "Otužovací deník: co jsem dělal, jak dlouho a jak mi bylo",
    "Co se děje v těle, když je zima: třes, husí kůže, proč zahřeje pohyb",
-   "Návyk místo výkonu: malý denní úkol a jak dlouho vydržím",
+   "Kdy se z toho stane zvyk? Každý den si zapíšu, jak moc to už dělám „samo“ (smajlíky 1–5) a průvodce z nich na konci ukáže křivku",
+   "Byla to pro mě výzva? Na začátku a na konci si každý na škále označí, jak velká výzva to pro něj je, a porovná to",
    "Pravidla otužování, která děti samy sepíšou",
    "Závěrečná výzva a ohlédnutí: co mi pomáhalo, když se mi nechtělo"
   ],
@@ -36,16 +37,20 @@
    {
     "t": "CNN Prima News",
     "u": "https://cnn.iprima.cz/kazdodenni-otuzovani-posiluje-organismus-nemusite-pritom-hned-skakat-do-ledove-vody-18361"
+   },
+   {
+    "t": "UCL: How long does it take to form a habit? (Lally a kol., anglicky)",
+    "u": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit"
    }
   ],
   "loni": "",
-  "pozn": "",
+  "pozn": "Ve výzkumu Lallyové a kol. (2010) trvalo v průměru 66 dní, než se nová denní činnost stala automatickou, u jednotlivých lidí od 18 do 254 dní – oblíbených „21 dní“ je mýtus. Za dobu projektu tedy zvyk nejspíš úplně nevznikne; křivka ukáže začátek cesty.",
   "otazka": "Jak se dá zvládnout něco nepříjemného?",
   "pokrok": [
    "1. tr.: Vede si otužovací deník, s průvodcem volí další malý krok a řekne, co mu pomáhalo, když se mu nechtělo."
   ],
-  "reflexe": "Na konci každého týdne nakreslí „teploměr odvahy“: jak moc se bál a jak moc to zvládl.",
-  "jadro": 4,
+  "reflexe": "Na konci každého dne „teploměr odvahy“: jak moc jsem se bál a jak moc jsem to zvládl. Na konci projektu porovnám, jestli to pro mě pořád byla výzva.",
+  "jadro": 5,
   "cislo_puvodni": 1
  },
  {
@@ -418,12 +423,13 @@
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "P Fotografie, Obraz světa ve fotografii",
-  "anotace": "Kdo jsem? Jak se vidím já a jak mě vidí ostatní? Budeme tvořit autoportréty kresbou, fotografií, koláží i textem a skládat obraz o sobě, bez srovnávání s ostatními. Na konci je vystavíme. Zjistíme také, jak se obraz o sobě tvoří: proč se často vidíme tak, jak si myslíme, že nás vidí ostatní, a co s tím můžeme dělat.",
+  "anotace": "Kdo jsem? Jak se vidím já a jak mě vidí ostatní? Budeme tvořit autoportréty kresbou, koláží i textem a skládat obraz o sobě, bez srovnávání s ostatními. Na konci je vystavíme. Starší zjistí také, jak se obraz o sobě tvoří: proč se často vidíme tak, jak si myslíme, že nás vidí ostatní, a co s tím můžeme dělat.",
   "aktivity": [
    "Dvojice portrétů: jak se vidím já a co na mně oceňuje kamarád (dvojici si dítě vybere samo)",
    "Koláž „kdo jsem“: zájmy, místa, lidé, věci",
    "Zrcadlové já (Cooley, 2. a 3. trojročí): obraz o sobě z toho, jak si myslíme, že nás vidí druzí",
-   "Výstava autoportrétů s textem autora",
+   "Výstava autoportrétů s textem autora (co vystaví, si vybere dítě)",
+   "Proporce obličeje: změříme se u zrcadla (nebo ve dvojici, kdo chce) a ověříme kreslířská pravidla (oči v polovině výšky hlavy, mezi očima šířka jednoho oka) – kde platí a kde ne; pravidla jsou pro dospělé, u dětí leží oči níž, takže je zajímavé změřit i dospělého; pak kresba podle zrcadla",
    "Fotografický autoportrét: světlo, úhel, co o mně fotka říká",
    "Autoportrét bez tváře: zátiší z věcí, které mě vystihují",
    "Autoportrét v galerii: jak se zobrazovali umělci",
@@ -432,7 +438,7 @@
    "Co nás utváří: povaha, zkušenosti, lidé kolem (kresba zůstává dítěti)"
   ],
   "dif1": "Kresba a koláž, co mám rád, co umím, jednoduché popisky.",
-  "dif2": "Více technik, srovnání sebe a pohledu druhých, krátký text o sobě.",
+  "dif2": "Více technik, měření proporcí obličeje a kresba podle zrcadla, srovnání sebe a pohledu druhých, krátký text o sobě.",
   "dif3": "Fotografie a digitální úprava, téma identity a toho, jak se prezentuju na sítích.",
   "inspirace": [
    {
@@ -442,6 +448,10 @@
    {
     "t": "Simply Psychology: Cooleyho zrcadlové já a výzkumy, které ho ověřovaly (anglicky)",
     "u": "https://www.simplypsychology.org/charles-cooleys-looking-glass-self.html"
+   },
+   {
+    "t": "Oehler (1927): Proportions of the Head – klasická kreslířská pravidla (Univerzitní knihovna Heidelberg)",
+    "u": "https://digi.ub.uni-heidelberg.de/diglit/oehler1927/0062"
    }
   ],
   "loni": "",
@@ -452,8 +462,8 @@
    "3. tr.: Vysvětlí, jak názory druhých ovlivňují obraz o sobě, a odliší domněnku od toho, co druzí skutečně řekli."
   ],
   "reflexe": "Text k autoportrétu: „Co o mně obraz říká a co neřekne.“ Sdílí jen to, co chce.",
-  "pozn": "Zrcadlové já je jen část pravdy: obraz o sobě víc ovlivňuje to, co si myslíme, že si o nás druzí myslí, než jejich skutečný názor. Roli hraje i vrozená povaha.",
-  "jadro": 4,
+  "pozn": "Zrcadlové já je jen část pravdy: obraz o sobě víc ovlivňuje to, co si myslíme, že si o nás druzí myslí, než jejich skutečný názor. Roli hraje i vrozená povaha. Oehler (1927) sám upozorňuje, že míry se u jednotlivých lidí hodně liší.",
+  "jadro": 5,
   "cislo_puvodni": 10
  },
  {
@@ -475,13 +485,14 @@
   "urovne": "2,3",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Na čem mi záleží, o čem sním a co dává mému životu smysl? Budeme si ujasňovat své hodnoty, porovnávat je s hodnotami druhých a zkoumat, jak se podle nich rozhodujeme. Co si o sobě zjistíš, zůstane tvoje. Sdílíš jen to, co chceš.",
+  "anotace": "Na čem mi záleží, o čem sním a co dává mému životu smysl? Vyzkoušíme si dotazník, kterým psychologové a sociologové měří hodnoty lidí po celé Evropě, a anonymně porovnáme naši třídu s dospělými v Česku. Zeptáme se dospělých, co jim dává smysl, a zkusíme si naplánovat, jak dojít k vlastním snům. Co si o sobě zjistíš, zůstane tvoje. Sdílíš jen to, co chceš.",
   "aktivity": [
-   "Hodnotová aukce a rozhovor, proč jsem dražil právě tohle",
-   "Dilema: když se dvě hodnoty dostanou do sporu",
-   "Sny a přání: co chci za rok a za pět let a co pro to můžu udělat teď",
-   "Osobní mapa hodnot, která zůstane dítěti",
+   "Hodnotová aukce za sebe nebo za vymyšlenou postavu; rozhovor o tom, proč jsem dražil právě tohle, je dobrovolný",
+   "Hodnotový dotazník podle Schwartze (zkrácená škála z Evropského sociálního výzkumu; psaná pro dospělé, ve 2. trojročí zjednodušit znění): vyplníme anonymně online, aby nešlo poznat rukopis, výsledky jen za celou třídu, a porovnáme je s dospělými v Česku",
+   "Kruh hodnot: které hodnoty spolu souvisejí a které stojí proti sobě – na výsledcích třídy",
    "Rozhovor s dospělým o tom, co mu dává smysl",
+   "Sny a přání: co chci za rok a za pět let a co pro to můžu udělat teď; osobní mapa hodnot, která zůstane dítěti",
+   "Dilema: když se dvě hodnoty dostanou do sporu",
    "Moje silné stránky: karty silných stránek charakteru",
    "Hodnoty v příbězích: postava, která se musela rozhodnout"
   ],
@@ -496,16 +507,24 @@
    {
     "t": "APA TOPSS: cvičení s dotazníkem silných stránek VIA",
     "u": "https://www.apa.org/ed/precollege/topss/lessons/activities/critical-thinking-exercise-youth-inventory.pdf"
+   },
+   {
+    "t": "ESS: The Human Values Scale – zjištění Evropského sociálního výzkumu (PDF, anglicky)",
+    "u": "https://www.europeansocialsurvey.org/sites/default/files/2023-06/ESS_Findings_HVS.pdf"
+   },
+   {
+    "t": "Anýžová: Čeho si Češi váží a jaké hodnoty dnes preferují? (ESS, PDF)",
+    "u": "https://ess.soc.cas.cz/sites/ess.soc.cas.cz/files/2023-03/anyzova_hodnoty.pdf"
    }
   ],
   "loni": "",
-  "pozn": "Dotazník VIA pro mládež je zdarma, ale dítě mladší 13 let (v EU 16 let) musí zaregistrovat dospělý a český překlad se teprve ověřuje. Jednodušší je pracovat s kartami silných stránek bez registrace.",
+  "pozn": "Dotazník VIA pro mládež je zdarma, ale dítě mladší 13 let (v EU 16 let) musí zaregistrovat dospělý a český překlad se teprve ověřuje. Jednodušší je pracovat s kartami silných stránek bez registrace. Srovnání malé třídy s celostátním vzorkem dospělých je inspirace k rozhovoru, ne závěr. Individuální výsledky nikdo nevidí.",
   "otazka": "Na čem mi opravdu záleží?",
   "pokrok": [
    "2. tr.: Na hodnotové aukci ukáže, jak se hodnoty projevují v rozhodování; vlastní žebříček ukazovat nemusí.",
-   "3. tr.: Na dilematu popíše napětí mezi dvěma hodnotami a vysvětlí, že je různí lidé řadí jinak; vlastní příklad uvede, jen když chce."
+   "3. tr.: Na výsledcích třídy vysvětlí, které hodnoty spolu souvisejí a které stojí proti sobě, a že je různí lidé řadí jinak; vlastní výsledek ukazovat nemusí."
   ],
-  "jadro": 4,
+  "jadro": 5,
   "cislo_puvodni": 11
  },
  {
@@ -583,11 +602,11 @@
   "urovne": "1,2",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Co mi dělá radost a jak si ji přinést i do obyčejného dne? Budeme zkoumat, co nás nabíjí, a učit se všímat si dobrých věcí. Zjistíme také, proč dělá radost i dávání, a vyzkoušíme to: jako tajný kamarád, dárkem z toho, co umíme, nebo malým pokusem. Kdo bude chtít, může se zapojit i do dobročinného jarmarku nebo kavárny.",
+  "anotace": "Co mi dělá radost a jak si ji přinést i do obyčejného dne? Budeme zkoumat, co nás nabíjí, a učit se všímat si dobrých věcí. Zjistíme také, proč dělá radost i dávání, a vyzkoušíme to: dopisem, dárkem z toho, co umíme, nebo malým pokusem. Kdo bude chtít, může se zapojit i do dobročinného jarmarku nebo kavárny.",
   "aktivity": [
    "Deník tří dobrých věcí",
    "Mapa radosti: činnosti, místa, lidé, kteří mě nabíjejí",
-   "Pokus „pro mě, nebo pro druhého“: jednou si drobnost nechám, jednou ji daruji a porovnám náladu (i „víc radosti mi udělalo nechat si to“ je v pořádku)",
+   "Pokus „pro mě, nebo pro druhého“: jednou si drobnost nechám, jednou ji daruji a před a po označím náladu na škále 1–5; výsledky celé třídy dáme do grafu a porovnáme s výzkumem (i „víc radosti mi udělalo nechat si to“ je v pořádku)",
    "Dopis vděčnosti",
    "Dárek z toho, co umím",
    "Jak se dívat na nepovedený den: smutek a zlost jsou v pořádku",
@@ -619,10 +638,14 @@
    {
     "t": "Aknin a kol. (2020): registrovaná replikace studie o utrácení pro druhé, J Pers Soc Psychol",
     "u": "https://pubmed.ncbi.nlm.nih.gov/32250135/"
+   },
+   {
+    "t": "Zopakování pokusu Dunnové, Akninové a Nortona (PLOS ONE 2022, anglicky)",
+    "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9451075/"
    }
   ],
   "loni": "",
-  "pozn": "Deník tří dobrých věcí (Seligman a kol. 2005): replikace ukázaly menší účinek, než se uvádělo – je to příjemný zvyk, ne terapie. Pokus s dáváním vychází z výzkumu s batolaty (20 dětí); u dospělých se účinek dávání potvrzuje, ale bývá menší (Aknin a kol. 2020). Lze napojit na jarmarky a kavárny, které škola už dělá.",
+  "pozn": "Deník tří dobrých věcí (Seligman a kol. 2005): replikace ukázaly menší účinek, než se uvádělo – je to příjemný zvyk, ne terapie. Pokus s dáváním: ve výzkumu Dunnové, Akninové a Nortona (2008) byli šťastnější lidé, kteří peníze utratili pro druhé; malé zopakování z roku 2022 původní měření nepotvrdilo, stejným směrem šla jen jednoduchá otázka hned po utracení. Větší registrovaná replikace u dospělých (Aknin a kol. 2020) vyšla převážně ve prospěch, s menším účinkem. Pokus s batolaty (20 dětí): Aknin, Hamlin a Dunn 2012. Lze napojit na jarmarky a kavárny, které škola už dělá.",
   "otazka": "Co mi dělá radost a proč radost přináší i dávání?",
   "pokrok": [
    "1. tr.: Vyjmenuje, co mu dělá radost, a vybere laskavost nebo dárek pro někoho blízkého.",

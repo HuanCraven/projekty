@@ -286,14 +286,15 @@
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "P Dějiny technologií",
-  "anotace": "Lidé si vědění předávají a stavějí na objevech těch, kdo byli před nimi. Zjistíme, jak se vědění sbíralo a předávalo od písma přes knihtisk po internet a jak vynálezy měnily svět. Zkusíme vymyslet i vlastní vynález.",
+  "anotace": "Dokázal bys sám postavit toustovač? Jeden designér to zkoušel devět měsíců. Rozebereme obyčejný spotřebič, spočítáme, z kolika dílů a materiálů je, a zjistíme, kolik lidí a staletí vědění za ním stojí. Vyzkoušíme, jestli věcem kolem sebe opravdu rozumíme, a v knihovně nebo archivu uvidíme, jak se vědění uchovává.",
   "aktivity": [
    "Časová osa vynálezů a „co by bez nich nešlo“",
    "Jak se předává vědění: tichá pošta × zápis × tisk",
-   "Strom předchůdců: na jakých objevech stojí dnešní věc",
+   "Projekt toustovač: rozebereme malý spotřebič s odstřiženým kabelem (ne mikrovlnku ani televizi – kondenzátory), spočítáme díly a materiály a nakreslíme, odkud se berou",
+   "Rozumím tomu? (2. a 3. trojročí) Ohodnotím, jak rozumím zipu nebo kolu u kola, zkusím to písemně vysvětlit a ohodnotím se znovu",
+   "Knihovna, archiv nebo muzeum: jak se tu vědění uchovává a jak v něm hledat",
    "Vynálezce v nás: zlepšení obyčejné věci",
    "Dílna středověkého malíře (NG, Klášter sv. Anežky)",
-   "Knihovna, archiv, muzeum: jak se tu vědění uchovává",
    "Ztracené vědění: co lidé uměli a dlouho se to nedařilo zopakovat (např. římský beton; 2. a 3. trojročí)",
    "Časová schránka pro další ročníky"
   ],
@@ -302,24 +303,28 @@
   "dif3": "Vývoj technologií a jejich dopady, hledání zdrojů, prezentace jednoho objevu do hloubky.",
   "inspirace": [
    {
-    "t": "NG, program Dílna středověkého malíře",
-    "u": "https://goout.net/pl/bilety/skoly-dilna-stredovekeho-malire/udkmb/"
-   },
-   {
     "t": "Národní technické muzeum: aktivity a vzdělávání",
     "u": "https://www.ntm.cz/aktivity-a-vzdelavani"
+   },
+   {
+    "t": "Thomas Thwaites: How I built a toaster – from scratch (TED, anglicky, české titulky)",
+    "u": "https://www.ted.com/talks/thomas_thwaites_how_i_built_a_toaster_from_scratch"
+   },
+   {
+    "t": "Rozenblit a Keil (2002): iluze porozumění (anglicky)",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901"
    }
   ],
   "loni": "",
-  "pozn": "Napojení na SC7: 7.2.3.2 Měním svět technologiemi a objevy.",
+  "pozn": "Thomas Thwaites zjistil, že levný toustovač má asi 400 dílů ze více než 100 materiálů; postavit ho od nuly mu trvalo devět měsíců. Iluze porozumění (Rozenblit a Keil 2002): lidé si myslí, že rozumějí přístrojům jako zip, ale po pokusu o vysvětlení se hodnotí níž. Napojení na SC7: 7.2.3.2 Měním svět technologiemi a objevy.",
   "otazka": "Jak se lidstvo naučilo to, co dnes umí?",
   "pokrok": [
-   "1. tr.: Na tiché poště nebo na příkladu řemesla vysvětlí, že se dovednost předává z generace na generaci a bez předání se zapomene.",
-   "2. tr.: Vysvětlí, kolik lidí a generací stojí za výrobou obyčejné věci (tužka, chleba).",
+   "1. tr.: Na tiché poště vysvětlí, že se dovednost předává z generace na generaci a bez předání se zapomene.",
+   "2. tr.: Na rozebraném spotřebiči vysvětlí, kolik lidí, materiálů a generací stojí za výrobou obyčejné věci.",
    "3. tr.: Ukáže, že věci rozumí méně, než si myslel (zkouška „vysvětli, jak funguje zip“), a vyjmenuje nosiče paměti lidstva."
   ],
   "reflexe": "Před a po: na začátku i na konci napíše „jak funguje …“ a porovná, co se změnilo.",
-  "jadro": 4,
+  "jadro": 5,
   "cislo_puvodni": 21
  },
  {

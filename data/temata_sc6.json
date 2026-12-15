@@ -222,7 +222,6 @@
    "Kruh „co je dobro a co zlo“",
    "Vlastní příběh s větvením",
    "Dramatizace kapitoly: hrdina zkouší různé způsoby, jak se zastat (říct to nahlas, odvést kamaráda, přivolat dospělého), publikum hlasuje, jak dál",
-   "Skutečný příběh člověka, který se zastal druhého",
    "Vlastní knížka: ilustrace a vazba",
    "Čtení příběhů mladším nebo rodičům"
   ],
@@ -266,12 +265,12 @@
   "urovne": "2,3",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Proč často nikdo nepomůže, i když se kolem děje něco špatného? Budeme zkoumat odvahu i to, proč lidé jen přihlížejí, a hrát situace, ve kterých se dá zastat druhého. V divadle si bezpečně vyzkoušíme různá řešení.",
+  "anotace": "Pomůže někdo, když se kolem děje něco špatného? Učebnice tvrdí, že čím víc lidí přihlíží, tím menší je šance na pomoc, ale záznamy z kamer ze skutečných ulic ukazují něco jiného. Zjistíme, co lidem pomáhá zasáhnout, a v divadle si bezpečně vyzkoušíme různé způsoby, jak se zastat druhého.",
   "aktivity": [
-   "Efekt přihlížejícího: proč nikdo nepomůže",
+   "Efekt přihlížejícího: co ukázaly pokusy a proč jeden člověk často čeká na ostatní",
    "Divadlo fórum o šikaně na vymyšlených situacích",
    "Pět způsobů, jak zasáhnout bezpečně: ozvat se, odvést pozornost, zavolat dospělého, zapamatovat si, co se stalo (nenatáčet), podpořit toho, komu ubližovali",
-   "Příběhy lidí, kteří se zastali druhých",
+   "Pomáhají lidé, nebo jen přihlížejí? Porovnáme pokusy z učebnic s výzkumem záznamů z bezpečnostních kamer, kde ve skutečných konfliktech někdo zasáhl v 9 z 10 případů, a zjistíme, čím se to liší",
    "Hurá, chyba (DOX, podle Heroic Imagination Project)",
    "Pravidla třídy: co udělám, když vidím, že někomu ubližují",
    "Na koho se obrátit: důvěryhodní dospělí a Linka bezpečí"
@@ -291,18 +290,22 @@
    {
     "t": "Linka bezpečí: pomoc pro děti a materiály pro školy",
     "u": "https://www.linkabezpeci.cz"
+   },
+   {
+    "t": "Philpot a kol. (2019): Would I be helped? (American Psychologist, anglicky)",
+    "u": "https://eprints.lancs.ac.uk/id/eprint/134891"
    }
   ],
   "loni": "",
   "otazka": "Proč lidé přihlížejí a jak se můžu bezpečně zastat druhého?",
   "pokrok": [
    "2. tr.: Rozliší fyzické, slovní a skryté ubližování a vybere bezpečný krok, jak se zastat.",
-   "3. tr.: Vysvětlí efekt přihlížejícího a konformitu a řekne, kdy by zapojil dospělého nebo odbornou pomoc."
+   "3. tr.: Vysvětlí efekt přihlížejícího a konformitu, porovná je s tím, co ukazují záznamy z kamer, a řekne, kdy by zapojil dospělého nebo odbornou pomoc."
   ],
   "reflexe": "Po divadle fórum: „Který krok bych si troufl já?“ Odpověď si nechá pro sebe nebo ji řekne průvodci.",
   "jadro": 4,
   "cislo_puvodni": 33,
-  "pozn": ""
+  "pozn": "Philpot a kol. (2019) prošli 219 záznamů kamer z Amsterdamu, Kapského Města a Lancasteru: aspoň jeden přihlížející zasáhl zhruba v 9 z 10 konfliktů a s počtem přihlížejících šance na zásah rostla. Efekt přihlížejícího platí pro jednotlivce, ne pro skupinu jako celek."
  },
  {
   "id": 132,
@@ -323,16 +326,16 @@
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Co je správné? Budeme se rozhodovat v těžkých situacích, kde není snadné vybrat, a učit se svá rozhodnutí vysvětlit. Nejde o správnou odpověď, ale o to přemýšlet a slyšet důvody druhých.",
+  "anotace": "Co je správné? Budeme se rozhodovat v těžkých situacích z bajek, příběhů i ze světa techniky a učit se svá rozhodnutí vysvětlit. Spočítáme, jak se rozhodla naše třída, a starší mohou porovnat své volby s miliony lidí z celého světa. Nejde o správnou odpověď, ale o důvody.",
   "aktivity": [
-   "Dilemata z dětského světa: dvě odpovědi a jejich důvody",
-   "Filozofický kruh",
-   "Rozhodovací kroky: co se děje, koho se to týká, co by bylo fér",
+   "Bajka nebo příběh jako materiál: co udělala postava, koho se to týká a co by bylo fér",
+   "Dilemata a rozhodovací kroky: dvě odpovědi, jejich důvody a hlasování třídy",
+   "Morální stroj (3. trojročí, podle uvážení průvodce): dilemata samořiditelného auta z výzkumu MIT a srovnání voleb třídy se světem",
+   "Test publicity a odstupu: rozhodl bych se stejně, kdyby to všichni viděli, nebo za rok?",
    "Vlastní dilema pro ostatní",
-   "Příběh s morálním problémem (pohádka, bajka, film)",
+   "Filozofický kruh",
    "Zlaté pravidlo a jeho varianty",
-   "Etika na hřišti: situace ze školy jako otázky do kruhu, tak aby nešlo poznat, o koho jde",
-   "Test publicity a odstupu"
+   "Etika na hřišti: situace ze školy jako otázky do kruhu, tak aby nešlo poznat, o koho jde"
   ],
   "dif1": "Bajky a pohádky, jednoduchá dilemata, kreslení řešení.",
   "dif2": "Dilemata a jejich zdůvodnění, filozofický kruh.",
@@ -345,6 +348,10 @@
    {
     "t": "Evaluační zpráva programu Filozofie pro děti (MU)",
     "u": "https://www.clovekvtisni.cz/media/publications/1842/file/p4c_zpra-va_fina-lni--verze1.pdf"
+   },
+   {
+    "t": "MIT News: výsledky experimentu Moral Machine (anglicky)",
+    "u": "https://news.mit.edu/2018/how-autonomous-vehicles-programmed-1024"
    }
   ],
   "loni": "",
@@ -354,9 +361,9 @@
    "2. tr.: U dilematu uvede aspoň dva pohledy a důvody pro ně.",
    "3. tr.: Použije test publicity nebo časového odstupu a vysvětlí, podle čeho se rozhodl."
   ],
-  "jadro": 4,
+  "jadro": 5,
   "cislo_puvodni": 34,
-  "pozn": ""
+  "pozn": "Morální stroj (Moral Machine, MIT) nasbíral 40 milionů rozhodnutí z 233 zemí; hlavní preference jsou podobné, ale míra se mezi zeměmi liší. Scénáře řeší, koho auto srazí – jen pro starší a podle uvážení průvodce. Scénáře srovnávají i lidi podle postavení a postavy (bezdomovec, zločinec, sportovec) – průvodce je projde předem."
  },
  {
   "id": 133,
@@ -376,12 +383,13 @@
   "urovne": "1,2",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Každý dělá chyby. Naučíme se chybu přiznat, omluvit se a napravit, co se dá. Zjistíme, proč je omluva těžká, jak vypadá dobrá omluva a jak se dá pokažený vztah opravit.",
+  "anotace": "Každý dělá chyby. Naučíme se chybu přiznat, omluvit se a napravit, co se dá. Podle výzkumu zjistíme, z čeho se skládá dobrá omluva, obodujeme omluvy z příběhů i ze zpráv a pokusem ověříme, která omluva přesvědčí víc. Zjistíme také, jak se dá pokažený vztah opravit.",
   "aktivity": [
-   "Co je dobrá omluva: rozbor omluv",
+   "Šest prvků omluvy (Lewicki a kol. 2016): lítost, vysvětlení, přiznání odpovědnosti, slib, nabídka nápravy, prosba o odpuštění – bodujeme vymyšlené i veřejné omluvy (pro mladší tři kroky: co se stalo, byla to moje chyba, co udělám)",
+   "Pokus: dvě verze téže omluvy (s nabídkou nápravy a bez ní), spolužáci anonymně hodnotí, která přesvědčí víc, a porovnáme to s výzkumem",
    "Scénky: jak se omluvit a jak omluvu přijmout",
    "Kruh o vymyšlené situaci: co se stalo, kdo to odnesl, co to napraví",
-   "Náprava v praxi: malá skutečná náprava, kterou si každý vybere sám (nehodnotí se, vodítka se sledují ve scénkách)",
+   "Náprava v praxi: malá skutečná náprava nebo dobrý skutek, který si každý vybere sám (nehodnotí se, vodítka se sledují ve scénkách)",
    "Hurá, chyba (DOX): chyba jako příležitost",
    "Chyby, které pomohly: objevy z omylu",
    "Deník chyb jen pro sebe"
@@ -397,6 +405,10 @@
    {
     "t": "Restorative Justice Council: co je restorativní přístup (anglicky)",
     "u": "https://restorativejustice.org.uk/what-restorative-justice"
+   },
+   {
+    "t": "Ohio State University: The 6 elements of an effective apology (anglicky)",
+    "u": "https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/"
    }
   ],
   "loni": "",
@@ -406,8 +418,8 @@
    "2. tr.: Ve scénce se omluví bez výmluvy typu „vždyť se nic nestalo“ a navrhne konkrétní nápravu."
   ],
   "reflexe": "Soukromý zápis: „Kdy se mi omluva povedla a co mi ji usnadnilo.“",
-  "pozn": "Vodítka pokroku se pozorují ve scénkách, ne na skutečném osobním selhání.",
-  "jadro": 4,
+  "pozn": "Ve výzkumu Lewickiho a kol. bylo nejdůležitější přiznání odpovědnosti, druhá nabídka nápravy; prosba o odpuštění přesvědčila nejméně. Vodítka pokroku se pozorují ve scénkách, ne na skutečném osobním selhání.",
+  "jadro": 5,
   "cislo_puvodni": 35
  },
  {
@@ -604,9 +616,9 @@
   "urovne": "2,3",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Mají všichni stejná práva? Poznáme příběhy lidí, kteří o rovná práva bojovali, a budeme hledat, kde je nerovnost kolem nás. Můžeme zjistit, jak se po škole pohybuje člověk na vozíku, a navrhnout zlepšení. Podíváme se i do světa: kde lidé žijí ve svobodě a kde ne, jak se to pozná a jak se tam žije dětem i dospělým.",
+  "anotace": "Mají všichni stejná práva? Na časové ose zjistíme, kdy a jak se rovná práva prosazovala, a budeme hledat, kde je nerovnost kolem nás. Můžeme zjistit, jak se po škole pohybuje člověk na vozíku, a navrhnout zlepšení. Podíváme se i do světa: kde lidé žijí ve svobodě a kde ne, jak se to pozná a jak se tam žije dětem i dospělým.",
   "aktivity": [
-   "Příběhy lidí, kteří bojovali za rovná práva",
+   "Časová osa rovných práv: kdy a jakým zákonem či úmluvou je kdo získal (např. volební právo žen v Československu od roku 1920 a jinde mnohem později, Úmluva o právech dítěte) a kde rovnost platí jen na papíře",
    "Hra „krok vpřed“: výchozí podmínky a příležitosti",
    "Průzkum přístupnosti školy a návrh zlepšení",
    "Demokracie na mapě světa: Freedom House a Our World in Data (kdo hodnotí a z kterého roku), souvislosti i protipříklady, hodnocení Česka včetně slabin – základy politické geografie",
@@ -635,6 +647,10 @@
    {
     "t": "Our World in Data: demokracie ve světě v datech a grafech (anglicky)",
     "u": "https://ourworldindata.org/democracy"
+   },
+   {
+    "t": "ČT24: Od prvních voleb v Československu uběhlo sto let. Volit mohly poprvé také ženy",
+    "u": "https://ct24.ceskatelevize.cz/clanek/domaci/od-prvnich-voleb-v-ceskoslovensku-ubehlo-sto-let-volit-mohly-poprve-take-zeny-51680"
    }
   ],
   "loni": "",

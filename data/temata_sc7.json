@@ -237,14 +237,14 @@
   "urovne": "1,2,3",
   "sezona": "L (street art venku)",
   "puvod": "K (něco kreativního pro 3. troj.), P Komiks, Design, Fotografie",
-  "anotace": "Umění může měnit svět: upozornit na problém, dodat odvahu, spojit lidi. Poznáme díla, která něco změnila. Pak vytvoříme vlastní dílo s jedním sdělením, třeba výstavu nebo street art.",
+  "anotace": "Může obraz nebo socha změnit svět? Prozkoumáme díla, která vyvolala bouři: Picassovu Guernicu, která obletěla svět, aby upozornila na válku, a pražský růžový tank, o kterém se hádala celá země. Z dobových ohlasů zjistíme, co se stalo potom. Pak vytvoříme vlastní dílo s jedním sdělením a anketou zjistíme, jestli změnilo pohled diváků.",
   "aktivity": [
-   "Díla, která něco změnila",
+   "Díla, která něco změnila: Guernica (Picasso, 1937) a růžový tank (David Černý, 1991) – dobové ohlasy jako pramen: kdo jak reagoval a co se stalo potom",
    "Návštěva galerie nebo veřejné plastiky",
    "Vlastní dílo s jedním sdělením (street art jen odstranitelně a se souhlasem vlastníka plochy)",
-   "Výstava nebo akce",
-   "Rozhovor s diváky: co v nich dílo vyvolalo",
-   "Plakáty, které měnily dějiny"
+   "Výstava nebo akce s anketou diváků před a po: změnilo dílo jejich pohled?",
+   "Plakáty, které měnily dějiny",
+   "Rozhovor s umělcem nebo kurátorem o tom, jak dílo působí"
   ],
   "dif1": "Společné velké dílo, kresba a malba, jedno jednoduché sdělení.",
   "dif2": "Vlastní dílo ve skupině, výstava, rozhovor s diváky.",
@@ -257,10 +257,18 @@
    {
     "t": "Kunsthalle Praha: programy pro školy",
     "u": "https://www.kunsthallepraha.org/cs/skoly"
+   },
+   {
+    "t": "ČT24: Zrůžovělý ruský tank vyvolal vášně",
+    "u": "https://ct24.ceskatelevize.cz/clanek/kultura/zruzovely-rusky-tank-vyvolal-vasne-po-cernem-ho-natirali-i-poslanci-ruska-ambasada-protestovala-36375"
+   },
+   {
+    "t": "Museo Reina Sofía: turné Guerniky po USA v roce 1939 na pomoc španělským uprchlíkům (anglicky)",
+    "u": "https://guernica.museoreinasofia.es/en/taxonomy/term/6206"
    }
   ],
   "loni": "",
-  "pozn": "Může převzít galerijní část z tématu 2.",
+  "pozn": "Rozdíl proti tématu 2 Hurá do galerie: tady jde o umění jako čin a jeho dopad na veřejnost, ne o vlastní zážitek z díla. Guernica po výstavě v Paříži objela svět, aby upozornila na válku ve Španělsku a vybrala peníze pro uprchlíky.",
   "otazka": "Jak může umění změnit to, jak se lidé dívají na svět?",
   "pokrok": [
    "1. tr.: Ve společném díle vyjádří jedno sdělení a řekne, co znamená.",
@@ -289,14 +297,14 @@
   "urovne": "1,2,3",
   "sezona": "—",
   "puvod": "N",
-  "anotace": "Kdo něco ví, může to naučit druhé. Pro mladší nebo pro rodiče připravíme akci či hodinu o něčem, co jsme zjistili. Naučíme se přitom vysvětlovat a zaujmout.",
+  "anotace": "Kdo něco umí, může to naučit druhé. Vybereme si pokus nebo dovednost, kterou opravdu ovládáme – třeba optický klam, loďku z alobalu nebo pro čtoucí publikum Stroopův pokus – a připravíme z ní stanoviště pro mladší nebo pro rodiče. Krátkým kvízem před a po změříme, jestli se publikum opravdu něco naučilo.",
   "aktivity": [
-   "Výběr tématu a publika",
+   "Co budeme učit: ověřený pokus nebo dovednost, kterou sami ovládáme (z jiného tématu katalogu nebo z výuky), a pro koho",
    "Jak učit: aktivity, pomůcky, otázky a trénink lektora",
    "Vyzkoušení na spolužácích",
    "Učíme na stanovištích: publikum (např. mladší třída) rotuje mezi týmy",
+   "Naučilo se to publikum? Krátký kvíz před a po (pro nečtoucí obrázkový) a co z něj plyne pro příště",
    "Učení ve dvojicích: starší doučuje mladší",
-   "Jak poznáme, že se to povedlo: sebehodnocení a zpětná vazba publika",
    "Osvětová akce pro rodiče"
   ],
   "dif1": "Ukázat mladším nebo rodičům, co umíme (hra, písnička, výrobek).",
@@ -313,14 +321,14 @@
    }
   ],
   "loni": "",
-  "pozn": "Vrstevnické doučování přináší podle přehledu EEF v průměru zhruba půl roku pokroku navíc, nejlépe při procvičování a s předem připravenými doučujícími. Se stanovišti a rotujícím publikem se zapojí celá skupina najednou; publikum je dobré domluvit předem.",
+  "pozn": "Vrstevnické doučování přináší podle přehledu EEF v průměru zhruba šest měsíců pokroku navíc, nejlépe při procvičování toho, co se už probíralo, a s předem připravenými doučujícími – proto učit, co sami umějí. Se stanovišti a rotujícím publikem se zapojí celá skupina najednou; publikum je dobré domluvit předem.",
   "otazka": "Jak naučit druhé něco, co sám vím?",
   "pokrok": [
    "1. tr.: S pomocí dospělého vysvětlí spolužákovi na příkladu nebo obrázku, co umí, a ověří si, že porozuměl.",
    "2. tr.: Vysvětlí téma tak, aby mu porozuměl i ten, kdo o něm nic neví, a nezkreslí ho.",
-   "3. tr.: Naplánuje krátkou lekci s cílem a postupem a nechá publiku prostor pro vlastní úsudek."
+   "3. tr.: Naplánuje krátkou lekci s cílem a postupem a podle kvízu před a po vyhodnotí, co se publikum naučilo."
   ],
-  "jadro": 4,
+  "jadro": 5,
   "cislo_puvodni": 47
  },
  {

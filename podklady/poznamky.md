@@ -520,3 +520,11 @@ postava na zdi, dopis postavě, kruh po představení (prožitek × způsob hry)
 - Audit (nezávislý agent, přísnější kalibrace než 1. kolo): plných 8 bodů 7, 12, 16, 20, 27, 39, 50; nejslabší 32 (2), 9, 33, 44 (3), 19, 45 (4); s 5 body 2, 11, 26, 31, 34, 40, 41, 42, 43.
 - Opraveno hned (pravidlo 14): anotace 4, 15, 52; vodítka 9, 10, 15, 24, 28, 37, 42, 43, 49; aktivity v jádru pro vodítka 6, 21, 25, 26, 30, 42; do jádra 17 (odhad měřítek) a 40 (deník poutníka); 33 náprava × poznámka; 36 duplicitní kód RVP.
 - Čeká na Matěje: slabá témata (32, 9, 33, 44, 19, 45 + doplnění 1, 8, 11), překryvy postupem (40/41/51; 27/28/38/42/48), opakované aktivity (dilemata 9/32/34, divadlo fórum 3/31, rozhovor se starším 10/22/35), „dvě témata v jednom“ (10, 28, 37), názvy 1 a 34.
+
+## 2026.12.15-01: posílení slabých témat a příběhy odvahy
+- Matěj 15. 12.: „uprav všechna nabízená témata“. 1, 8, 9, 11, 19, 32, 33, 44, 45 dostaly v jádru aktivitu, kde děti samy měří nebo zkoumají (křivka návyku, proporce obličeje, Schwartzův dotazník ESS za třídu, pokus s dáváním, toustovač a iluze porozumění, bajka + Morální stroj, šest prvků omluvy, Guernica a růžový tank + anketa diváků, kvíz před a po). Skripty `tools/slaba_temata_2026-12-15.py`, `tools/kontrola_slabych_2026-12-15.py`.
+- Téma 1: název zůstává (Matěj: je to i výzva); přidána zpětná vazba „byla to pro mě výzva?“.
+- Příběhy lidí, kteří se postavili, byly v pěti tématech. Rozhodnuto: zůstávají v 35 a 38; 31 → data z kamer (Philpot a kol. 2019), 37 → časová osa rovných práv, 30 → jen pohádka. `tools/pribehy_odvahy_2026-12-15.py`.
+- Necháno být (Matěj): témata se stejným postupem (40/41/51, 27/28/38/42/48), ostatní opakované aktivity, „dvě témata v jednom“ 10/28/37, název „Právo 101“.
+- Nezávislá kontrola: opravena citace Aknin (batolata 2012, registrovaná replikace 2020), replikace 2022 popsána jako nepotvrzující; aukce hodnot za sebe nebo za postavu, dotazník anonymně online; Stroop jen pro čtoucí publikum; Morální stroj projít předem.
+- Pravidlo 17: po této vlně obsahový audit – připomenout Matějovi.
